@@ -1,0 +1,56 @@
+{
+  "C0": {
+    "states": 14641,
+    "directed_channels": 251680,
+    "channels_by_slot": {
+      "0": 9680,
+      "1": 127776,
+      "2": 42592,
+      "3": 7744,
+      "4": 63888
+    },
+    "max_proposal_mass": 0.31547619047619047,
+    "rate_ratio_checks": 503360,
+    "max_log_ratio_residual": 0.0,
+    "max_eq_log_flow_residual": 8.881784197001252e-16
+  },
+  "C1": {
+    "states": 14641,
+    "directed_channels": 252384,
+    "channels_by_slot": {
+      "0": 9680,
+      "1": 127776,
+      "2": 42592,
+      "3": 7744,
+      "4": 63888,
+      "5": 704
+    },
+    "max_proposal_mass": 0.31547619047619047,
+    "rate_ratio_checks": 504768,
+    "max_log_ratio_residual": 0.0,
+    "max_eq_log_flow_residual": 8.881784197001252e-16
+  },
+  "C2": {
+    "states": 14641,
+    "directed_channels": 252384,
+    "channels_by_slot": {
+      "0": 9680,
+      "1": 127776,
+      "2": 42592,
+      "3": 7744,
+      "4": 63888,
+      "5": 704
+    },
+    "max_proposal_mass": 0.31547619047619047,
+    "rate_ratio_checks": 1514304,
+    "max_log_ratio_residual": 1.1102230246251565e-16,
+    "max_eq_log_flow_residual": 8.881784197001252e-16
+  },
+  "3x3_templates": {
+    "forward_reverse_pairs": 176,
+    "by_geometry": {
+      "bent": 128,
+      "straight": 48
+    }
+  }
+}
