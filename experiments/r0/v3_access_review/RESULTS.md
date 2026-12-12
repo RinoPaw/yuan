@@ -1,0 +1,27 @@
+# V3 common-state geometric access review — 2026-12-12
+
+[Frozen protocol](PROTOCOL.md), commit 99dc8b347056b08a6ce7119cb94c893791f5d71b. Verified input yuan_v3_p2_reference.zip SHA256 6ae34acf1dc48a292f2d0b62c8ca571891b8b38d3e77d6ebbfc32d9a8ba7c434, all104 manifest payloads and ZIP integrity. Read-only retrospective V3 P2 L8 archive, not fresh independent trajectories or the denied historical V1 pilot. No native change, new law, formal seed, B1/B2, independent reviewer or P3 promotion.
+
+## Method and checks
+All24 primary L8 parents,150 retained snapshots each (t>250000),3600 total. Enumerate hypothetical C2 and ordinary material-hop channels at common states using the previous exhaustively checked specification. Propensities from original uniform proposal probability and Metropolis acceptance. Compare gains/losses of stationary interior material carriers (exclude moved carrier), reachable-face count, moved carrier access and qualifying contact delta. Reachability uses nearest-neighbor nonmaterial component connected to container boundary; vacancy/F/W all passable in geometric potential, so not actual vacancy availability, conductance, flux, or organism boundary. Parent run ratio of summed weighted outcomes to summed propensities; equal mean of four parent runs per group. This is conditional on archived state exposure, not realized event frequency or a matched prospective trajectory. C1 slot6 preserves material mask in all8572 legal channels; C1/C2 forward support identical on3600/3600 snapshots (4704 channels), reverse support differs (3868 vs5926). C1 direct geometric delta zero, no assertion of zero indirect long-run effect.
+
+42834 legal displacement candidates (10630 C2=4704 forward+5926 reverse;32204 ordinary hops=14580 A+17624 P); all mask and carrier-orientation checks passed, inverse geometric checks passed for all42834 by swapping masks/source/destination (not independent reverse-channel enumeration). 11387 deterministic first-per-category per-snapshot local energy delta checks against full energy,3600 snapshot ledger audits, all pass. No threshold or source changes.
+
+## Results
+Mean geometry delta per hypothetical accepted event, stationary interior carrier count with >=1 reachable neighbor:
+| parent | bath | C2 forward | C2 reverse | C2 both | ordinary hop | C2 minus hop |
+|---|---|---:|---:|---:|---:|---:|
+|C0|EQ|.321970|-.096275|.112133|.000219|.111914|
+|C0|DRIVE|.463099|-.394364|.054656|.037548|.017108|
+|C1|EQ|.314888|-.472473|-.070231|-.016612|-.053618|
+|C1|DRIVE|.483567|-.370180|.079598|.046456|.033142|
+|C2|EQ|.300759|-.261068|.012972|-.038187|.051159|
+|C2|DRIVE|.261733|-.415414|-.036488|.003611|-.040099|
+
+C2 DRIVE parents: forward gains/losses .659888/.398155; reverse .370524/.785938; combined .532167/.568655; ordinary .456014/.452403. Forward positive and reverse negative in all four parents. Combined C2 net negative in all four and C2-minus-hop negative in all four (range -.0538243..-.0119516; nominal paired t95 [-.0711900,-.0090087], n4 retrospective, not independent confirmation or adjusted significance). Reachable face delta combined -.062069 vs hop -.013634, all4 differences negative, nominal t95 [-.110912,.014042]. C2 DRIVE mean qualifying contact delta +.070925 vs hop+.020592, moved-carrier access delta -.007164 vs hop+.000281. This shows contacts can increase while access decreases. C2 EQ combined net .012972 vs hop -.038187 (3/4 positive contrasts, nominal interval spans0). All other parent/bath C2-minus-hop net contrasts have nominal intervals spanning0. No positive drive-specific robust effect. Both directions retained; forward-only effect is not evidence of net regenerative production. Conditional weighting does not account for lagged dynamics or selection of state exposure. No actual current/fuel-matched experiment and no new trajectories.
+
+## Decision
+C2 makes local geometry dynamically responsive to chemistry, but current evidence does not establish a useful transport constraint. Negative on C2's own DRIVE archive and prior actual P2 resource-crossing descriptors warrant avoiding unsupported positive organization claims. The next discriminating question is whether the negative net effect is due to reverse-event cancellation alone or state exposure/geometry, and whether preserving open paths reduces actual resource throughput costs in common-state prospective contrasts. Match gross activity and chemical work prospectively; if common support absent, report inconclusive. No claim that a static graph criterion identifies functional organization. No P3 pass, no P4/P5 advance. Formal32 frozen, B1/B2 not adopted. Avoid repeating scalar scans.
+
+## Reproducibility
+Local verified v3_access_review_reference.zip 1161914 bytes SHA256 7844f11b6ffd3962bcb4161f55dfb83e229573fa037bf1bfc8c680246f8a994e, all7 payload checksums and ZIP integrity passed. review.py SHA256 507a2578a66ed29d4de9d996ed5a7f822c3484702d1206961f1f28be81ffbe8b; results.json 3b17358315e11b3cc3c130ba85a029faee74801edbbaee7c1c79f34bc8c355c2; snapshots.json d772341be777829ff5cec698eae2c938e29abcf265eb5b26e96c3b9686453759. Includes executed source, prior audit/check_spec dependencies, per-snapshot weighted sums, per-parent summaries, run log and README. Reproduce with separately verified prior archive adjacent to extraction directory: OPENBLAS_NUM_THREADS=1 python -u review.py. Raw/source GitHub sync outstanding, no independent execution.
