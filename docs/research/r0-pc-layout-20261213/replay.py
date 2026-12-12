@@ -4,7 +4,7 @@ from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from analyze import rows,modes
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'r0-pc-20261212'/'mobile'))
-from mobile_check_p import world,energy,depth,NB,joined,forward_rate
+from mobile_check_p import world,energy,depth,NB,joined,forward_rate,DIR,MASK,BATHS
 def dist(i,j):return abs(i//8-j//8)+abs(i%8-j%8)
 def unpack(x):return [int(d,16) for d in x]
 def inspect(r):
