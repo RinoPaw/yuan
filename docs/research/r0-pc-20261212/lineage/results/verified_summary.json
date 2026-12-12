@@ -1,0 +1,828 @@
+{
+  "worlds": 8,
+  "snapshots_checked": 32,
+  "records": 63974,
+  "births": 29587,
+  "total_draws": 786432,
+  "max_mc_z": 2.2835491070060017,
+  "aggregates": [
+    {
+      "variant": 0,
+      "scored": 10413,
+      "variable": 774,
+      "observed_sums": [
+        189,
+        36,
+        137
+      ],
+      "expected_sums": [
+        187.33333333333334,
+        39.0,
+        135.33333333333334
+      ],
+      "exact_aba_bounds": [
+        167,
+        212
+      ],
+      "variable_endings": 45,
+      "worlds_with_support": 1,
+      "worlds_above_expectation": 4
+    },
+    {
+      "variant": 1,
+      "scored": 10413,
+      "variable": 504,
+      "observed_sums": [
+        189,
+        36,
+        137
+      ],
+      "expected_sums": [
+        186.5,
+        38.75,
+        134.5
+      ],
+      "exact_aba_bounds": [
+        170,
+        206
+      ],
+      "variable_endings": 36,
+      "worlds_with_support": 0,
+      "worlds_above_expectation": 5
+    },
+    {
+      "variant": 2,
+      "scored": 10413,
+      "variable": 141,
+      "observed_sums": [
+        189,
+        36,
+        137
+      ],
+      "expected_sums": [
+        188.5,
+        36.5,
+        136.0
+      ],
+      "exact_aba_bounds": [
+        185,
+        192
+      ],
+      "variable_endings": 7,
+      "worlds_with_support": 0,
+      "worlds_above_expectation": 2
+    }
+  ],
+  "cases": [
+    {
+      "seed": 160,
+      "variant": 0,
+      "scored": 1374,
+      "variable": 137,
+      "observed": [
+        23,
+        5,
+        19
+      ],
+      "expected": [
+        22.5,
+        6.5,
+        18.0
+      ],
+      "means": [
+        22.496429443359375,
+        6.5169677734375,
+        18.0006103515625
+      ],
+      "upper_tail_draw_counts": [
+        16386,
+        24648,
+        10270
+      ],
+      "exact_aba_bounds": [
+        20,
+        25
+      ],
+      "variable_endings": 5
+    },
+    {
+      "seed": 160,
+      "variant": 1,
+      "scored": 1374,
+      "variable": 82,
+      "observed": [
+        23,
+        5,
+        19
+      ],
+      "expected": [
+        22.5,
+        6.5,
+        18.0
+      ],
+      "means": [
+        22.506256103515625,
+        6.514404296875,
+        18.002349853515625
+      ],
+      "upper_tail_draw_counts": [
+        16442,
+        24668,
+        10236
+      ],
+      "exact_aba_bounds": [
+        20,
+        25
+      ],
+      "variable_endings": 5
+    },
+    {
+      "seed": 160,
+      "variant": 2,
+      "scored": 1374,
+      "variable": 20,
+      "observed": [
+        23,
+        5,
+        19
+      ],
+      "expected": [
+        22.0,
+        5.0,
+        18.0
+      ],
+      "means": [
+        21.994903564453125,
+        5.0,
+        17.994903564453125
+      ],
+      "upper_tail_draw_counts": [
+        8126,
+        32768,
+        8126
+      ],
+      "exact_aba_bounds": [
+        21,
+        23
+      ],
+      "variable_endings": 2
+    },
+    {
+      "seed": 161,
+      "variant": 0,
+      "scored": 1305,
+      "variable": 80,
+      "observed": [
+        18,
+        1,
+        11
+      ],
+      "expected": [
+        18.5,
+        1.0,
+        11.500000000000002
+      ],
+      "means": [
+        18.492889404296875,
+        1.0,
+        11.492889404296875
+      ],
+      "upper_tail_draw_counts": [
+        21743,
+        32768,
+        21743
+      ],
+      "exact_aba_bounds": [
+        16,
+        22
+      ],
+      "variable_endings": 6
+    },
+    {
+      "seed": 161,
+      "variant": 1,
+      "scored": 1305,
+      "variable": 52,
+      "observed": [
+        18,
+        1,
+        11
+      ],
+      "expected": [
+        18.5,
+        1.0,
+        11.500000000000002
+      ],
+      "means": [
+        18.48309326171875,
+        1.0,
+        11.48309326171875
+      ],
+      "upper_tail_draw_counts": [
+        21641,
+        32768,
+        21641
+      ],
+      "exact_aba_bounds": [
+        17,
+        21
+      ],
+      "variable_endings": 4
+    },
+    {
+      "seed": 161,
+      "variant": 2,
+      "scored": 1305,
+      "variable": 19,
+      "observed": [
+        18,
+        1,
+        11
+      ],
+      "expected": [
+        17.5,
+        1.0,
+        10.5
+      ],
+      "means": [
+        17.50213623046875,
+        1.0,
+        10.50213623046875
+      ],
+      "upper_tail_draw_counts": [
+        16454,
+        32768,
+        16454
+      ],
+      "exact_aba_bounds": [
+        17,
+        18
+      ],
+      "variable_endings": 1
+    },
+    {
+      "seed": 162,
+      "variant": 0,
+      "scored": 1250,
+      "variable": 70,
+      "observed": [
+        16,
+        2,
+        13
+      ],
+      "expected": [
+        16.75,
+        2.0,
+        13.75
+      ],
+      "means": [
+        16.7532958984375,
+        2.0,
+        13.7532958984375
+      ],
+      "upper_tail_draw_counts": [
+        27943,
+        32768,
+        27943
+      ],
+      "exact_aba_bounds": [
+        14,
+        20
+      ],
+      "variable_endings": 6
+    },
+    {
+      "seed": 162,
+      "variant": 1,
+      "scored": 1250,
+      "variable": 39,
+      "observed": [
+        16,
+        2,
+        13
+      ],
+      "expected": [
+        15.75,
+        2.0,
+        12.75
+      ],
+      "means": [
+        15.756256103515625,
+        2.0,
+        12.756256103515625
+      ],
+      "upper_tail_draw_counts": [
+        20656,
+        32768,
+        20656
+      ],
+      "exact_aba_bounds": [
+        15,
+        17
+      ],
+      "variable_endings": 2
+    },
+    {
+      "seed": 162,
+      "variant": 2,
+      "scored": 1250,
+      "variable": 14,
+      "observed": [
+        16,
+        2,
+        13
+      ],
+      "expected": [
+        16.0,
+        2.0,
+        13.0
+      ],
+      "means": [
+        16.0,
+        2.0,
+        13.0
+      ],
+      "upper_tail_draw_counts": [
+        32768,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        16,
+        16
+      ],
+      "variable_endings": 0
+    },
+    {
+      "seed": 163,
+      "variant": 0,
+      "scored": 1310,
+      "variable": 86,
+      "observed": [
+        30,
+        4,
+        24
+      ],
+      "expected": [
+        29.166666666666668,
+        4.0,
+        23.166666666666668
+      ],
+      "means": [
+        29.172515869140625,
+        4.0,
+        23.172515869140625
+      ],
+      "upper_tail_draw_counts": [
+        13099,
+        32768,
+        13099
+      ],
+      "exact_aba_bounds": [
+        26,
+        34
+      ],
+      "variable_endings": 8
+    },
+    {
+      "seed": 163,
+      "variant": 1,
+      "scored": 1310,
+      "variable": 55,
+      "observed": [
+        30,
+        4,
+        24
+      ],
+      "expected": [
+        28.916666666666668,
+        4.0,
+        22.916666666666668
+      ],
+      "means": [
+        28.918701171875,
+        4.0,
+        22.918701171875
+      ],
+      "upper_tail_draw_counts": [
+        9370,
+        32768,
+        9370
+      ],
+      "exact_aba_bounds": [
+        27,
+        32
+      ],
+      "variable_endings": 5
+    },
+    {
+      "seed": 163,
+      "variant": 2,
+      "scored": 1310,
+      "variable": 20,
+      "observed": [
+        30,
+        4,
+        24
+      ],
+      "expected": [
+        30.0,
+        4.0,
+        24.0
+      ],
+      "means": [
+        30.003082275390625,
+        4.0,
+        24.003082275390625
+      ],
+      "upper_tail_draw_counts": [
+        24615,
+        32768,
+        24615
+      ],
+      "exact_aba_bounds": [
+        29,
+        31
+      ],
+      "variable_endings": 2
+    },
+    {
+      "seed": 164,
+      "variant": 0,
+      "scored": 1227,
+      "variable": 100,
+      "observed": [
+        29,
+        5,
+        25
+      ],
+      "expected": [
+        28.333333333333336,
+        5.0,
+        24.333333333333336
+      ],
+      "means": [
+        28.326934814453125,
+        5.0,
+        24.326934814453125
+      ],
+      "upper_tail_draw_counts": [
+        13493,
+        32768,
+        13493
+      ],
+      "exact_aba_bounds": [
+        27,
+        30
+      ],
+      "variable_endings": 3
+    },
+    {
+      "seed": 164,
+      "variant": 1,
+      "scored": 1227,
+      "variable": 73,
+      "observed": [
+        29,
+        5,
+        25
+      ],
+      "expected": [
+        28.5,
+        5.0,
+        24.5
+      ],
+      "means": [
+        28.49835205078125,
+        5.0,
+        24.49835205078125
+      ],
+      "upper_tail_draw_counts": [
+        16314,
+        32768,
+        16314
+      ],
+      "exact_aba_bounds": [
+        27,
+        30
+      ],
+      "variable_endings": 3
+    },
+    {
+      "seed": 164,
+      "variant": 2,
+      "scored": 1227,
+      "variable": 25,
+      "observed": [
+        29,
+        5,
+        25
+      ],
+      "expected": [
+        29.0,
+        5.0,
+        25.0
+      ],
+      "means": [
+        29.0,
+        5.0,
+        25.0
+      ],
+      "upper_tail_draw_counts": [
+        32768,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        29,
+        29
+      ],
+      "variable_endings": 0
+    },
+    {
+      "seed": 165,
+      "variant": 0,
+      "scored": 1281,
+      "variable": 51,
+      "observed": [
+        26,
+        6,
+        10
+      ],
+      "expected": [
+        27.333333333333332,
+        7.0,
+        11.833333333333332
+      ],
+      "means": [
+        27.3316650390625,
+        7.004425048828125,
+        11.827362060546875
+      ],
+      "upper_tail_draw_counts": [
+        31416,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        25,
+        30
+      ],
+      "variable_endings": 5
+    },
+    {
+      "seed": 165,
+      "variant": 1,
+      "scored": 1281,
+      "variable": 36,
+      "observed": [
+        26,
+        6,
+        10
+      ],
+      "expected": [
+        27.333333333333332,
+        7.0,
+        11.833333333333332
+      ],
+      "means": [
+        27.338653564453125,
+        6.99920654296875,
+        11.83892822265625
+      ],
+      "upper_tail_draw_counts": [
+        31406,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        25,
+        30
+      ],
+      "variable_endings": 5
+    },
+    {
+      "seed": 165,
+      "variant": 2,
+      "scored": 1281,
+      "variable": 7,
+      "observed": [
+        26,
+        6,
+        10
+      ],
+      "expected": [
+        26.5,
+        6.0,
+        10.5
+      ],
+      "means": [
+        26.502471923828125,
+        6.0,
+        10.502471923828125
+      ],
+      "upper_tail_draw_counts": [
+        32768,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        26,
+        27
+      ],
+      "variable_endings": 1
+    },
+    {
+      "seed": 166,
+      "variant": 0,
+      "scored": 1345,
+      "variable": 136,
+      "observed": [
+        31,
+        10,
+        22
+      ],
+      "expected": [
+        26.75,
+        8.25,
+        18.25
+      ],
+      "means": [
+        26.754638671875,
+        8.23956298828125,
+        18.24749755859375
+      ],
+      "upper_tail_draw_counts": [
+        126,
+        1954,
+        241
+      ],
+      "exact_aba_bounds": [
+        23,
+        31
+      ],
+      "variable_endings": 8
+    },
+    {
+      "seed": 166,
+      "variant": 1,
+      "scored": 1345,
+      "variable": 96,
+      "observed": [
+        31,
+        10,
+        22
+      ],
+      "expected": [
+        27.0,
+        8.5,
+        18.5
+      ],
+      "means": [
+        26.992401123046875,
+        8.49542236328125,
+        18.493133544921875
+      ],
+      "upper_tail_draw_counts": [
+        276,
+        4004,
+        518
+      ],
+      "exact_aba_bounds": [
+        23,
+        31
+      ],
+      "variable_endings": 8
+    },
+    {
+      "seed": 166,
+      "variant": 2,
+      "scored": 1345,
+      "variable": 15,
+      "observed": [
+        31,
+        10,
+        22
+      ],
+      "expected": [
+        31.0,
+        10.0,
+        22.0
+      ],
+      "means": [
+        31.0,
+        10.0,
+        22.0
+      ],
+      "upper_tail_draw_counts": [
+        32768,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        31,
+        31
+      ],
+      "variable_endings": 0
+    },
+    {
+      "seed": 167,
+      "variant": 0,
+      "scored": 1321,
+      "variable": 114,
+      "observed": [
+        16,
+        3,
+        13
+      ],
+      "expected": [
+        18.0,
+        5.25,
+        14.5
+      ],
+      "means": [
+        18.0045166015625,
+        5.25274658203125,
+        14.49798583984375
+      ],
+      "upper_tail_draw_counts": [
+        32768,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        16,
+        20
+      ],
+      "variable_endings": 4
+    },
+    {
+      "seed": 167,
+      "variant": 1,
+      "scored": 1321,
+      "variable": 71,
+      "observed": [
+        16,
+        3,
+        13
+      ],
+      "expected": [
+        18.0,
+        4.75,
+        14.5
+      ],
+      "means": [
+        18.001983642578125,
+        4.7615966796875,
+        14.5009765625
+      ],
+      "upper_tail_draw_counts": [
+        32768,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        16,
+        20
+      ],
+      "variable_endings": 4
+    },
+    {
+      "seed": 167,
+      "variant": 2,
+      "scored": 1321,
+      "variable": 21,
+      "observed": [
+        16,
+        3,
+        13
+      ],
+      "expected": [
+        16.5,
+        3.5,
+        13.0
+      ],
+      "means": [
+        16.501373291015625,
+        3.501373291015625,
+        13.0
+      ],
+      "upper_tail_draw_counts": [
+        32768,
+        32768,
+        32768
+      ],
+      "exact_aba_bounds": [
+        16,
+        17
+      ],
+      "variable_endings": 1
+    }
+  ],
+  "code_sha256": {
+    "yuan_lineage_observer.cpp": "45fdddc193f642e069003070a3f059158584efeb88e574a1a1bd74138413a777",
+    "yuan_lineage_bounds.cpp": "5339a72065394b34a8326695f3c57ac19a6de70e510299abb43291b20a797bd1",
+    "yuan_lineage_protocol.txt": "6665f0a35fbfcfbf6d1c45f6dca4fe17ec1ce673e8c8469c34fb49d1701cfa44",
+    "yuan_lineage_verify.py": "3c9d38bbfbcb1443fcf9ea5f837b237c1fdf379aaf68665c7e93766985ff2cca"
+  }
+}
