@@ -9,6 +9,7 @@ For a factual lookup, cite the primary record. Stop there if it answers the ques
 - Before each experiment, record the four R0 admission answers in the protocol. Define causal tests, controls, scale and lineage identity. Freeze the protocol, splits, primary metrics and acceptance criteria.
 - Explain major model changes and record proposed charter amendments separately. Obtain owner approval before either change. Keep all 32 formal validation seeds frozen. Their use requires P6 admission and explicit approval of the frozen confirmation protocol.
 - Preserve the original protocol, code revision, parameters, seeds, raw results, audits, failures and negative findings. Separate development, calibration, reproduction and independent confirmation.
+- Deterministically reconstructible intermediate files, duplicate extractions and replay outputs, temporary build artifacts and caches may be deleted directly after verifying the required primary evidence and reproducibility inputs are retained. Archive each durable evidence item once; record cleanup scope and retained hashes. Do not delete unique evidence or failed-run records under this rule, or rewrite Git history.
 - Prefer local computation. Within the approved design, parallelize independent experiments and resolve routine implementation errors. Record how findings affect the unified programme and update the map when warranted.
 
 ## Operations
