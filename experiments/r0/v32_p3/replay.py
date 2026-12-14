@@ -27,8 +27,12 @@ def read(path):
         yield from csv.DictReader(f)
 
 
-def replay(out, positive):
-    if positive:
+def replay(out, positive, interior=False):
+    if interior:
+        # First positive early branch under DRIVE with both ends in the central 4x4.
+        # This outcome-selected case tests the regional subtraction code only.
+        ids, window, rep = {256}, 2, 3
+    elif positive:
         # Select for branch coverage only. Never reuse this stratum for inference.
         case = next(row for row in read(out/"branches.csv")
                     if row["arm"] in ("L", "R") and row["chem"] == "1")
@@ -50,7 +54,7 @@ def replay(out, positive):
     header = out / "v31_core.hpp"
     pinned = (SRC/"v31.cpp").read_bytes().replace(b"\r\n", b"\n").split(b"\nint main(")[0]
     assert header.read_bytes() == pinned + b"\n"
-    name = "replay_positive_states" if positive else "replay_states"
+    name = "replay_interior_states" if interior else ("replay_positive_states" if positive else "replay_states")
     exe = out / (name+".exe" if os.name == "nt" else name)
     subprocess.run([os.environ.get("CXX", "g++"), "-O3", "-std=c++17", "-I", str(SRC),
                     "-I", str(out), str(HERE/"replay.cpp"), "-o", str(exe)], check=True)
@@ -111,7 +115,7 @@ def replay(out, positive):
         chemical = dw != 0 and df == -dw
         if dm or df+dw:
             assert abs(dm)+abs(df)+abs(dw) == 1
-            work = -20*dm + ((24*df-12*dw) if h==256 else 6*(df+dw))
+            work = -20*dm + ((24*df-12*dw) if h>=256 else 6*(df+dw))
             metrics["work"] += work
             metrics["abswork"] += abs(work)
         tagged_chemical = False
@@ -143,9 +147,11 @@ def replay(out, positive):
     assert not expected and len(results) == 6*len(ids)
     if positive:
         assert sum(t["tagged_chemical_events"] for t in results) > 0
+    if interior:
+        assert any(t["tagged_abs2"]>0 for t in results)
     return {"pass": True, "branches": len(results), "segments": 3*len(results), "fields": list(FIELDS),
             "accepted_events": sum(r["accepts"] for r in results), "details": results,
-            "scope": ("First L/R row with chem=1 and its matched branches. Coverage test only. "
+            "scope": ("First early interior DRIVE chemical hit, h=256 w=2 r=3. Test only. " if interior else "First L/R row with chem=1 and its matched branches. Coverage test only. "
                       if positive else "Two original parent prefixes, w=0 r=0, L/R across all three rules. ")
                      + "Same native kernel, independently reconstructed event measurements. "
                      "No full-table replay, first-hit audit or independent confirmation.",
@@ -160,12 +166,15 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("outdir", type=Path)
     parser.add_argument("--positive", action="store_true", help="Replay first positive case for coverage only")
+    parser.add_argument("--interior", action="store_true", help="Exercise nonzero regional subtraction")
     args = parser.parse_args()
+    if args.interior and args.positive:
+        parser.error("Pick one replay set")
     dest = args.outdir.resolve(strict=True)
-    target = dest / ("replay_positive.json" if args.positive else "replay.json")
+    target = dest / ("replay_interior.json" if args.interior else "replay_positive.json" if args.positive else "replay.json")
     if target.exists():
         raise FileExistsError(target)
-    report = replay(dest, args.positive)
+    report = replay(dest, args.positive, args.interior)
     with target.open("x", encoding="utf8") as f:
         f.write(json.dumps(report, indent=2)+"\n")
     print(report["branches"], report["segments"], report["accepted_events"])

@@ -51,7 +51,7 @@ def load(path):
           and (frame.other + frame.chem <= frame.slot7).all()
           and (frame.slot7 <= frame.gross).all(), "event count inconsistency")
     check((frame.abswork >= frame.work.abs()).all(), "net exceeds absolute work")
-    frame.sort_values(KEY, inplace=True)
+    frame = frame.sort_values(KEY)
     step = 3*3*4*3
     h, w = (frame[k].to_numpy()[::step] for k in ("h", "w"))
     values = frame[list(RAW)].to_numpy(dtype=float).reshape(-1, 3, 3, 4, 3, len(RAW))
