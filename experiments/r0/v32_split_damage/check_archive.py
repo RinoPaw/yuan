@@ -33,7 +33,7 @@ def integrity(z):
         with z.open(name) as f:
             require(hashlib.file_digest(f, 'sha256').hexdigest() == sha, name)
     reports = {}
-    for label in ('summary', 'verify', 'hazard', 'replay', 'lineage'):
+    for label in ('summary', 'verify', 'hazard', 'replay', 'lineage', 'second'):
         data = reports[label] = json.loads(z.read(label+'.json'))
         if label != 'summary' or 'pass' in data:
             require(data['pass'] is True, (label, 'verification failed'))
@@ -42,6 +42,9 @@ def integrity(z):
                 require(sha == manifest[name], (label, name))
         if 'branches_sha256' in data:
             require(data['branches_sha256'] == manifest['branches.csv'], (label, 'branches.csv'))
+    initial = reports['hazard']['input_sha256']
+    for name in ('hazards', 'selected'):
+        require(initial[name] == manifest[name + '.csv'], name + ' digest')
     return reports
 
 
@@ -89,10 +92,40 @@ def contrasts(cells):
     return {'KL2': k2-l2, 'deltaKL': dk, 'deltaRK': dr, 'I': interaction}
 
 
+def verify_paths(z, parents, report):
+    keys = set()
+    bins = {}
+    for row in rows(z, 'second.csv'):
+        h, m, c, k = int(row['h']), int(row['m']), row['contrast'], row['metric']
+        key = (h, m, c, k)
+        require(key not in keys and h in parents and m in (1, 2)
+                and c in ('KL', 'RK') and k in METRICS, ('second step key', key))
+        keys.add(key)
+        delta = (float(row['keep'])-float(row['cut']))*(1 if c == 'KL' else -1)
+        parts = ('own', 'adj_forward', 'adj_reverse', 'site', 'passive')
+        require(abs(delta-float(row['full'])) <= 1e-14
+                and abs(delta-math.fsum(float(row[t]) for t in parts)) <= 1e-14,
+                ('second step sum', key))
+        require(float(row['passive']) == 0 and (m == 2 or
+                float(row['adj_forward']) == float(row['adj_reverse']) == 0),
+                ('exact zero', key))
+        for term in ('full', *parts):
+            label = ('DRIVE' if h >= 8192 else 'EQ', f'm{m}', c, k, term)
+            bins.setdefault(label, []).append(float(row[term]))
+    require(len(keys) == 8*len(parents) == report['rows'], 'path count')
+    for (bath, mode, c, k, term), col in bins.items():
+        res = report['results'][bath][mode][c][k][term]
+        require(abs(math.fsum(col)/len(col)-res['mean']) < 1e-16
+                and res['positive'] == sum(v > 1e-14 for v in col)
+                and res['negative'] == sum(v < -1e-14 for v in col)
+                and res['near_zero'] == sum(abs(v) <= 1e-14 for v in col), 'path summary')
+
+
 def audit(path):
     with zipfile.ZipFile(path) as z:
         reports = integrity(z)
         sums = parent_sums(z)
+        verify_paths(z, sums, reports['second'])
     summary = reports['summary']
     count = 6*REPS*len(sums)
     for item, key, expected in [(summary, 'branches', count), (summary, 'rows', count),
