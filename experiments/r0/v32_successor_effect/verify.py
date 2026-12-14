@@ -66,12 +66,15 @@ def measure(grid):
     return energy, eligible
 
 
-def audit_state(row):
+def audit_state(row, keys=KEYS, full_window=False):
     (h, w, t, b, d, origin, prev_origin, prev_t, broken, px, py, x, y,
      inner, near, ready, energy, contacts, occupied) = map(int, row[:-2])
     sites, bits = row[-2:]
-    check((h, w) in KEYS, "invalid parent/window")
-    check(200000*(1+w) <= t < 200000*(2+w) + (w == 3), "selection time")
+    check((h, w) in keys, "invalid parent/window")
+    if full_window:
+        check(w == 0 and 200000 <= t <= 1000000, "selection time")
+    else:
+        check(200000*(1+w) <= t < 200000*(2+w) + (w == 3), "selection time")
     check(origin in (6, 7) and prev_origin in (6, 7), "birth channel")
     # One proposal cannot both replace material and form/break a bond.
     check(0 < prev_t < broken < t-1, "predecessor event order")

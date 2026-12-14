@@ -52,11 +52,18 @@ def state(sites, bits):
     return s, bound, energy, legal
 
 
-def replay(out):
+def replay(out, chemical=False):
+    per_bath = 8192 if chemical else 384
+
+    def seed(h, w):
+        if chemical:
+            return 76000000+32*h
+        return 1880001+16*h+4*w
+
     selected = {}
     for row in read(out/'selected.csv'):
         h, w = int(row['h']), int(row['w'])
-        key = h//384
+        key = h//per_bath
         if key not in selected or (h, w) < selected[key][:2]:
             selected[key] = h, w, row
     assert set(selected) == {0, 1}
@@ -71,7 +78,7 @@ def replay(out):
     assert len(refs) == 36
     lines = []
     for (h,w),r in cases.items():
-        lines.append(f"{h} {w} {r['t']} {r['b']} {r['d']} {1880001+16*h+4*w} "
+        lines.append(f"{h} {w} {r['t']} {r['b']} {r['d']} {seed(h, w)} "
                      f"{r['origin']} {r['sites']} {r['bits']}\n")
     core = out/'v31_core.hpp'
     assert core.read_bytes() == (SRC/'v31.cpp').read_bytes().replace(
@@ -79,7 +86,7 @@ def replay(out):
     exe = out/('replay_states.exe' if os.name == 'nt' else 'replay_states')
     subprocess.run([os.environ.get('CXX', 'g++'), '-std=c++17', '-O3', '-I', str(out),
                     '-I', str(SRC), str(HERE/'replay.cpp'), '-o', str(exe)], check=True)
-    proc = subprocess.run([str(exe)], input=''.join(lines), text=True, capture_output=True, check=True)
+    proc = subprocess.run([str(exe)] + (['chemical'] if chemical else []), input=''.join(lines), text=True, capture_output=True, check=True)
     details = []
     max_error = 0.0
     for line in proc.stdout.splitlines():
@@ -116,7 +123,7 @@ def replay(out):
             assert t == BOUNDARIES[phase] and digest == int(fields[2])
             assert pulse == (arm != 'K')
             ref = refs.pop((h,w,m,arm,phase))
-            assert int(ref['seed']) == 1880001+16*h+4*w and ref['origin'] == r['origin']
+            assert int(ref['seed']) == seed(h, w) and ref['origin'] == r['origin']
             expected = dict(metrics, present=int(b in bound), hash=digest,
                             support=support if phase == 1 else -1)
             for k, v in expected.items():
@@ -143,9 +150,9 @@ def replay(out):
             assert PAIR[frozenset((i, i+DIRECTION[o%4]))] == edge
         df, dw = (after.count(x)-s.count(x) for x in (9,10))
         dm = s.count(0)-after.count(0)-df-dw
-        chemical = dw != 0 and df == -dw
-        assert chemical == (a in (3,5,7))
-        work = -20*dm+((24*df-12*dw) if h>=384 else 6*(df+dw))
+        is_reaction = dw != 0 and df == -dw
+        assert is_reaction == (a in (3,5,7))
+        work = -20*dm+((24*df-12*dw) if h>=per_bath else 6*(df+dw))
         if a != 4:
             work = 0
             assert dm == 0 and df+dw == 0
@@ -163,7 +170,7 @@ def replay(out):
             accepted += 1
             metrics['work'] += work
             metrics['abswork'] += abs(work)
-            if chemical:
+            if is_reaction:
                 metrics['gross'] += 1
                 metrics['slot7'] += a==7
                 if a == 7:
@@ -196,7 +203,7 @@ if __name__ == '__main__':
     dest = folder/'replay.json'
     if dest.exists():
         raise FileExistsError(dest)
-    result = replay(folder)
+    result = replay(folder, chemical="--chemical" in sys.argv[2:])
     with dest.open('x',encoding='utf8') as f:
         f.write(json.dumps(result, indent=2)+'\n')
     print({k:v for k,v in result.items() if k not in ('details','sha256')})

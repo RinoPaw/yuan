@@ -8,13 +8,18 @@ void emit(KineticWorld& w, const RelEvent& e, int tick) {
          << ' ' << w.config() << ' ' << w.bitstr() << '\n';
 }
 
-int main() {
+int main(int argc, char **argv) {
+    bool chemical=(argc==2 && string(argv[1])=="chemical");
     ios::sync_with_stdio(false);
     int h,win,t,b,d,seed,origin;
     string sites,bits;
     while (cin>>h>>win>>t>>b>>d>>seed>>origin>>sites>>bits) {
-        assert(h>=0 && h<768 && seed==1880001+16*h+4*win);
-        KineticWorld parent(8,2,h/384,174001+h);
+        if (chemical) {
+            assert(h>=0 && h<16384 && seed==76000000+32*h && win==0 && origin==7);
+        } else {
+            assert(h>=0 && h<768 && seed==1880001+16*h+4*win);
+        }
+        KineticWorld parent(8,2,h/(chemical?8192:384),(chemical?73100000:174001)+h);
         for(int s=1;s<t;s++) parent.advance(s);
         auto birth=parent.sample();
         assert(birth.q && birth.key.a==origin && birth.bit==b && !parent.bits[b]);

@@ -23,7 +23,9 @@ def require(ok, cause):
         raise ValueError(cause)
 
 
-def load(path):
+def load(path, chemical=False):
+    repeats = 32 if chemical else 4
+    rows = 2 * 3 * repeats * 3
     df = pd.read_csv(path, dtype={'hash': str}, converters={'prob': float})
     require(set(df) == set(KEY + ['origin', 'seed', 'hash', *METRICS]), 'column names')
     if not len(df):
@@ -33,14 +35,16 @@ def load(path):
         require(pd.api.types.is_integer_dtype(df[k]), 'non-integer ' + k)
     require(df['hash'].str.fullmatch('[0-9]{1,20}').all()
             and df['hash'].map(int).max() < 2**64, 'invalid terminal hash')
-    for k, lo, hi in [('h', 0, 767), ('w', 0, 3), ('m', 1, 2), ('r', 0, 3),
-                      ('phase', 0, 2), ('origin', 6, 7), ('present', 0, 1)]:
+    for k, lo, hi in [('h', 0, 16383 if chemical else 767), ('w', 0, 0 if chemical else 3),
+                      ('m', 1, 2), ('r', 0, repeats-1),
+                      ('phase', 0, 2), ('origin', 7 if chemical else 6, 7), ('present', 0, 1)]:
         require(df[k].between(lo, hi).all(), k + ' outside protocol')
     require(df.arm.isin(ARMS).all() and not df.duplicated(KEY).any(), 'branch keys')
     groups = df.groupby(['h', 'w'])
-    require((groups.size() == ROWS).all() and (groups.origin.nunique() == 1).all(),
+    require((groups.size() == rows).all() and (groups.origin.nunique() == 1).all(),
             'incomplete window or inconsistent origin')
-    require((df.seed == 1880001+16*df.h+4*df.w+df.r).all(), 'unpaired seeds')
+    base_seed = 76000000+32*df.h if chemical else 1880001+16*df.h+4*df.w
+    require((df.seed == base_seed+df.r).all(), 'unpaired seeds')
     require((df.direct >= 0).all() and (df.birth >= 0).all()
             and (df.direct+df.birth <= df.slot7).all() and (df.slot7 <= df.gross).all()
             and (df.net.abs() <= df.gross).all() and (df.work.abs() <= df.abswork).all(),
@@ -53,8 +57,8 @@ def load(path):
             and (a.birth <= a.support).all(), 'inconsistent downstream opportunity')
     # Sorted keys let each complete window have fixed axes: mode, arm, repeat, phase.
     df = df.sort_values(KEY)
-    index = df[['h', 'w', 'origin']].to_numpy()[::ROWS]
-    x = df[list(METRICS)].to_numpy(dtype=float).reshape(-1, 2, 3, 4, 3, len(METRICS))
+    index = df[['h', 'w', 'origin']].to_numpy()[::rows]
+    x = df[list(METRICS)].to_numpy(dtype=float).reshape(-1, 2, 3, repeats, 3, len(METRICS))
     for k in ['direct', 'birth', 'slot7', 'gross', 'abswork']:
         require((x[..., 0, METRICS.index(k)] <= x[..., 1, METRICS.index(k)]).all(),
                 'main phase must include early ' + k)
@@ -121,11 +125,20 @@ def match(main, drive):
     return tests
 
 
-def analyze(path):
-    index, x = load(path)
+def analyze(path, chemical=False):
+    index, x = load(path, chemical)
     h, w, origin = index.T
     coverage, matching, results, by_origin = {}, {}, {}, {}
     for b, bath in enumerate(BATHS):
+        if chemical:
+            mask = h//8192 == b
+            parents = int(mask.sum())  # exactly one w=0 per selected parent
+            coverage[bath] = dict(parents=parents, screened=8192, fraction=parents/8192,
+                                  passed=parents >= 64)
+            results[bath] = {label: summarize(h[mask], x[mask], p, b == 1 and p == 1)
+                             for p, label in enumerate(PHASES)}
+            matching[bath] = match(results[bath]['main'], b == 1)
+            continue
         mask = h//384 == b
         grid = np.zeros((384, 4), bool)
         grid[h[mask] % 384, w[mask]] = True
@@ -156,7 +169,8 @@ def analyze(path):
     return dict(status=status, statistical_positive=status == 'screen_positive',
                 coverage_ok=coverage_ok, matching_ok=matching_ok, all_lower_positive=lower_ok,
                 kl_positive=kl_ok, primary=primary, coverage=coverage, matching=matching,
-                results=results, by_origin=by_origin, branches=len(h)*24, rows=len(h)*ROWS,
+                results=results, by_origin=by_origin, branches=len(h)*(192 if chemical else 24),
+                rows=len(h)*(576 if chemical else ROWS),
                 branches_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
                 definitions=dict(phases=['1..1024', '1..4096', '4097..32768'],
                                  modes=['m1 uniform', 'm2 context'], units='work in 1/20 kBT',
@@ -167,7 +181,7 @@ def analyze(path):
 
 if __name__ == '__main__':
     out = Path(sys.argv[1]).resolve(strict=True)
-    result = analyze(out/'branches.csv')
+    result = analyze(out/'branches.csv', chemical='--chemical' in sys.argv[2:])
     with (out/'summary.json').open('x', encoding='utf-8') as f:
         json.dump(result, f, indent=2, allow_nan=False)
         f.write('\n')
