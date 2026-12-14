@@ -91,7 +91,7 @@ def match(stats, drive):
 
 
 def parent_means(out):
-    data = pd.read_csv(out/'branches.csv', dtype={'hash': str}, float_precision='round_trip')
+    data = pd.read_csv(out/'branches.csv', dtype={'hash': str}, converters={'prob': float})
     selected = pd.read_csv(out/'selected.csv', usecols=['h'])
     parents = np.sort(selected.h.to_numpy())
     require(len(parents) == len(set(parents)) and len(data) == len(parents)*1536, 'branch total')
