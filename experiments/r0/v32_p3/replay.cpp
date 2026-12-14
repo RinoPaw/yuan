@@ -5,10 +5,10 @@
 
 int main() {
     ios::sync_with_stdio(false);
-    int h,t,target,l0,l1,r0,r1;
+    int h,seed,t,target,l0,l1,r0,r1;
     string sites,bits;
-    while (cin>>h>>t>>target>>l0>>l1>>r0>>r1>>sites>>bits) {
-        assert(h==0 || h==256);
+    while (cin>>h>>seed>>t>>target>>l0>>l1>>r0>>r1>>sites>>bits) {
+        assert(0<=h && h<512 && 0<=seed-(1531001+16*h) && seed-(1531001+16*h)<16);
         KineticWorld parent(8,0,h/256,139001+h);
         for (int s=1;s<t;s++) parent.advance(s);
         auto last=parent.sample();
@@ -19,7 +19,7 @@ int main() {
         for (int m=0;m<3;m++) for (char arm : {'L','R'}) {
             auto w=parent;
             w.law=m;
-            w.rng.seed(1531001+16*h); // w=0 and r=0
+            w.rng.seed(seed);
             for (int b : {target,arm=='L'?l0:r0,arm=='L'?l1:r1}) {
                 auto [i,j,d]=w.edges[b];
                 auto rm=w.propose_rel(6,i,d);

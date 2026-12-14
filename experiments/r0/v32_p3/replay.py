@@ -4,13 +4,13 @@ Run python replay.py OUTDIR with selected.csv, branches.csv and the verified
 P2 v31_core.hpp. CXX selects the matching compiler. Reuses the stochastic
 kernel. No new seeds or observations enter the statistical analysis.
 """
+import argparse
 import csv
 import hashlib
 import json
 import os
 from pathlib import Path
 import subprocess
-import sys
 
 HERE = Path(__file__).resolve().parent
 SRC = HERE.parents[2] / "continuous_life/substrate"
@@ -24,23 +24,34 @@ FIELDS = ("ready", "chem", "passive", "spatial", "alive", "other",
 
 def read(path):
     with path.open(encoding="utf8", newline="") as f:
-        for row in csv.DictReader(f):
-            if row["h"] in ("0", "256") and row["w"] == "0":
-                yield row
+        yield from csv.DictReader(f)
 
 
-def replay(out):
-    selected = {int(row["h"]): row for row in read(out/"selected.csv")}
-    inputs = ["h", "t", "target", "l0", "l1", "r0", "r1", "sites", "bits"]
-    assert set(selected) == {0, 256}
+def replay(out, positive):
+    if positive:
+        # Select for branch coverage only. Never reuse this stratum for inference.
+        case = next(row for row in read(out/"branches.csv")
+                    if row["arm"] in ("L", "R") and row["chem"] == "1")
+        ids = {int(case["h"])}
+        window, rep = int(case["w"]), int(case["r"])
+    else:
+        ids, window, rep = {0, 256}, 0, 0
+    selected = {int(row["h"]): row for row in read(out/"selected.csv")
+                if int(row["h"]) in ids and int(row["w"]) == window}
+    inputs = ["h", "seed", "t", "target", "l0", "l1", "r0", "r1", "sites", "bits"]
+    assert set(selected) == ids
+    for h,row in selected.items():
+        row["seed"] = str(1531001+16*h+4*window+rep)
     stdin = "".join(" ".join(row[k] for k in inputs)+"\n" for row in selected.values())
     expected = {(int(row["h"]), int(row["m"]), row["arm"], int(row["phase"])): row
-                for row in read(out/"branches.csv") if row["r"] == "0" and row["arm"] in "LR"}
-    assert len(expected) == 36
+                for row in read(out/"branches.csv") if int(row["h"]) in ids
+                and int(row["w"]) == window and int(row["r"]) == rep and row["arm"] in ("L", "R")}
+    assert len(expected) == 18*len(ids)
     header = out / "v31_core.hpp"
     pinned = (SRC/"v31.cpp").read_bytes().replace(b"\r\n", b"\n").split(b"\nint main(")[0]
     assert header.read_bytes() == pinned + b"\n"
-    exe = out / ("replay_states.exe" if os.name == "nt" else "replay_states")
+    name = "replay_positive_states" if positive else "replay_states"
+    exe = out / (name+".exe" if os.name == "nt" else name)
     subprocess.run([os.environ.get("CXX", "g++"), "-O3", "-std=c++17", "-I", str(SRC),
                     "-I", str(out), str(HERE/"replay.cpp"), "-o", str(exe)], check=True)
     output = subprocess.run([str(exe)], input=stdin, capture_output=True, text=True, check=True)
@@ -61,13 +72,13 @@ def replay(out):
                         if abs(v%8-i%8)+abs(v//8-i//8) == 1) for i in tags)
             phase = events = 0
             metrics = dict.fromkeys(FIELDS, 0)
-            tally = {"h": h, "m": m, "arm": arm, "accepts": 0, "tag_moves": 0,
-                     "tag_exits": 0, "tagged_chemical_events": 0}
+            tally = {"h": h, "w": window, "r": rep, "m": m, "arm": arm, "accepts": 0, "tag_moves": 0,
+                     "tag_exits": 0, "tagged_chemical_events": 0, "tagged_net2": 0, "tagged_abs2": 0}
             continue
         if line.startswith("end "):
             key = h, m, arm, phase
             ref = expected.pop(key)
-            assert int(ref["seed"]) == 1531001 + 16*h
+            assert ref["seed"] == sched["seed"]
             metrics.update(ready=int(ready), alive=int(len(tags)==2),
                            local=sum(bits[i]=="1" for i in local), hash=int(line.split()[1]))
             for k, value in metrics.items():
@@ -119,18 +130,24 @@ def replay(out):
                     metrics["other"] += 1
         if chemical:
             metrics["gross"] += 1
-            if not tagged_chemical:
-                # A converted resource may travel. Count both its old and its new
-                # interior membership for the doubled regional reaction ledger.
-                regions = [INNER[i] for i in changed for x in (g[i],new[i]) if x in "9a"]
-                assert len(regions) == 2
+            # A converted resource may travel. Count both its old and its new
+            # interior membership for the doubled regional reaction ledger.
+            regions = [INNER[i] for i in changed for x in (g[i],new[i]) if x in "9a"]
+            assert len(regions) == 2
+            if tagged_chemical:
+                tally["tagged_net2"] += dw*sum(regions)
+                tally["tagged_abs2"] += sum(regions)
+            else:
                 metrics["net2"] += dw*sum(regions)
         g, bits = new, nextbits
-    assert not expected and len(results) == 12
-    return {"pass": True, "branches": len(results), "segments": 36, "fields": list(FIELDS),
+    assert not expected and len(results) == 6*len(ids)
+    if positive:
+        assert sum(t["tagged_chemical_events"] for t in results) > 0
+    return {"pass": True, "branches": len(results), "segments": 3*len(results), "fields": list(FIELDS),
             "accepted_events": sum(r["accepts"] for r in results), "details": results,
-            "scope": "Two original parent prefixes, w=0 r=0, L/R across all three rules. "
-                     "Same native kernel, independently reconstructed event measurements. "
+            "scope": ("First L/R row with chem=1 and its matched branches. Coverage test only. "
+                      if positive else "Two original parent prefixes, w=0 r=0, L/R across all three rules. ")
+                     + "Same native kernel, independently reconstructed event measurements. "
                      "No full-table replay, first-hit audit or independent confirmation.",
             "sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in
                        (out/"selected.csv", out/"branches.csv", header, SRC/"v32.cpp",
@@ -140,7 +157,15 @@ def replay(out):
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Requires Python assertions")
-    dest = Path(sys.argv[1]).resolve(strict=True)
-    report = replay(dest)
-    (dest/"replay.json").write_text(json.dumps(report, indent=2)+"\n", encoding="utf8")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("outdir", type=Path)
+    parser.add_argument("--positive", action="store_true", help="Replay first positive case for coverage only")
+    args = parser.parse_args()
+    dest = args.outdir.resolve(strict=True)
+    target = dest / ("replay_positive.json" if args.positive else "replay.json")
+    if target.exists():
+        raise FileExistsError(target)
+    report = replay(dest, args.positive)
+    with target.open("x", encoding="utf8") as f:
+        f.write(json.dumps(report, indent=2)+"\n")
     print(report["branches"], report["segments"], report["accepted_events"])
