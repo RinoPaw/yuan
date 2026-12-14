@@ -58,6 +58,15 @@
       "limit": "看过主结果后的同批回放",
       "depth": "reproduced",
       "query": "Q1"
+    },
+    {
+      "id": "P3-succession",
+      "title": "近端关系接替来源",
+      "url": "../v32_succession/raw.zip",
+      "depth": "reproduced",
+      "anchor": "succession.csv, summary.json#outcomes.DRIVE.middle",
+      "limit": "同一批轨迹的探索性计数，未改变动力学",
+      "query": "Q1"
     }
   ],
   "claims": [
@@ -97,6 +106,15 @@
       ],
       "text": "被动翻转限制了原关系直接调节目标生成的持续时间。",
       "limit": "不能给出经其他路径的干预总效应"
+    },
+    {
+      "id": "C5",
+      "type": "observation",
+      "text": "驱动 R 组主时段末 1731 个已占近端位置中，1707 个来自被动通道。",
+      "limit": "只说明指定位置最后一次成键的来源",
+      "sources": [
+        "P3-succession"
+      ]
     }
   ],
   "hypotheses": [
