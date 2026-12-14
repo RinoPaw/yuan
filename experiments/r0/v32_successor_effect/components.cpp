@@ -1,4 +1,5 @@
 // Read original selection keys. Reconstruct the parents and replay only the main segment.
+#include <map>
 #define V32_LIBRARY
 #include "v32.cpp"
 
