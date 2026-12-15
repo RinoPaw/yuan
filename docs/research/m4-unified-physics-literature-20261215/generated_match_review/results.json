@@ -1,0 +1,361 @@
+{
+  "results": [
+    {
+      "n": 1,
+      "cap": false,
+      "graphs": 1,
+      "forwardPairs": 0,
+      "forwardMatches": 0,
+      "reverseMatches": 0,
+      "frozen": 1,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 0,
+      "birthsWithNewTarget": 0,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 0,
+      "deltaNegative": 0,
+      "newOtherMatches": 0,
+      "lostOtherMatches": 0,
+      "newTargets": 0,
+      "checks": 1,
+      "exampleFrozen": null
+    },
+    {
+      "n": 1,
+      "cap": true,
+      "graphs": 1,
+      "forwardPairs": 0,
+      "forwardMatches": 0,
+      "reverseMatches": 0,
+      "frozen": 1,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 0,
+      "birthsWithNewTarget": 0,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 0,
+      "deltaNegative": 0,
+      "newOtherMatches": 0,
+      "lostOtherMatches": 0,
+      "newTargets": 0,
+      "checks": 1,
+      "exampleFrozen": null
+    },
+    {
+      "n": 2,
+      "cap": false,
+      "graphs": 2,
+      "forwardPairs": 0,
+      "forwardMatches": 0,
+      "reverseMatches": 0,
+      "frozen": 2,
+      "connectedFrozen": 1,
+      "birthsWithNewMatch": 0,
+      "birthsWithNewTarget": 0,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 0,
+      "deltaNegative": 0,
+      "newOtherMatches": 0,
+      "lostOtherMatches": 0,
+      "newTargets": 0,
+      "checks": 1,
+      "exampleFrozen": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "cap": true,
+      "graphs": 2,
+      "forwardPairs": 0,
+      "forwardMatches": 0,
+      "reverseMatches": 0,
+      "frozen": 2,
+      "connectedFrozen": 1,
+      "birthsWithNewMatch": 0,
+      "birthsWithNewTarget": 0,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 0,
+      "deltaNegative": 0,
+      "newOtherMatches": 0,
+      "lostOtherMatches": 0,
+      "newTargets": 0,
+      "checks": 1,
+      "exampleFrozen": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "cap": false,
+      "graphs": 8,
+      "forwardPairs": 3,
+      "forwardMatches": 3,
+      "reverseMatches": 3,
+      "frozen": 4,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 0,
+      "birthsWithNewTarget": 0,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 0,
+      "deltaNegative": 3,
+      "newOtherMatches": 0,
+      "lostOtherMatches": 0,
+      "newTargets": 0,
+      "checks": 16,
+      "exampleFrozen": null
+    },
+    {
+      "n": 3,
+      "cap": true,
+      "graphs": 8,
+      "forwardPairs": 3,
+      "forwardMatches": 3,
+      "reverseMatches": 3,
+      "frozen": 4,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 0,
+      "birthsWithNewTarget": 0,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 0,
+      "deltaNegative": 3,
+      "newOtherMatches": 0,
+      "lostOtherMatches": 0,
+      "newTargets": 0,
+      "checks": 13,
+      "exampleFrozen": null
+    },
+    {
+      "n": 4,
+      "cap": false,
+      "graphs": 64,
+      "forwardPairs": 84,
+      "forwardMatches": 96,
+      "reverseMatches": 96,
+      "frozen": 10,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 48,
+      "birthsWithNewTarget": 24,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 48,
+      "deltaNegative": 36,
+      "newOtherMatches": 48,
+      "lostOtherMatches": 0,
+      "newTargets": 24,
+      "checks": 421,
+      "exampleFrozen": null
+    },
+    {
+      "n": 4,
+      "cap": true,
+      "graphs": 64,
+      "forwardPairs": 84,
+      "forwardMatches": 96,
+      "reverseMatches": 96,
+      "frozen": 10,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 48,
+      "birthsWithNewTarget": 24,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 0,
+      "deltaZero": 48,
+      "deltaNegative": 36,
+      "newOtherMatches": 48,
+      "lostOtherMatches": 0,
+      "newTargets": 24,
+      "checks": 337,
+      "exampleFrozen": null
+    },
+    {
+      "n": 5,
+      "cap": false,
+      "graphs": 1024,
+      "forwardPairs": 2960,
+      "forwardMatches": 3840,
+      "reverseMatches": 3840,
+      "frozen": 26,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 2400,
+      "birthsWithNewTarget": 1140,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 960,
+      "deltaZero": 960,
+      "deltaNegative": 1040,
+      "newOtherMatches": 3360,
+      "lostOtherMatches": 0,
+      "newTargets": 1320,
+      "checks": 14801,
+      "exampleFrozen": null
+    },
+    {
+      "n": 5,
+      "cap": true,
+      "graphs": 768,
+      "forwardPairs": 1410,
+      "forwardMatches": 1560,
+      "reverseMatches": 1560,
+      "frozen": 26,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 600,
+      "birthsWithNewTarget": 480,
+      "birthsWithLossOther": 870,
+      "birthsWithGainAndLoss": 360,
+      "deltaPositive": 0,
+      "deltaZero": 240,
+      "deltaNegative": 1170,
+      "newOtherMatches": 600,
+      "lostOtherMatches": 1200,
+      "newTargets": 480,
+      "checks": 5641,
+      "exampleFrozen": null
+    },
+    {
+      "n": 6,
+      "cap": false,
+      "graphs": 32768,
+      "forwardPairs": 168000,
+      "forwardMatches": 245760,
+      "reverseMatches": 245760,
+      "frozen": 76,
+      "connectedFrozen": 0,
+      "birthsWithNewMatch": 153600,
+      "birthsWithNewTarget": 69240,
+      "birthsWithLossOther": 0,
+      "birthsWithGainAndLoss": 0,
+      "deltaPositive": 76800,
+      "deltaZero": 46080,
+      "deltaNegative": 45120,
+      "newOtherMatches": 284160,
+      "lostOtherMatches": 0,
+      "newTargets": 87360,
+      "checks": 840001,
+      "exampleFrozen": null
+    },
+    {
+      "n": 6,
+      "cap": true,
+      "graphs": 12068,
+      "forwardPairs": 24600,
+      "forwardMatches": 26400,
+      "reverseMatches": 26400,
+      "frozen": 176,
+      "connectedFrozen": 100,
+      "birthsWithNewMatch": 7200,
+      "birthsWithNewTarget": 6480,
+      "birthsWithLossOther": 18900,
+      "birthsWithGainAndLoss": 5040,
+      "deltaPositive": 0,
+      "deltaZero": 2160,
+      "deltaNegative": 22440,
+      "newOtherMatches": 7200,
+      "lostOtherMatches": 33840,
+      "newTargets": 6480,
+      "checks": 98401,
+      "exampleFrozen": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    }
+  ],
+  "contrast": {
+    "n": 5,
+    "target": [
+      2,
+      4
+    ],
+    "degrees": [
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "graphs": [
+      {
+        "edges": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "common": 0
+      },
+      {
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "common": 1
+      }
+    ]
+  }
+}
