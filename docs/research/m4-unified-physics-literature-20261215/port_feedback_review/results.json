@@ -1,0 +1,830 @@
+[
+  {
+    "mode": "double",
+    "bath": "EQ",
+    "clock": "original",
+    "states": 36608,
+    "fuelEvents": 27072,
+    "bondEvents": 22992,
+    "checks": 292224,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 4554,
+        "zero": 22518,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "double",
+    "bath": "EQ",
+    "clock": "common",
+    "states": 36608,
+    "fuelEvents": 27072,
+    "bondEvents": 22992,
+    "checks": 292224,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 4554,
+        "zero": 22518,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "double",
+    "bath": "DRIVE",
+    "clock": "original",
+    "states": 36608,
+    "fuelEvents": 27072,
+    "bondEvents": 22992,
+    "checks": 292224,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 4554,
+        "zero": 22518,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 8952,
+        "positive": 18120,
+        "min": 0,
+        "max": 47952
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "double",
+    "bath": "DRIVE",
+    "clock": "common",
+    "states": 36608,
+    "fuelEvents": 27072,
+    "bondEvents": 22992,
+    "checks": 292224,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 4554,
+        "zero": 22518,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 27072,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -35964,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 17244,
+        "zero": 5748,
+        "positive": 0,
+        "min": -11988,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 8484,
+        "zero": 14508,
+        "positive": 0,
+        "min": -47952,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "single",
+    "bath": "EQ",
+    "clock": "original",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "single",
+    "bath": "EQ",
+    "clock": "common",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "single",
+    "bath": "DRIVE",
+    "clock": "original",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 29616,
+        "positive": 54816,
+        "min": 0,
+        "max": 47952
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "single",
+    "bath": "DRIVE",
+    "clock": "common",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -35964,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -11988,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "matched",
+    "bath": "EQ",
+    "clock": "original",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "matched",
+    "bath": "EQ",
+    "clock": "common",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "matched",
+    "bath": "DRIVE",
+    "clock": "original",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 29616,
+        "positive": 54816,
+        "min": 0,
+        "max": 39072
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -23976,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -17496,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  },
+  {
+    "mode": "matched",
+    "bath": "DRIVE",
+    "clock": "common",
+    "states": 122112,
+    "fuelEvents": 84432,
+    "bondEvents": 68736,
+    "checks": 887616,
+    "histograms": {
+      "fuelBirth": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ0": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "fuelLossJ1": {
+        "negative": 12564,
+        "zero": 71868,
+        "positive": 0,
+        "min": -2,
+        "max": 0
+      },
+      "fuelBirthDerivative": {
+        "negative": 0,
+        "zero": 84432,
+        "positive": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bondForwardFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -35964,
+        "max": 0
+      },
+      "bondReverseFuelDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -11988,
+        "max": 0
+      },
+      "bondForwardSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      },
+      "bondReverseSDerivative": {
+        "negative": 51552,
+        "zero": 17184,
+        "positive": 0,
+        "min": -6480,
+        "max": 0
+      }
+    },
+    "rateScale": 11988,
+    "lossScale": 4
+  }
+]
