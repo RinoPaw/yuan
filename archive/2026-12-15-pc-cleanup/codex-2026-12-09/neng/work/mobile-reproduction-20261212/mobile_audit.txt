@@ -1,0 +1,147 @@
+## stats
+matched 25826 of 63328 branches 103304 times
+l 1 0 [('n', 7608), ('exit2', 3108), ('local', 5), ('fix', 1233), ('fixG', 1038), ('fixU', 0), ('fixR', 0), ('any', 3103), ('anyG', 2620), ('anyU', 5), ('anyR', 1), ('awayR', 1), ('matches', 2639), ('ctrl_joinG', 2614), ('ctrl_realR', 1), ('ctrl_otherR', 4)]
+l 1 3 [('n', 7608), ('exit2', 3075), ('local', 4), ('fix', 1266), ('fixG', 1071), ('fixU', 0), ('fixR', 0), ('any', 3067), ('anyG', 2591), ('anyU', 4), ('anyR', 1), ('awayR', 1), ('matches', 2611), ('ctrl_joinG', 2588), ('ctrl_realR', 1), ('ctrl_otherR', 4)]
+m 1 0 [('n', 7882), ('exit2', 3219), ('local', 2), ('fix', 1327), ('fixG', 1100), ('fixU', 0), ('fixR', 0), ('any', 3215), ('anyG', 2708), ('anyU', 12), ('anyR', 0), ('awayR', 0), ('matches', 2718), ('ctrl_joinG', 2691), ('ctrl_realR', 0), ('ctrl_otherR', 3)]
+m 1 3 [('n', 7882), ('exit2', 3230), ('local', 3), ('fix', 1339), ('fixG', 1106), ('fixU', 0), ('fixR', 0), ('any', 3223), ('anyG', 2711), ('anyU', 8), ('anyR', 0), ('awayR', 0), ('matches', 2723), ('ctrl_joinG', 2698), ('ctrl_realR', 0), ('ctrl_otherR', 4)]
+l any 0.4078591 0.4029924 -0.0048667 -0.0121316 0.0023982
+l anyG 0.3445981 0.3405377 -0.0040604 -0.0107047 0.0025839
+l anyNeed 0.0002902 0.0003006 1.03e-05 -0.0003951 0.0004157
+l anyR 0.0001371 0.0001474 1.03e-05 -0.0003951 0.0004157
+l anyU 0.0006756 0.0005676 -0.000108 -0.0005776 0.0003615
+l awayR 0.0001371 0.0001474 1.03e-05 -0.0003951 0.0004157
+l fixG 0.1360496 0.1406738 0.0046242 -0.0012923 0.0105407
+l fixR 0.0 0.0 0 NA NA
+l nAny 107.530287 105.7184056 -1.8118815 -4.2349116 0.6111487
+l nAnyR 0.0001371 0.0001474 1.03e-05 -0.0003951 0.0004157
+l postNet 19.592527 19.3903377 -0.2021894 -0.6525158 0.2481371
+m any 0.4084623 0.4095567 0.0010944 -0.0062994 0.0084882
+m anyG 0.3443291 0.3444242 9.52e-05 -0.0066945 0.0068848
+m anyNeed 0.0002442 0.0002442 0 NA NA
+m anyR 0.0 0.0 0 NA NA
+m anyU 0.0014708 0.0009326 -0.0005382 -0.0011585 8.21e-05
+m awayR 0.0 0.0 0 NA NA
+m fixG 0.1398413 0.1403572 0.0005159 -0.0058404 0.0068721
+m fixR 0.0 0.0 0 NA NA
+m nAny 108.7758698 109.5972871 0.8214173 -1.1985553 2.8413898
+m nAnyR 0.0 0.0 0 NA NA
+m postNet 19.8390263 20.0571575 0.2181312 -0.1691255 0.6053879
+l fixG 0.3918863 0.4089318 0.0170456 -0.0014876 0.0355787
+l fixR 0.0 0.0 0 NA NA
+l incG -0.0014726 -0.001227 0.0002456 -0.0015792 0.0020705
+l incR -0.0011343 -0.0008133 0.000321 -0.0011789 0.0018209
+l incU -0.0033722 -0.0047767 -0.0014045 -0.004431 0.0016221
+m fixG 0.4060673 0.4044647 -0.0016026 -0.0192632 0.016058
+m fixR 0.0 0.0 0 NA NA
+m incG 0.0044645 0.0045842 0.0001197 -0.0020375 0.0022769
+m incR -0.001443 -0.0020696 -0.0006266 -0.0022376 0.0009845
+m incU -0.0026158 -0.003964 -0.0013482 -0.0044976 0.0018012
+
+## stats_p
+1 all delta active 32 0.9662744 0.9657901 0.0004844 6.49e-05 0.0009039
+1 all delta back 32 0.9745855 0.9728263 0.0017592 0.0011019 0.0024164
+1 all delta earlyNeed 32 0.053084 0.0531193 -3.53e-05 -0.0011937 0.0011232
+1 all delta first 32 0.3994353 0.3984619 0.0009733 -0.0008751 0.0028217
+1 all delta firstNeed 32 0.2542937 0.2542567 3.7e-05 -0.001798 0.001872
+1 all delta fresh 32 0.0365709 0.0369786 -0.0004077 -0.0015027 0.0006874
+1 all delta fwd 32 42.6826099 42.6769157 0.0056942 -0.0064086 0.017797
+1 all delta gone 32 0.1532722 0.1532443 2.79e-05 -0.0008619 0.0009177
+1 all delta nNeed 32 0.3412041 0.3401952 0.0010089 -0.0018949 0.0039127
+1 all delta net 32 3.3204232 3.3242034 -0.0037802 -0.0100093 0.002449
+1 all delta nself 32 1.5205366 1.5170728 0.0034638 -0.0006361 0.0075637
+1 all delta number 32 0.6568325 0.6538416 0.002991 -0.0014793 0.0074612
+1 all delta rev 32 39.3621866 39.3527123 0.0094744 -0.0006821 0.0196309
+1 all delta self 32 0.700629 0.7001512 0.0004777 -0.0010555 0.002011
+1 all other beyond 32 0.1958138 0.1903778 0.2012499
+1 all other equalFirst 32 0.8041862 0.7987501 0.8096222
+1 all other same2048 32 0.8687539 0.8642043 0.8733035
+1 all other same8192 32 0.9084197 0.9048215 0.9120179
+1 edge delta firstNeed 32 0.152003 0.1518176 0.0001854 -0.0031954 0.0035663
+1 internal delta firstNeed 32 0.2834138 0.2833281 8.57e-05 -0.0020289 0.0022004
+3 all delta first 32 0.4290843 0.4285037 0.0005806 -0.0014471 0.0026083
+3 all delta firstNeed 32 0.2799393 0.2793027 0.0006366 -0.0013707 0.0026439
+3 all delta net 32 -0.0187918 -0.0198346 0.0010428 -0.0037615 0.0058471
+13 all delta first 32 0.0003927 -0.0022057 0.0029912
+13 all delta firstNeed 32 -0.0005996 -0.0034049 0.0022056
+13 all delta net 32 -0.004823 -0.0115789 0.0019329
+defaultdict(<class 'collections.Counter'>, {1: Counter({'rotate': 63000, 'coalesced': 50628, 'beyond': 12372, 'same_macro_contact_diff': 7879, 'outer': 7500, 'met': 6307, 'transferred': 6162, 'isolated': 6065, 'matched': 2625, 'internal': 2041, 'gain': 862, 'loss': 861, 'same_macro_n_diff': 93}), 3: Counter({'rotate': 70176, 'coalesced': 56591, 'beyond': 13585, 'same_macro_contact_diff': 8644, 'outer': 7924, 'met': 6742, 'transferred': 6616, 'isolated': 6533, 'matched': 2924, 'internal': 2286, 'gain': 995, 'loss': 954, 'same_macro_n_diff': 104})})
+
+## check
+PASS N L seed 12642001 bath 1 frame 50 rep 0 mode 0
+PASS N L seed 12642016 bath 1 frame 406 rep 1 mode 3
+PASS N L seed 12642001 bath 3 frame 16 rep 0 mode 0
+PASS N L seed 12642004 bath 3 frame 929 rep 1 mode 0
+PASS N M seed 12643001 bath 1 frame 54 rep 1 mode 0
+PASS N M seed 12643001 bath 3 frame 40 rep 0 mode 0
+PASS N 6 branches, 24 historical checkpoints, 8 work counters per branch
+
+## stats_o
+O-DATA 21740
+l 1 0 7608 2640 2635 0 0 5 1 26 4 2533 2420 2393 791
+l 1 3 7608 2612 2605 0 0 4 1 24 3 2516 2400 2371 781
+l 3 0 8300 2801 2793 0 0 6 2 37 3 2699 2560 2542 898
+l 3 3 8300 2771 2764 0 0 5 2 28 3 2679 2528 2511 929
+m 1 0 7882 2718 2715 0 0 12 0 33 4 2631 2485 2455 749
+m 1 3 7882 2723 2717 0 0 8 0 24 3 2627 2487 2454 737
+m 3 0 7874 2728 2726 0 0 8 0 31 0 2648 2517 2486 931
+m 3 3 7874 2747 2744 0 0 5 0 30 3 2661 2534 2506 929
+o_summary l HR -0.000124 -0.000611 0.000362
+o_summary l IR -0.002805 -0.009431 0.003821
+o_summary l IU -0.002493 -0.009236 0.00425
+o_summary l nIR -0.443006 -0.976794 0.090781
+o_summary m HR -0.000128 -0.000384 0.000128
+o_summary m IR 2.3e-05 -0.006797 0.006843
+o_summary m IU -0.000837 -0.00769 0.006017
+o_summary m nIR -0.288844 -0.762458 0.184771
+o_matched_summary l diffHR -0.001636 -0.004588 0.001316
+o_matched_summary l diffIR 0.021274 0.004876 0.037672
+o_matched_summary l diffIU 0.013677 0.001703 0.025652
+o_matched_summary l shareIR 0.811323 0.793966 0.82868
+o_matched_summary m diffHR -0.001813 -0.004432 0.000805
+o_matched_summary m diffIR 0.009383 -0.004837 0.023603
+o_matched_summary m diffIU 0.011468 0.003077 0.019859
+o_matched_summary m shareIR 0.801426 0.783836 0.819015
+o_exact_summary l diffHR -0.002778 -0.010612 0.005057
+o_exact_summary l diffIR -0.041198 -0.071293 -0.011103
+o_exact_summary l diffIU -0.014226 -0.032934 0.004483
+o_exact_summary l shareIR 0.809466 0.774715 0.844217
+o_exact_summary m diffHR -0.00612 -0.013227 0.000988
+o_exact_summary m diffIR -0.028477 -0.058229 0.001274
+o_exact_summary m diffIU -0.018092 -0.036096 -8.9e-05
+o_exact_summary m shareIR 0.80617 0.772369 0.839972
+
+## check_o
+PASS O L 12642027 bath=1 frame=994 rep=0 mode=0 any=327 IR/P/J=51/54/51 CR=1 HR=1 HU=4 CU=3
+PASS O L 12642039 bath=3 frame=4 rep=0 mode=0 any=465 IR/P/J=119/84/75 CR=1 HR=1 HU=1 CU=1
+PASS O M 12643042 bath=1 frame=643 rep=0 mode=3 any=208 IR/P/J=80/80/80 CR=0 HR=3 HU=8 CU=5
+PASS O M 12643019 bath=3 frame=611 rep=0 mode=3 any=490 IR/P/J=163/163/163 CR=0 HR=1 HU=2 CU=0
+PASS O: four branches, 16 archived physical checkpoints, 8 x 12 observer fields per branch
+
+## check_p
+PASS P seed=12644001 bath=1 first natural frame=19, outer=5, ineligible=1, no site=2, matched (frame,rep,site)=[(19, 3, 32), (83, 2, 60)], trajectories=64, need>0=17, discordant quartets=1
+PASS P seed=12644001 bath=3 first natural frame=17, outer=5, ineligible=2, no site=1, matched (frame,rep,site)=[(17, 1, 21), (17, 3, 5)], trajectories=64, need>0=28, discordant quartets=6
+
+## trace
+Verified complete paired trajectories: 8
+branches 8
+work 6
+episodes 89
+edges 85
+paths 36
+activity 2264
+12642004 0 1 61615 704 704 126964 18 4 0
+12642004 3 1 61615 704 704 126964 18 4 0
+12642016 0 0 0 810 1573 42865 6 0 0
+12642016 3 1 59747 810 1388 73553 10 3 0
+12642027 0 1 98035 958 976 108833 9 4 0
+12642027 3 0 0 958 976 75230 8 0 0
+12642039 0 1 39415 2454 2454 42014 10 3 0
+12642039 3 1 39415 2454 2454 42014 10 3 0
+
+SHA256
+3695b130a06d564a23e0a71f81b181d580cc5bf27d8ebbd59e6443a777a37f0d  mobile_n_control_summary.csv
+08293207d07e4ec5e0b17a66363f21f022cdfb228e243f32d0cdf4a4ea8ff88e  mobile_n_summary.csv
+40f322b7bf9b12080f7af9461993c5bef55265c5bfe006d7a9e6b29e3bc7a799  mobile_o_exact_summary.csv
+375695760ab716bc2f196b0d2d729ece6a83205c0b76741540e78d4568321acc  mobile_o_matched_summary.csv
+1b6fd61d0875e8934f8b7e293015c974f826012d26643525cad25f4433e0e485  mobile_o_summary.csv
+fa1a917693fa8cc9141cbe5c2d12477c5221d84a373c5742e68d7093c90b8af4  mobile_p_summary.csv

@@ -1,0 +1,46 @@
+{
+  "horizon": 480,
+  "initial_reserve": 1400,
+  "cap": 2000,
+  "low_threshold": 500,
+  "base_cost": 117,
+  "probe_cost": 20,
+  "harvest_low": 70,
+  "harvest_high": 170,
+  "lags": [
+    2,
+    8
+  ],
+  "tail": 40,
+  "arms": {
+    "0": "never",
+    "1": "fixed25",
+    "2": "frozen50",
+    "3": "fixed75",
+    "4": "always",
+    "5": "learn",
+    "6": "sham"
+  },
+  "first_seed": 2000000,
+  "seeds": 16384,
+  "orders": {
+    "0": "useful/chance/useful",
+    "1": "chance/useful/chance"
+  },
+  "cue_probability_useful": 0.899993896484375,
+  "cue_probability_chance": 0.5,
+  "estimates_alpha": 0.09,
+  "epsilon": 0.16,
+  "workers": 4,
+  "chunk": 1024,
+  "source_sha256": "0f128cce0d0035ee26c9cb42e801b32e6ed309e5a7cd1122d4a33fffec390c83",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "os": "Windows-11-10.0.26300-SP0",
+  "geometry": "Two supplied site choices per bout, one reserve. Independent hidden rich site per bout. A purchased binary cue maps to a location directly; no locomotor learning.",
+  "information": "Choice reads only learned probe/skip values and its own action RNG. Delivery includes known FIFO delay correspondence. Training uses measured delivered intake minus known initiating action cost. No phase labels, privileged rich-side state or information bonus enter policy.",
+  "evaluation": "All policies start at equal resume-free reserve. Costs and delivery are settled together at bout end. First zero reserve terminates body. Low-reserve burden is summed max(500-reserve,0), plus 500 per postdeath bout. Divide by 500*480.",
+  "shadow": "tail_requested and tail_exposure count the last 40 bouts per phase for every seed, including a separate postdeath continuation of the same controller. Only tail_live_* count physical decisions at risk at bout start. phase_end_alive=1 iff alive after final bout of that phase.",
+  "pairing": "Independent PCG64 per seed. Both mirrored orders, lags and policies share random environmental and policy streams. Switch durations uniform integers 128..192. compare learn vs frozen50, learn vs sham. additionally compare each fixed frequency and both orders.",
+  "interval": "Within each seed, subtract arms and average over both orders/lags. Pointwise 95% normal approximation CI across independent seeds. Positive useful_minus_chance means more tail choices purchased a signal in useful phases."
+}

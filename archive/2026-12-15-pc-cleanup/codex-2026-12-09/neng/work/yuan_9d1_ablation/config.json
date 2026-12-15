@@ -1,0 +1,71 @@
+{
+  "experiment": "ablation",
+  "horizon": 12000,
+  "cycle": 300,
+  "stress": [
+    0.00065,
+    0.001
+  ],
+  "lags": [
+    [
+      0,
+      0
+    ],
+    [
+      40,
+      180
+    ],
+    [
+      180,
+      40
+    ]
+  ],
+  "seeds": [
+    6410,
+    6411,
+    6412,
+    6413,
+    6414,
+    6415,
+    6416,
+    6417,
+    6418,
+    6419,
+    6420,
+    6421,
+    6422,
+    6423,
+    6424,
+    6425,
+    6426,
+    6427,
+    6428,
+    6429,
+    6430,
+    6431,
+    6432,
+    6433
+  ],
+  "arms": [
+    "predict",
+    "rls_intercept",
+    "rls_slope",
+    "adaptive"
+  ],
+  "source_sha256": "fd023d3c25c2ba56b4273d88d7c028220c6a4cd80ce5a51584ee637908235a61",
+  "numpy": "2.5.4",
+  "pilot_source_sha256": "ffeeea0e933bb9ca64a05b4abd3b32c153e210d9049b8fd88629dde002df416e",
+  "pilot_episodes_matched": null,
+  "primary_contrasts": [
+    [
+      "rls_intercept",
+      "predict"
+    ],
+    [
+      "rls_slope",
+      "predict"
+    ]
+  ],
+  "primary_metric": "burden",
+  "bootstrap_unit": "seed"
+}

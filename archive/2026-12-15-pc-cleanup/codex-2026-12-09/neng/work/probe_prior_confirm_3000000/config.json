@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    3000000,
+    3016383
+  ],
+  "seed_count": 16384,
+  "arms": [
+    "never",
+    "sham_cost_prior",
+    "cost_prior",
+    "neutral_prior",
+    "optimistic_prior"
+  ],
+  "parameter_intervention": [
+    [
+      "never",
+      0
+    ],
+    [
+      "sham",
+      -20
+    ],
+    [
+      "learn",
+      -20
+    ],
+    [
+      "learn",
+      0
+    ],
+    [
+      "learn",
+      20
+    ]
+  ],
+  "other_parameters": "Identical to frozen two-site paid-cue experiment",
+  "engine_sha256": "0d552798fb7d9b469e01940558c925fd9acd03b556716b7c1ff9bca63d3de2b8",
+  "driver_sha256": "4a8d47bbe1c923d18e6cda7f68dec94a37a1b573439226664ddeca2a7552d899",
+  "planned": "Compare cost to neutral initial estimates on physiology, especially chance-first/lag8. Also compare to never on pooled survival. Intervals paired within seed; no parameter adaptation.",
+  "workers": 4
+}
