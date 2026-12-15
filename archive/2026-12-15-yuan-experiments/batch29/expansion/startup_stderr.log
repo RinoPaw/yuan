@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\yuan-experiments\batch29\expansion\queue.py", line 90, in main
+    with cf.ThreadPoolExecutor(max_workers=16) as pool:
+         ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\Environment\Python\Lib\concurrent\futures\thread.py", line 190, in __init__
+    self._work_queue = queue.SimpleQueue()
+                       ^^^^^^^^^^^^^^^^^
+AttributeError: module 'queue' has no attribute 'SimpleQueue' (consider renaming 'D:\yuan-experiments\batch29\expansion\queue.py' since it has the same name as the standard library module named 'queue' and prevents importing that standard library module)

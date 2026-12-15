@@ -1,0 +1,196 @@
+{
+  "lives": 48,
+  "ticks": 164289,
+  "seconds": 0.643115758895874,
+  "groups": [
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        0,
+        0
+      ],
+      "arm": "local_cycle",
+      "alive": 4,
+      "mean_life": 12000.0,
+      "burden": 0.0,
+      "late_net": [
+        0.00012259793055298705,
+        0.00012592830976912775
+      ]
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        0,
+        0
+      ],
+      "arm": "E_only",
+      "alive": 0,
+      "mean_life": 585.5,
+      "burden": 0.9547322171461473,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        0,
+        0
+      ],
+      "arm": "weak_60",
+      "alive": 0,
+      "mean_life": 543.75,
+      "burden": 0.9581495584329993,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        0,
+        0
+      ],
+      "arm": "weak_120",
+      "alive": 0,
+      "mean_life": 547.75,
+      "burden": 0.9578606298158425,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        40,
+        180
+      ],
+      "arm": "local_cycle",
+      "alive": 4,
+      "mean_life": 12000.0,
+      "burden": 0.0002313869227611652,
+      "late_net": [
+        0.00012259793055301385,
+        0.00012595704165631132
+      ]
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        40,
+        180
+      ],
+      "arm": "E_only",
+      "alive": 0,
+      "mean_life": 599.0,
+      "burden": 0.9536066165991837,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        40,
+        180
+      ],
+      "arm": "weak_60",
+      "alive": 0,
+      "mean_life": 549.25,
+      "burden": 0.9577030859295688,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        40,
+        180
+      ],
+      "arm": "weak_120",
+      "alive": 0,
+      "mean_life": 552.0,
+      "burden": 0.9574984582569975,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        180,
+        40
+      ],
+      "arm": "local_cycle",
+      "alive": 4,
+      "mean_life": 12000.0,
+      "burden": 0.0,
+      "late_net": [
+        0.00012254749305083294,
+        0.00012589780621786832
+      ]
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        180,
+        40
+      ],
+      "arm": "E_only",
+      "alive": 0,
+      "mean_life": 595.5,
+      "burden": 0.9538988838129053,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        180,
+        40
+      ],
+      "arm": "weak_60",
+      "alive": 0,
+      "mean_life": 547.75,
+      "burden": 0.9578165600746402,
+      "late_net": null
+    },
+    {
+      "split": [
+        0.003,
+        0.003
+      ],
+      "lags": [
+        180,
+        40
+      ],
+      "arm": "weak_120",
+      "alive": 0,
+      "mean_life": 551.75,
+      "burden": 0.9575259592412697,
+      "late_net": null
+    }
+  ]
+}
