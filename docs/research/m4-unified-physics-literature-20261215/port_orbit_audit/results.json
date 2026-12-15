@@ -1,0 +1,44 @@
+[
+  {
+    "N": 2,
+    "microstates": 8929,
+    "orbits": 925,
+    "events": 82936,
+    "transitions": 6260,
+    "matches": 9204,
+    "permutations": 3592,
+    "kinds": {
+      "M": 292,
+      "F": 26160,
+      "W": 26160,
+      "S": 6696,
+      "R": 13080,
+      "C": 3348,
+      "B": 7200
+    },
+    "dense": 0,
+    "mixed": 0,
+    "denseFuel": 0
+  },
+  {
+    "N": 3,
+    "microstates": 1612873,
+    "orbits": 39303,
+    "events": 21598908,
+    "transitions": 403662,
+    "matches": 585042,
+    "permutations": 230268,
+    "kinds": {
+      "M": 53574,
+      "F": 6392232,
+      "W": 6392232,
+      "S": 1435212,
+      "R": 3196116,
+      "C": 717606,
+      "B": 3411936
+    },
+    "dense": 435456,
+    "mixed": 388800,
+    "denseFuel": 176256
+  }
+]
