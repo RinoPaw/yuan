@@ -1,0 +1,52 @@
+{
+  "source": "independent C++17 enumerator",
+  "grid": "L2 open 2x2",
+  "D": 24192,
+  "models": [
+    {
+      "model": "A",
+      "macro_states": 43553,
+      "microstates": 679127,
+      "sum_g_formula": 679127,
+      "events_by_slot": [27680, 4630720, 1877184, 61024, 474288, 704, 6326176],
+      "max_q": 6804,
+      "max_q_mass": 0.28125,
+      "max_ldb_residual": [0, 0],
+      "ldb_checks": [13397776, 13397776],
+      "failures": [0, 0, 0, 0],
+      "elapsed_seconds": 1.914858931,
+      "cycle_eq": {"pass": true, "work": 0},
+      "cycle_drive": {"pass": true, "work": 36}
+    },
+    {
+      "model": "A2",
+      "macro_states": 43553,
+      "microstates": 217457,
+      "sum_g_formula": 217457,
+      "events_by_slot": [21200, 1644064, 802016, 38848, 271248, 704, 1523968],
+      "max_q": 6396,
+      "max_q_mass": 0.26438492063492064,
+      "max_ldb_residual": [0, 0],
+      "ldb_checks": [4302048, 4302048],
+      "failures": [0, 0, 0, 0],
+      "elapsed_seconds": 0.608163289,
+      "cycle_eq": {"pass": true, "work": 0},
+      "cycle_drive": {"pass": true, "work": 36}
+    },
+    {
+      "model": "A3",
+      "macro_states": 43553,
+      "microstates": 1801825,
+      "sum_g_formula": 1801825,
+      "events_by_slot": [35600, 11382240, 7012480, 119200, 779280, 704, 19310400],
+      "max_q": 7236,
+      "max_q_mass": 0.29910714285714285,
+      "max_ldb_residual": [0, 0],
+      "ldb_checks": [38639904, 38639904],
+      "failures": [0, 0, 0, 0],
+      "elapsed_seconds": 5.186629272,
+      "cycle_eq": {"pass": true, "work": 0},
+      "cycle_drive": {"pass": true, "work": 36}
+    }
+  ]
+}
