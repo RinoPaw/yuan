@@ -1,0 +1,36 @@
+{
+  "environment": {
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "source_commit": "2c0da2fc4d309bcab8a09eac4966ed4b4fea5b69",
+  "models": [
+    {
+      "model": "A",
+      "macro_states": 43553,
+      "microstates": 679127,
+      "sum_g": 679127,
+      "site2_occupied_A_microstates": 720752,
+      "site2_free_A_microstates": 938592,
+      "elapsed_seconds": 0.647
+    },
+    {
+      "model": "A2",
+      "macro_states": 43553,
+      "microstates": 217457,
+      "sum_g": 217457,
+      "site2_occupied_A_microstates": 0,
+      "site2_free_A_microstates": 0,
+      "elapsed_seconds": 0.22
+    },
+    {
+      "model": "A3",
+      "macro_states": 43553,
+      "microstates": 1801825,
+      "sum_g": 1801825,
+      "site2_occupied_A_microstates": 0,
+      "site2_free_A_microstates": 0,
+      "elapsed_seconds": 0.297
+    }
+  ]
+}
