@@ -7,6 +7,7 @@ Yuan investigates the joint emergence of self-maintenance, self-reference and op
 ## Start here
 
 - **[R0 research charter](foundations/R0_CHARTER.md)**: authoritative ontology, criteria, research boundaries and experiment admission.
+- [Unified workspace](WORKSPACE.md): roles, task claiming, branches, experiment layout and handoff for all participating agents. Start here if you are a new agent.
 - [Agent guide](AGENTS.md): shared workflow and the canonical-authority register for all project records.
 - [Research map](RESEARCH_MAP.md): the sole current programme status and priority record.
 - [Historical integration protocol](experiments/round9/README.md): controls, metrics and information boundaries.
