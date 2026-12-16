@@ -1,0 +1,55 @@
+{
+  "all_edge_breaks": 3873,
+  "all_edge_formations": 3912,
+  "both_prior_carriers_exited_before_reformation": 216,
+  "checkpoint_states": 201,
+  "clock": "accepted input ticks, one A/DRIVE development chain",
+  "diagnostic": "Energy term present in actually accepted transition. Does not establish necessity, endogenous production, or formal G1/G2.",
+  "earliest_success": [
+    {
+      "break_tick": 178399,
+      "cells": [
+        58,
+        59
+      ],
+      "edge": 107,
+      "entry_ticks": [
+        143611,
+        149738
+      ],
+      "first_fuel_event": {
+        "carrier": 130,
+        "cell": 50,
+        "fuel_cell": 51,
+        "neighbor": 134,
+        "neighbor_cell": 58,
+        "slot": 3,
+        "tick": 172356
+      },
+      "ports": [
+        2,
+        1
+      ],
+      "previous_break": 114596,
+      "previous_exit": [
+        127975,
+        136611
+      ],
+      "previous_form": 102490,
+      "previous_tokens": [
+        70,
+        55
+      ],
+      "tick": 170094,
+      "token_ids": [
+        134,
+        142
+      ]
+    }
+  ],
+  "events": 98557,
+  "material_entries": 493,
+  "material_exits": 441,
+  "reformed_instances_with_later_adjacent_fuel_activation_while_intact": 22,
+  "same_third_port_key_reformation_with_prior_lifetime": 1301
+}
