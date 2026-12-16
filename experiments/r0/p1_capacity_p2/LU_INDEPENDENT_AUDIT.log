@@ -1,0 +1,13 @@
+ZIP f54941f7e84a7168190b9e7fbb9b4616ca3d7e9c89e5e35ee8d31ca8e75ced19 members 37 outer/CRC/SHA/sets OK
+ZIP cbb84088876c6734b2e90465e1ed1b17ff725ac9e11604d61128e5958ea059ba members 8 outer/CRC/SHA/sets OK
+pair.json 40799e103b4ea85310f63f99c1e0bbb8a8b92d755c509a03ec422a00d3815a24 byte-identical
+pair_lu.py 0d8e4b09f607e2c779e0c417009e113f01d2eb783314ab22cd68dddc69ac8c91 byte-identical
+paired_sha256 6 OK
+unpaired_sha256 3 OK
+context_only_sha256 5 OK
+27 fields bound to initial log, 15 differ from retry; sole supplement mismatch grid_L1
+macro_L1 4.065594557693991556318372815544E-13 inside archived rational interval
+grid_L1 3.995438647312454431780921837608E-13 inside archived rational interval
+old_grid_L1 4.6231016121250587e-14 not the present ideal projection; no writer ID
+one saved-mass log discrepancy 1774 10019 2.836786781809630873031315E-12 FLAG
+Audit only. Historical mixed record remains unsigned; no solver identity inferred.

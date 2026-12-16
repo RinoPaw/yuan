@@ -1,0 +1,27 @@
+model=0 micro=679127 macro=43553 keys=187439052 qmax=6804/24192
+slot 0 27680
+slot 1 4630720
+slot 2 1877184
+slot 3 61024
+slot 4 474288
+slot 5 704
+slot 6 6326176
+birth=3163088 death=3163088 LDB=7.7716e-16 PASS
+model=1 micro=217457 macro=43553 keys=60018132 qmax=6396/24192
+slot 0 21200
+slot 1 1644064
+slot 2 802016
+slot 3 38848
+slot 4 271248
+slot 5 704
+slot 6 1523968
+birth=761984 death=761984 LDB=7.7716e-16 PASS
+model=2 micro=1801825 macro=43553 keys=497303700 qmax=7236/24192
+slot 0 35600
+slot 1 11382240
+slot 2 7012480
+slot 3 119200
+slot 4 779280
+slot 5 704
+slot 6 19310400
+birth=9655200 death=9655200 LDB=7.7716e-16 PASS

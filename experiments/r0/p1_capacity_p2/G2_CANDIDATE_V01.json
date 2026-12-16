@@ -1,0 +1,22 @@
+{
+  "version": "G2/G3 candidate text v0.1",
+  "status": "CANDIDATE_TEXT_FROZEN_NOT_APPROVED_NOT_LAUNCHED",
+  "execute": false,
+  "formal_seeds": "FROZEN_32",
+  "base": "de83f64b0f7e46ec2e35e625ad3a1328729fb76b",
+  "mechanism_A_direct_old_edge_to_new_activation_or_other_named_edge": "STATIC_NEGATIVE",
+  "new_edge_vs_control_without_same_output_support": "NA_STRUCTURAL",
+  "gates": {
+    "P2": null, "G1": null, "Rino_run_authorization": false
+  },
+  "blocked_until_new_version": {
+    "mother_history_sampling_frame_n_and_support": null,
+    "H_damage_sham_region_target_and_censoring": null,
+    "clock_tau_s_tau_d_and_exposure": null,
+    "arm_masks_common_support_supply_and_dose": null,
+    "slot6_preserving_reference_if_required": null,
+    "token_provenance_and_independent_replay": null,
+    "delta_epsilon_error_basis_comparison_family": null,
+    "development_seed_manifest_provenance_sha256": null
+  }
+}

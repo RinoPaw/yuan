@@ -1,0 +1,6 @@
+model 0 states 23072 mass 17993380906919 edge_weight 22484673132581244
+0 PASS concrete micro 679127 port orbits 120311 mass certs 23072 conductance certs 133696 slot multiplicities {1: 1328840, 2: 938592, 4: 237144, 6: 3163088}
+model 1 states 10000 mass 8158999580311 edge_weight 11542734310888764
+1 PASS concrete micro 217457 port orbits 43553 mass certs 10000 conductance certs 63200 slot multiplicities {1: 546296, 2: 401008, 4: 135624, 6: 761984}
+model 2 states 10000 mass 40290806179079 edge_weight 62370914858494596
+2 PASS concrete micro 1801825 port orbits 43553 mass certs 10000 conductance certs 63200 slot multiplicities {1: 2869880, 2: 3506240, 4: 389640, 6: 9655200}

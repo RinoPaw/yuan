@@ -1,0 +1,330 @@
+{
+  "development": {
+    "never": {
+      "n": 144,
+      "alive": 78,
+      "mean_burden": 0.22283387259250428,
+      "steps": 1351908,
+      "purchases": 0
+    },
+    "quarter": {
+      "n": 144,
+      "alive": 70,
+      "mean_burden": 0.2656065780177718,
+      "steps": 1279499,
+      "purchases": 913
+    },
+    "half": {
+      "n": 144,
+      "alive": 45,
+      "mean_burden": 0.3375693963990577,
+      "steps": 1157490,
+      "purchases": 1643
+    },
+    "three_quarters": {
+      "n": 144,
+      "alive": 37,
+      "mean_burden": 0.3897783332941696,
+      "steps": 1065840,
+      "purchases": 2233
+    },
+    "always": {
+      "n": 144,
+      "alive": 32,
+      "mean_burden": 0.42369121753257405,
+      "steps": 1008572,
+      "purchases": 2978
+    },
+    "learn": {
+      "n": 144,
+      "alive": 64,
+      "mean_burden": 0.28647851466723967,
+      "steps": 1243684,
+      "purchases": 1188
+    },
+    "always_sham": {
+      "n": 144,
+      "alive": 12,
+      "mean_burden": 0.5391090032229177,
+      "steps": 810060,
+      "purchases": 2328
+    },
+    "learn_sham": {
+      "n": 144,
+      "alive": 62,
+      "mean_burden": 0.3119937895338593,
+      "steps": 1199276,
+      "purchases": 984
+    }
+  },
+  "selected": "never",
+  "confirmation": {
+    "never": {
+      "n": 1920,
+      "alive": 1052,
+      "mean_burden": 0.20821633238775838,
+      "steps": 18372748,
+      "purchases": 0
+    },
+    "quarter": {
+      "n": 1920,
+      "alive": 957,
+      "mean_burden": 0.24626706535881923,
+      "steps": 17509578,
+      "purchases": 13722
+    },
+    "half": {
+      "n": 1920,
+      "alive": 762,
+      "mean_burden": 0.3001270956452485,
+      "steps": 16277601,
+      "purchases": 24888
+    },
+    "three_quarters": {
+      "n": 1920,
+      "alive": 577,
+      "mean_burden": 0.3464703992613212,
+      "steps": 15215744,
+      "purchases": 34154
+    },
+    "always": {
+      "n": 1920,
+      "alive": 439,
+      "mean_burden": 0.39282491982329654,
+      "steps": 14149957,
+      "purchases": 42098
+    },
+    "learn": {
+      "n": 1920,
+      "alive": 897,
+      "mean_burden": 0.2639521378476364,
+      "steps": 17102044,
+      "purchases": 20486
+    },
+    "always_sham": {
+      "n": 1920,
+      "alive": 180,
+      "mean_burden": 0.4989642852505025,
+      "steps": 11710110,
+      "purchases": 34088
+    },
+    "learn_sham": {
+      "n": 1920,
+      "alive": 842,
+      "mean_burden": 0.2933540165037536,
+      "steps": 16433710,
+      "purchases": 17000
+    }
+  },
+  "contrasts": [
+    {
+      "test": "learn",
+      "control": "never",
+      "metric": "burden",
+      "estimate": 0.05573580545987802,
+      "ci": [
+        0.04708772386283756,
+        0.0648600807485296
+      ],
+      "seeds": 160
+    },
+    {
+      "test": "learn",
+      "control": "never",
+      "metric": "alive",
+      "estimate": -0.08072916666666667,
+      "ci": [
+        -0.09843749999999998,
+        -0.0640625
+      ],
+      "seeds": 160
+    },
+    {
+      "test": "learn",
+      "control": "half",
+      "metric": "burden",
+      "estimate": -0.03617495779761202,
+      "ci": [
+        -0.043852680823899357,
+        -0.02874586945460059
+      ],
+      "seeds": 160
+    },
+    {
+      "test": "learn",
+      "control": "half",
+      "metric": "alive",
+      "estimate": 0.0703125,
+      "ci": [
+        0.052604166666666674,
+        0.08854166666666667
+      ],
+      "seeds": 160
+    },
+    {
+      "test": "always",
+      "control": "always_sham",
+      "metric": "burden",
+      "estimate": -0.10613936542720596,
+      "ci": [
+        -0.11606141989969922,
+        -0.09630909881412976
+      ],
+      "seeds": 160
+    },
+    {
+      "test": "always",
+      "control": "always_sham",
+      "metric": "alive",
+      "estimate": 0.13489583333333335,
+      "ci": [
+        0.1171875,
+        0.15260416666666665
+      ],
+      "seeds": 160
+    },
+    {
+      "test": "learn",
+      "control": "learn_sham",
+      "metric": "burden",
+      "estimate": -0.029401878656117198,
+      "ci": [
+        -0.03488142682737514,
+        -0.024006545621164225
+      ],
+      "seeds": 160
+    },
+    {
+      "test": "learn",
+      "control": "learn_sham",
+      "metric": "alive",
+      "estimate": 0.02864583333333335,
+      "ci": [
+        0.01666666666666668,
+        0.04114583333333335
+      ],
+      "seeds": 160
+    }
+  ],
+  "by_stress": {
+    "0.00065": {
+      "never": {
+        "n": 960,
+        "alive": 960,
+        "mean_burden": 0.00026840097529002573,
+        "steps": 11520000,
+        "purchases": 0
+      },
+      "quarter": {
+        "n": 960,
+        "alive": 895,
+        "mean_burden": 0.02013475828597826,
+        "steps": 11313826,
+        "purchases": 8904
+      },
+      "half": {
+        "n": 960,
+        "alive": 722,
+        "mean_burden": 0.08042869819217578,
+        "steps": 10639977,
+        "purchases": 16505
+      },
+      "three_quarters": {
+        "n": 960,
+        "alive": 550,
+        "mean_burden": 0.14415851655851097,
+        "steps": 9918392,
+        "purchases": 22785
+      },
+      "always": {
+        "n": 960,
+        "alive": 426,
+        "mean_burden": 0.20621733726484592,
+        "steps": 9214514,
+        "purchases": 28094
+      },
+      "learn": {
+        "n": 960,
+        "alive": 849,
+        "mean_burden": 0.03350228077802395,
+        "steps": 11163490,
+        "purchases": 12914
+      },
+      "always_sham": {
+        "n": 960,
+        "alive": 180,
+        "mean_burden": 0.331410606683448,
+        "steps": 7789098,
+        "purchases": 23460
+      },
+      "learn_sham": {
+        "n": 960,
+        "alive": 802,
+        "mean_burden": 0.05290547379766914,
+        "steps": 10952856,
+        "purchases": 10760
+      }
+    },
+    "0.001": {
+      "never": {
+        "n": 960,
+        "alive": 92,
+        "mean_burden": 0.4161642638002267,
+        "steps": 6852748,
+        "purchases": 0
+      },
+      "quarter": {
+        "n": 960,
+        "alive": 62,
+        "mean_burden": 0.4723993724316602,
+        "steps": 6195752,
+        "purchases": 4818
+      },
+      "half": {
+        "n": 960,
+        "alive": 40,
+        "mean_burden": 0.519825493098321,
+        "steps": 5637624,
+        "purchases": 8383
+      },
+      "three_quarters": {
+        "n": 960,
+        "alive": 27,
+        "mean_burden": 0.5487822819641315,
+        "steps": 5297352,
+        "purchases": 11369
+      },
+      "always": {
+        "n": 960,
+        "alive": 13,
+        "mean_burden": 0.5794325023817473,
+        "steps": 4935443,
+        "purchases": 14004
+      },
+      "learn": {
+        "n": 960,
+        "alive": 48,
+        "mean_burden": 0.4944019949172488,
+        "steps": 5938554,
+        "purchases": 7572
+      },
+      "always_sham": {
+        "n": 960,
+        "alive": 0,
+        "mean_burden": 0.666517963817557,
+        "steps": 3921012,
+        "purchases": 10628
+      },
+      "learn_sham": {
+        "n": 960,
+        "alive": 40,
+        "mean_burden": 0.533802559209838,
+        "steps": 5480854,
+        "purchases": 6240
+      }
+    }
+  },
+  "seconds": 169.1816930000059,
+  "workers": 20,
+  "episodes": 16512
+}

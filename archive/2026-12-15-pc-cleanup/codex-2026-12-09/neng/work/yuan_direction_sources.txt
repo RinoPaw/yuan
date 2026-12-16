@@ -1,0 +1,18 @@
+检索与核查记录　2026-12-12 UTC+8
+问题：局部机会、竞争事件、回流和物理约束的再生产。先核对腾讯云 yuan-literature/literature.tsv。共 283 条，SHA256 eef4cc72ebf1838ce56ed1cf9b2563b3a289291da85aeadc49ca0db128bad2a7。按标题筛查，结合上轮已查正文 #64（PDF 5、10、12 页）、#107（12–13 页）、#220（6 页）、#279（2、12–13 页）。相关理论说明详见报告。这是本地引用核查记录，不维护第二份文献采集表。
+标题筛选正则
+feedback|kinetic|reaction network|response|fluctuation|memory|thermodynamic|time.scale|separation|catalys|flux|cooperat|autonom|caus|interven|turnover|sensitiv|paths|renewal|survival|metastab
+
+公开网页检索，web.run search_query，未上传仓库内容
+"closure of constraints" replacement regeneration timescale biological organisation causal dependence
+nonequilibrium Markov jump processes symmetric perturbation barrier rates equilibrium response Owen Horowitz stationary edge currents
+transition path theory Markov jump processes committor reactive flux recrossings Metzner Schutte Vanden Eijnden
+nonbacktracking walks message passing epidemics backtracking reinfection localization network SIS limitations Castellano
+chemical kinetics kinetic asymmetry macromolecular catalysts information ratchet Astumian forward reverse ratio kinetic barriers
+使用的材料
+#64 https://montevil.org/publications/articles/2015-mm-organisation-closure-constraints/ 正文时间尺度部分和摘要。项目对功能再生的要求来源于 R0。约束闭合给出候选关系，没有给出具体朝向的物理结论。
+https://publications.imp.fu-berlin.de/43/1/MeScVE09.pdf 附录 A 方法段。借鉴先到达事件的概率。文中连续时间结果不直接用于本项目离散时钟。
+https://journals.aps.org/pre/abstract/10.1103/PhysRevE.98.052313 摘要。回返有可能影响重复动态，未借用具体阈值。
+https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.037101 摘要。区别净流和活动量，不作跨模型稳态推断。
+#206 https://www.nature.com/articles/s41467-019-11402-7 摘要。动力学和驱动的备选解释，本轮没有引入新的驱动假设。
+没有系统追踪引文网络。未改变云上总目录。独立复算限于本地程序；未独立复现上述论文。

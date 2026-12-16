@@ -1,0 +1,152 @@
+{
+  "protocol": "P2-2-CAL v0.4",
+  "date_local": "2026-12-16",
+  "utc_frozen_before_random": "2026-12-16T01:02:58.663014+00:00",
+  "approval": "Rino approved v0.4 and requested execution in chat; exact fresh IDs selected by independent scoped seed scan, no separate user confirmation claimed",
+  "seeds": [
+    {
+      "model": 0,
+      "chain": 0,
+      "seed": 2026121701
+    },
+    {
+      "model": 0,
+      "chain": 1,
+      "seed": 2026121702
+    },
+    {
+      "model": 0,
+      "chain": 2,
+      "seed": 2026121703
+    },
+    {
+      "model": 0,
+      "chain": 3,
+      "seed": 2026121704
+    },
+    {
+      "model": 0,
+      "chain": 4,
+      "seed": 2026121705
+    },
+    {
+      "model": 0,
+      "chain": 5,
+      "seed": 2026121706
+    },
+    {
+      "model": 0,
+      "chain": 6,
+      "seed": 2026121707
+    },
+    {
+      "model": 0,
+      "chain": 7,
+      "seed": 2026121708
+    },
+    {
+      "model": 1,
+      "chain": 0,
+      "seed": 2026121709
+    },
+    {
+      "model": 1,
+      "chain": 1,
+      "seed": 2026121710
+    },
+    {
+      "model": 1,
+      "chain": 2,
+      "seed": 2026121711
+    },
+    {
+      "model": 1,
+      "chain": 3,
+      "seed": 2026121712
+    },
+    {
+      "model": 1,
+      "chain": 4,
+      "seed": 2026121713
+    },
+    {
+      "model": 1,
+      "chain": 5,
+      "seed": 2026121714
+    },
+    {
+      "model": 1,
+      "chain": 6,
+      "seed": 2026121715
+    },
+    {
+      "model": 1,
+      "chain": 7,
+      "seed": 2026121716
+    },
+    {
+      "model": 2,
+      "chain": 0,
+      "seed": 2026121717
+    },
+    {
+      "model": 2,
+      "chain": 1,
+      "seed": 2026121718
+    },
+    {
+      "model": 2,
+      "chain": 2,
+      "seed": 2026121719
+    },
+    {
+      "model": 2,
+      "chain": 3,
+      "seed": 2026121720
+    },
+    {
+      "model": 2,
+      "chain": 4,
+      "seed": 2026121721
+    },
+    {
+      "model": 2,
+      "chain": 5,
+      "seed": 2026121722
+    },
+    {
+      "model": 2,
+      "chain": 6,
+      "seed": 2026121723
+    },
+    {
+      "model": 2,
+      "chain": 7,
+      "seed": 2026121724
+    }
+  ],
+  "seed_scan": "SEED_SCAN.md",
+  "old_seed_range_reserved": [
+    2026121601,
+    2026121624
+  ],
+  "formal32": "untouched",
+  "physics": "Draft 0.3 L-hidden",
+  "scope": "independent reference, not native",
+  "bath": "EQ",
+  "start": "empty exact microstate all zero",
+  "interval": 125000,
+  "burn": 5000000,
+  "retained_per_chain": 500,
+  "proposals_per_chain": 67500000,
+  "checkpoint_stride": 5000,
+  "rng": "mt19937_64; unbiased uint64 bounded menu; slot then anchor; 53-bit uniform acceptance valid proposals",
+  "spectral_result": "conditional (estimate/2 assumption)",
+  "files_sha256": {
+    "PROTOCOL.md": "20c4a51da098f5364abdf09f1a628c3a85ad6bab6c5494b83a8d084343d4b742",
+    "SEED_SCAN.md": "af9f4fcf4d241fa493f7b85acefd6362ffcf0c4719514b50ed2ea4eed7023703",
+    "CAL_GATE.json": "14615c5dd87b41a1b2f816ec06a4db8009bd5ef3d7081d8fd74b83eb8c088c6e",
+    "SOURCE_SHA256SUMS": "0d7ee6312991f1173d73b0f1a63c3e133105538c17496e3f19450305d4fb3b0d",
+    "MATRIX_SHA256SUMS": "20626a37d8745a092043fcadb24f4aab2f509f92993ebf3e0753b80e761db401"
+  }
+}

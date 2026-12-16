@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阿原 · 谁让下一批材料接手？</title><style>
+:root{--ink:#153631;--green:#076856;--tan:#9b460e;--soft:#e4f3e9;--line:#d1dcd3;--gray:#506461}
+*{box-sizing:border-box}body{margin:0;background:#f5f5ed;color:var(--ink);font:16px/1.78 "Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}main,header>div,nav{max-width:1080px;margin:auto;padding:0 26px}header{background:#102e2c;color:#fbfdf6;padding:42px 0 34px}p{margin:.5em 0 .9em}h1,h2,h3{line-height:1.35;margin:0 0 .5em}h1{font-size:clamp(30px,4.6vw,56px);letter-spacing:-.035em;margin-top:20px}h2{font-size:clamp(22px,3vw,31px)}h3{font-size:19px;margin-top:1em}header p{font-size:clamp(16px,1.9vw,21px);max-width:860px;color:#e3eee4}
+.tag,small,.note,figcaption{color:var(--gray);font-size:14px}.tag{display:block;font-weight:700;color:var(--green);letter-spacing:.08em;margin:0 0 12px}header .tag{color:#a2e9c3}nav{display:flex;gap:22px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}a{color:var(--green);text-underline-offset:.23em}nav a{font-size:14px;font-weight:bold}section{background:#fff;border:1px solid var(--line);border-radius:17px;padding:clamp(18px,3vw,36px);margin:0 0 22px}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:28px 0 0}.num div{border-top:1px solid #527670;padding-top:12px;color:#d1ded7;font-size:14px}.num b{display:block;font-size:clamp(21px,3.1vw,32px);font-weight:600;color:#bdf1cc}.logic{display:grid;grid-template-columns:1fr 30px 1fr 30px 1fr;align-items:stretch;margin:22px 0 12px}.node,.external,.query,aside{padding:17px;border-radius:9px}.node{background:var(--soft);border:1px solid #c4ddcd}.node b{display:block;color:var(--green);font-size:19px}.external{background:#edf0f1;color:#32484b}.query{border:2px dashed #ba713d;color:#824214;background:#fffbf5}.arr{align-self:center;text-align:center;color:var(--green);font-weight:bold;font-size:22px}
+aside{border-left:4px solid var(--tan);background:#fcf3e5;margin:18px 0 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}.split p{margin:0}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;line-height:1.55}th,td{vertical-align:top;padding:10px 9px;border-bottom:1px solid #e1e8e3}th{color:var(--gray);background:#f1f5f1;font-size:14px}td:not(:first-child){white-space:nowrap}tr.main td{font-weight:bold;background:#e9f4ee}.wrap{overflow:auto;margin:14px 0}summary{cursor:pointer;color:var(--green);font-weight:bold}details{margin-top:14px;border-top:1px solid var(--line);padding-top:15px}
+figure{margin:12px 0}.plot{display:grid;grid-template-columns:210px minmax(110px,1fr) 210px;gap:10px 16px;align-items:center;font-size:14px;margin:16px 0}.track{background:linear-gradient(to right,transparent 49.65%,#869993 49.65%,#869993 50.35%,transparent 50.35%),#f5f8f5;position:relative;height:26px}.ci{position:absolute;top:12px;height:3px;background:var(--green)}.dot{border-radius:50%;width:11px;height:11px;background:var(--green);top:8px;position:absolute;transform:translateX(-50%)}.weak .ci,.weak .dot{background:#a95e23}.axis{display:flex;justify-content:space-between;color:var(--gray);font-size:12px}.board{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;max-width:340px;margin:10px auto}.cell{display:grid;place-content:center;aspect-ratio:1;border-radius:5px;color:#29413c;background:#e4e9e4;font:600 15px/1.2 monospace}.cF{background:#9fdabd}.cW{background:#f6d1aa}.cA{color:#fff;background:#386462}.empty{background:#f5f6f2}.picked{outline:3px solid #aa3b1b;outline-offset:-3px}.board2,#swap:checked~.board1{display:none}#swap:checked~.board2{display:grid}label{cursor:pointer;color:var(--green);font-size:14px}input{accent-color:var(--green)}.timeline{margin:10px 0;padding:0;list-style:none}.timeline li{border-bottom:1px solid var(--line);padding:8px 0}.timeline b{display:inline-block;min-width:75px;color:var(--green)}code{overflow-wrap:anywhere;font-size:.9em}li{margin:.55em 0}ol,ul{padding-left:1.4em}
+@media(max-width:730px){main,header>div,nav{padding-left:14px;padding-right:14px}.num{gap:8px}.num div{font-size:12px}.logic,.split{grid-template-columns:1fr;gap:9px}.arr{line-height:1;transform:rotate(90deg)}.plot{grid-template-columns:1fr 1fr;gap:4px 3px;font-size:13px}.track{grid-row:auto;grid-column:1/-1;margin-bottom:7px}.plot .v{grid-column:2;text-align:right}.axis{grid-column:1/-1}.plot .spacer{display:none}td:first-child{min-width:112px}nav{gap:12px}body{font-size:15px}}
+@media(min-width:731px){.plot .v{grid-column:3}.plot .track{grid-column:2}.plot{grid-auto-flow:row dense}}@media print{body{background:white;font-size:12px}header{background:white;color:var(--ink)}header p,header .tag,.num div,.num b{color:var(--ink)}nav{display:none}section{padding:14px}tr,.logic,figure,aside,.split{break-inside:avoid}*{print-color-adjust:exact}.wrap{overflow:visible}details>*{display:block}}
+</style></head><body>
+<header><div><span class="tag">阿原　/　R0 自主性组织　·　P3 候选筛选　·　2026.12.12</span>
+<h1>谁让下一批材料接手？</h1>
+<p>一块材料放出的燃料，另一块确实会用。可这次共享有没有帮它们创造下一次共享的条件？换一批世界再测，证据还不够。</p>
+<div class="num"><div><b>+22.73</b>其他材料先用到燃料<br>百分点</div><div><b>+0.10</b>后来再次发生共享<br>百分点，区间跨零</div><div><b>+0.08</b>原供者退出后，新供者用新资源<br>百分点，区间跨零</div></div>
+</div></header>
+<nav><a href="#map">关系图</a><a href="#test">复测</a><a href="#route">通路</a><a href="#resource">资源去向</a><a href="#case">唯一反例</a><a href="#next">下一步</a><a href="#audit">复核</a></nav><main>
+<section id="map"><span class="tag">01　哪些作用有证据</span><h2>找到一段接力，还缺回到起点的证据</h2>
+<p>阿原要能维持自己，并在维持中改写自己。这轮先检验最基础的一环。旧材料能否使后来者更容易完成同一项工作？</p>
+<div class="external"><b>外部条件　↓</b>　8 × 8 的空间、反应规则、边界进出和驱动差由实验给定。材料与资源可进可出。驱动组偏向输入燃料、排出废料。平衡组去掉这项驱动差。</div>
+<div class="logic"><div class="node"><b>① 产生燃料</b>活跃材料在逆反应中失活。相邻废料 W 转成燃料 F。其他被动材料也能接触它。</div><div class="arr">→</div><div class="node"><b>② 换人使用</b>共享位置让另一块材料更容易先用上 F。它随之激活，F 变回 W。</div><div class="arr">→</div><div class="node"><b>③ 短时收益</b>全场早期净转换增加。有些接手者后来也会给其他材料提供燃料。</div></div>
+<div class="query"><b>③ ⇢ ①　待证的回路</b>　如果这次共享帮助重建了共享条件，换一批材料和资源后，附近应该更容易再次出现共享。新样本没有稳定支持这条预测。</div>
+<p class="note">绿色框包含直接观察和配对实验。虚线表示待证。各项效应均单独测量，没有把它们相乘。空间范围只是取样规则。图中没有假定细胞、群体或固定个体边界已经形成。</p>
+<div class="split"><div><h3>用什么判定延续</h3><p>旧供者、燃料和工作位置都可以改变。关键是旧过程对新过程有可识别的帮助。仅凭同一地点反复出现相似活动，无法认定两者属于同一组织。</p></div>
+<div><h3>为什么这样判定</h3><p><a href="https://montevil.org/publications/articles/2015-mm-organisation-closure-constraints/">Montévil 与 Mossio（2015）</a>把约束的作用与它自身的更新分开讨论。这里把这种相互依赖转成可被推翻的预测。本文的半径和时间窗是实验选择。</p></div></div></section>
+<section id="test"><span class="tag">02　共享能否促进下一次共享　/　F · G · G2</span><h2>最容易复现的是换人使用</h2>
+<p>从同一时刻分出两条未来。一条保留原布局，另一条把燃料和同样靠近边界的一份废料互换。原供者仍能使用这份燃料，其他材料暂时够不到它。两边起始能量、资源数量、材料位置和朝向一致，后续随机数相同。</p>
+<p>我们记录 32,768 步内是否再次发生共享。新供者必须在原位置两步之内，身份要变。初始交换的两份资源都排除。新生成的燃料必须由另一块材料先用掉。它也不能是最初的供者。</p>
+<h3>共享起点带来的变化</h3><p class="note">单位为百分点。点是平均差，线是名义 95% 区间。中线代表没有差别。绿色区间在零右侧，棕色区间跨过零。</p>
+{{PLOT}}
+{{RENEW}}
+<p>第一批的正差很小。复测时对照组已经有 93.20% 的机会再次共享。共享组为 93.30%。<b>两批的区间重叠，复测没有独立确认改善，也没有证明效应精确为零。</b> 复测中，每条分支的后续共享次数差为 +0.018 次，区间为 −0.006 到 +0.041。</p>
+<aside><b>一个要保留的正结果</b>　只要求原供者已经离场，复测多了 0.461 个百分点。第一次实验为 +0.229，区间跨零。加上新供者和新资源这两个条件后，复测差降至 +0.081，区间也跨零。离场本身可能改变机会。所有比例都保留原始分母。</aside>
+<h3>多出的净转换留在哪里？</h3>
+<p>净转换等于全场正反应数减去逆反应数。它反映资源转换的方向，不能直接当作生存收益。下表每一行都是保留共享减去暂时独享，单位为每条延续平均多出的次数。</p>
+{{NET}}
+<p>平衡组也出现短时优势。驱动组减平衡组的全窗差是 −0.022 次，区间为 −0.058 到 +0.014。初态来自各自环境，不能把这个差值解释成只改变了驱动强度。</p>
+<details><summary>查看首次实验、边界效应和相反结果</summary>
+<p>最早的 F 实验只测使用者和净转换。驱动组 642,377 次逆反应中，1,197 次能配对，占 0.186%。其他材料先用燃料的比例从 34.90% 升到 59.77%。全窗净转换增加 0.147 次，区间为 +0.095 到 +0.199。平衡组增加 0.104 次。两组差异区间包含零。</p>
+<p>G2 驱动组 2,387 个起点中，1,917 个就在边界。边界净转换增加 0.111 次，内部增加 0.005 次，内部区间为 −0.087 到 +0.097。初始燃料未用就离场的概率在边界下降 8.69 个百分点。资源更早被用掉就能解释部分结果。</p>
+<p>内部再次共享的差从 G 的 +1.339 个百分点变成 G2 的 −0.772 个百分点。两次区间分别为 [+0.518, +2.160] 和 [−1.377, −0.167]。内部事件少，分层探索方向相反，不能据此声称促进或抑制。</p></details></section>

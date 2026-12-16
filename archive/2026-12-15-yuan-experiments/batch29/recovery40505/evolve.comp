@@ -1,0 +1,67 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) buffer State {uint d[];};
+layout(push_constant) uniform Config {uint W;uint steps;uint mode;uint ar;uint cr;} c;
+const uint N=64u,H=8u,E=64u;
+uint w;uint at(uint k){return k*c.W+w;}uint get(uint k){return d[at(k)];}void put(uint k,uint v){d[at(k)]=v;}
+uint base(uint i){return H+9u*i;}
+uint rnd(inout uint r){r^=r<<13;r^=r>>17;r^=r<<5;return r;}
+uint bit(uint i){return get(base(i))&1u;}
+uint inputBit(uint i,uint p,uint t){uint a=get(base(i)+1u+p);if(a!=E)return bit(a);
+ uint env=(get(base(i))>>9u)&1u,phase=t/1024u,m=c.mode%16u,h=c.mode/16u;
+ uint v=(i/8u+p+phase)&1u;
+ if(m==10u||h==1u)v=(i%8u+t/512u+p)&1u;
+ if(m==11u||h==2u)v=(i/8u+(t/512u)%4u+p)&1u;
+ if(h==3u)v=(i/8u+i%8u+p+phase)&1u;
+ if(h==4u)v=uint((phase+p+i/8u)%8u==0u);
+ if(h==5u)v=(uint(bitCount(i*2654435761u))+(phase>>1u)+p)&1u;
+ return (m==6u||m==7u)?env^v:v;}
+const int dx[12]=int[12](-2,-1,-1,-1,0,0,0,0,1,1,1,2);
+const int dy[12]=int[12](0,-1,0,1,-2,-1,1,2,-1,0,1,0);
+uint neighbor(uint i,uint off){return uint((int(i/8u)+dx[off]+8)%8*8+(int(i%8u)+dy[off]+8)%8);}
+uint table(uint g,uint s){return (g>>(1u+4u*s))&15u;}
+void main(){
+ w=gl_GlobalInvocationID.x;if(w>=c.W)return;
+ uint r=get(0),t=get(1),joins=get(2),cuts=get(3),flips=get(4),ja=get(5),ca=get(6),changes=get(7);
+ for(uint k=0;k<c.steps;k++,t++){
+  uint i=rnd(r)%N,ib=base(i),g=get(ib),a=inputBit(i,0,t),b=inputBit(i,1,t),s=inputBit(i,2,t);
+  uint v=(table(g,s)>>(a+2u*b))&1u;
+  flips+=uint((g&1u)!=v);put(ib,(g&~1u)|v);
+  uint event=rnd(r)%10000u,u=neighbor(i,rnd(r)%12u),ub=base(u),h=get(ub),rp=rnd(r)%8u;
+  if(event<160u){
+   uint old=get(ib),z=old;
+   uint m=c.mode%16u,sh=1u+4u*s,f=table(old,s),q=table(h,s),nf=f;
+   if(m==1u)nf=((f<<1u)|(f>>3u))&15u;
+   if(m==2u && bit(u)!=v)nf=((f<<1u)|(f>>3u))&15u;
+   if(m==3u)nf=f^q;
+   if(m==4u && bit(u)!=v)nf=f^q;
+   if(m==5u)nf=f^(1u<<(a+2u*b));
+ if(m==10u && bit(u)!=v)nf=f^(1u<<(a+2u*b));
+ if(m==11u)nf=f^((q&1u)<<(a+2u*b));
+ if(m==12u)nf=(f&~(1u<<(a+2u*b)))|((bit(u)^v)<<(a+2u*b));
+ z=(old&~(15u<<sh))|(nf<<sh);
+   if(z!=old){put(ib,z);changes++;}
+  }
+  if((c.mode%16)==6u||(c.mode%16)==7u){
+   uint own=get(ib),env=(own>>9u)&1u;
+   if(event>=160u&&event<500u){uint nv=(c.mode%16)==6u?v:((h>>9u)&1u);put(ib,(own&~512u)|(nv<<9u));changes+=uint(nv!=env);}
+   if(event>=500u&&event<800u){uint nv=(h>>9u)&1u;put(ib,(own&~512u)|(nv<<9u));changes+=uint(nv!=env);}
+  }
+  if(event>=4000u)continue;
+  uint p=rnd(r)%3u,q=rnd(r)%2u,coin=rnd(r)%10000u,src=get(ib+1u+p);
+  if(src==E){
+   if(get(ub+4u+q)!=E||get(ib+1u)==u||get(ib+2u)==u||get(ib+3u)==u)continue;
+   ja++;uint factor=bit(u)!=v?9u:1u;
+   if((c.mode%16)==8u){uint n=uint(get(ib+1u)!=E)+uint(get(ib+2u)!=E)+uint(get(ib+3u)!=E);factor=3u+2u*n;}
+   if((c.mode%16)==9u){factor=((get(ib)>>9u)&1u)==((get(ub)>>9u)&1u)?9u:1u;}
+   if(coin<min(10000u,c.ar*factor/5u)){put(ib+1u+p,u);put(ub+4u+q,i);put(ib+6u+p,t+1u);joins++;}
+  }else{
+   ca++;uint factor=bit(src)==v?1u:9u;
+   if((c.mode%16)==8u){uint n=uint(get(ib+1u)!=E)+uint(get(ib+2u)!=E)+uint(get(ib+3u)!=E);factor=9u-2u*n;}
+   if((c.mode%16)==9u){factor=((get(ib)>>9u)&1u)==((get(base(src))>>9u)&1u)?1u:9u;}
+   if(coin<min(10000u,c.cr*factor/5u)){uint sb=base(src),op=get(sb+4u)==i?4u:5u;put(sb+op,E);put(ib+1u+p,E);put(ib+6u+p,0u);cuts++;}
+  }
+ }
+ put(0,r);put(1,t);put(2,joins);put(3,cuts);put(4,flips);put(5,ja);put(6,ca);put(7,changes);
+}
+

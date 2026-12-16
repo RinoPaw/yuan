@@ -1,0 +1,11 @@
+0 EQ orbit_resid_L1=3.20681737e-16 min_diag=0.730654762 chem=-1.35135636e-17 power=-5.54361189e-16 entropy=6.8530554e-28 Gibbs_logDB=3.55271368e-15 saved_absDB=2.67217719e-18 saved_logDB=2.83684187e-12 macro_L1=4.066149098583216e-13 JSON_macro=4.718508454570335e-14
+FLAG: additional numerical-mass log diagnostic > 1e-12; different from Gibbs identity
+FLAG: saved mass and JSON disagree
+solve0.log bytes 1259 macro_L1 4.066149098583216e-13 resid 3.552286774195085e-16 micro_min 1.806684317965948e-07
+solve0_retry.log bytes 2259 macro_L1 4.7185084545703354e-14 resid 1.4519817606009535e-16 micro_min 1.8066843179662301e-07
+0 DRIVE orbit_resid_L1=9.94500522e-12 min_diag=0.730654762 chem=0.00035965056 power=0.000647370992 entropy=0.000647371005 max_MFWAB_drift=1.10408967e-11 entropy_minus_power=1.31622284e-11
+1 EQ orbit_resid_L1=1.12291423e-16 min_diag=0.744543651 chem=-1.10453096e-18 power=-2.79005453e-17 entropy=1.32279038e-30 Gibbs_logDB=3.55271368e-15 saved_absDB=1.64324392e-19 saved_logDB=7.63833441e-14 macro_L1=1.679695694684812e-14 JSON_macro=1.679695694684812e-14
+1 DRIVE orbit_resid_L1=9.41068003e-12 min_diag=0.744543651 chem=0.000599620259 power=0.00107931645 entropy=0.00107931646 max_MFWAB_drift=1.19672909e-11 entropy_minus_power=1.50054617e-11
+2 EQ orbit_resid_L1=1.27007945e-16 min_diag=0.709821429 chem=1.19262239e-18 power=-1.62630326e-20 entropy=2.41126429e-31 Gibbs_logDB=3.55271368e-15 saved_absDB=1.69406589e-21 saved_logDB=1.0658141e-14 macro_L1=3.238017936657054e-15 JSON_macro=3.238017936657054e-15
+2 DRIVE orbit_resid_L1=9.68163589e-12 min_diag=0.709821429 chem=0.000250014827 power=0.000450026676 entropy=0.000450026687 max_MFWAB_drift=1.04322553e-11 entropy_minus_power=1.0877928e-11
+STATIC_RESIDUAL_CHECK_FINISHED_WITH_FLAGS; six archived vectors only, no power iteration or sampling

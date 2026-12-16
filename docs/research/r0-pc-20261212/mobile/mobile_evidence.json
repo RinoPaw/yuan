@@ -1,0 +1,222 @@
+{
+  "question": "受损后，能促成反应的结构怎样影响更替者？移动、短时失活和朝向能否解释延续？",
+  "date": "2026-12-12",
+  "major_model_change": false,
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "G",
+      "provider": "GitHub plugin, RinoPaw/yuan",
+      "query": "Compare 4bbb2dc to 4e303732a4f684102cae0b918c3e6493b7f9017f and inspect the research map and reciprocal maintenance identifiability report.",
+      "regime": "same",
+      "status": "11 additions to repository history. R0 unchanged. Mathematical reference consulted. Local code remains V2."
+    },
+    {
+      "id": "T",
+      "provider": "Prior Tencent excerpts in local reading notes",
+      "query": "reuse #64 pp.5,10,12, #175 p.7. See previous autonomy study references and prior text. No new live catalog search.",
+      "regime": "local",
+      "status": "method excerpts only, live acquisition status not checked, no new literature search or inference of availability"
+    },
+    {
+      "id": "P",
+      "provider": "本机 C++17 / Python",
+      "query": "重放 L、M，追踪接触、早期无反应与替代起点，新增朝向实验。",
+      "regime": "local",
+      "status": "N O P completed. Six summary checks, Python replay probes and all rare pairs inspected."
+    }
+  ],
+  "sources": [
+    {
+      "id": "R0",
+      "query": "G",
+      "title": "Yuan R0",
+      "url": "https://github.com/RinoPaw/yuan/blob/4e303732a4f684102cae0b918c3e6493b7f9017f/foundations/R0_CHARTER.md",
+      "depth": "fulltext",
+      "anchor": "Self-maintenance, identity, experiment admission",
+      "limit": "Criteria, no empirical result. Local text read; unchanged by compared additions."
+    },
+    {
+      "id": "math",
+      "title": "Reciprocal maintenance identifiability",
+      "url": "https://github.com/RinoPaw/yuan/blob/4e303732a4f684102cae0b918c3e6493b7f9017f/docs/research/m4-reciprocal-maintenance-identifiability-20261212/REPORT.md",
+      "anchor": "Analytical result and limitations",
+      "limit": "Different effective energy allowed. Construction is not a spatial V2 equivalence.",
+      "query": "G",
+      "depth": "fulltext"
+    },
+    {
+      "id": "64",
+      "query": "T",
+      "title": "Montévil & Mossio 2015, Biological organisation as closure of constraints",
+      "url": "https://doi.org/10.1016/j.jtbi.2015.02.029",
+      "depth": "method_excerpt",
+      "anchor": "Tencent #64 pp.5,10,12",
+      "limit": "Theory motivates separate function and renewal tests, supplies no simulator predictions"
+    },
+    {
+      "id": "175",
+      "query": "T",
+      "title": "DiFrisco & Mossio 2020",
+      "url": "https://doi.org/10.4324/9781351066389-10",
+      "depth": "method_excerpt",
+      "anchor": "Tencent #175 p.7",
+      "limit": "Identity concept; coordinate and chain criteria are our proxy"
+    },
+    {
+      "id": "N",
+      "title": "移动接触与暂停干预",
+      "url": "mobile_n_summary.csv",
+      "anchor": "mobile_protocol_n.txt, mobile_n_counts.csv",
+      "limit": "复用两批开发轨迹。单个局部反应临时暂停，不能排除替代路径。",
+      "query": "P",
+      "depth": "reproduced"
+    },
+    {
+      "id": "O",
+      "title": "失活与孤立期间的标记",
+      "url": "mobile_o_summary.csv",
+      "anchor": "mobile_protocol_o.txt, mobile_o_counts.csv, mobile_o_exact_summary.csv",
+      "limit": "改变计算标记的方法，统计对象没有被干预。",
+      "query": "P",
+      "depth": "reproduced"
+    },
+    {
+      "id": "Trace",
+      "title": "罕见接替重放",
+      "url": "mobile_trace_work.csv",
+      "anchor": "mobile_trace_notes.txt, mobile_trace_branches.csv",
+      "limit": "按命中挑出的四对轨迹。解析个案，不能用来估计总体成功率。",
+      "query": "P",
+      "depth": "reproduced"
+    },
+    {
+      "id": "P",
+      "title": "同能量朝向干预",
+      "url": "mobile_p_summary.csv",
+      "anchor": "mobile_protocol_p.txt, mobile_p_counts.csv",
+      "limit": "开发世界，且只分析四个方向都保持孤立的第一个候选者。",
+      "query": "P",
+      "depth": "reproduced"
+    }
+  ],
+  "claims": [
+    {
+      "id": "a",
+      "text": "特定四状态模型可有相同的结构路径分布和不同的内部通道。",
+      "type": "source_report",
+      "limit": "允许另选能量，不是 V2 定理。",
+      "sources": [
+        "math"
+      ]
+    },
+    {
+      "id": "b",
+      "text": "移动接触标记在两个驱动正常子集中合流约 99%。",
+      "type": "observation",
+      "limit": "限两块旧材料退出且有替代起点的子集。",
+      "sources": [
+        "N"
+      ]
+    },
+    {
+      "id": "c",
+      "text": "两批驱动正常组允许活跃或接触任一保留标记时各 3 条成功。若只要求相同编号在场则有 2400 和 2487 条。",
+      "type": "observation",
+      "limit": "判据影响识别结果，无法从标记恢复量证明因果延续。",
+      "sources": [
+        "O"
+      ]
+    },
+    {
+      "id": "d",
+      "text": "第 59515 步首次传递需要帮助，第 59747 步双标命中不需要。",
+      "type": "observation",
+      "limit": "种子 12642016，局部同随机数检验。",
+      "sources": [
+        "Trace"
+      ]
+    },
+    {
+      "id": "e",
+      "text": "在匹配的驱动组，原朝向对决定性支持的差值约为 +0.004 个百分点。",
+      "type": "observation",
+      "limit": "名义 95% 区间约 −0.180 到 +0.187。仅覆盖四向等能样本。",
+      "sources": [
+        "P"
+      ]
+    },
+    {
+      "id": "f",
+      "text": "局部反应有实效，尚不能认定组织靠已有工作重建自己。",
+      "type": "inference",
+      "limit": "其他空间载体、外部供给和分布式机制仍有可能。",
+      "sources": [
+        "R0",
+        "math",
+        "64",
+        "175",
+        "N",
+        "O",
+        "Trace",
+        "P"
+      ]
+    },
+    {
+      "id": "g",
+      "text": "优先检验旧工作留下的资源排列。",
+      "type": "proposal",
+      "limit": "尚未执行。",
+      "sources": [
+        "N",
+        "O",
+        "P"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "mobile",
+      "status": "candidate",
+      "mechanism": "相互接触的移动群体帮助新材料接替。",
+      "prediction": "原起点比替代点更能预示接替，暂停早期工作降低真实接手率。",
+      "rival": "混合后各起点都能解释后续工作。",
+      "falsified_if": "在两批中起点混合，暂停干预的差值不稳定，会削弱这一形式的解释。",
+      "assumption": "暂停覆盖关键路径，作用发生在观察窗内。",
+      "sources": [
+        "N",
+        "O",
+        "Trace",
+        "175"
+      ]
+    },
+    {
+      "id": "orient",
+      "status": "candidate",
+      "mechanism": "失活并孤立的材料通过原朝向保留对反应的影响。",
+      "prediction": "保留原朝向时更能促成后来的反应。",
+      "rival": "朝向虽影响具体接触，整体没有优势。",
+      "falsified_if": "若主要结果的差值区间排除有意义的正效应，可排除该量级的优势。",
+      "assumption": "只对四向均等能的候选者判断。",
+      "sources": [
+        "P"
+      ]
+    },
+    {
+      "id": "space",
+      "status": "candidate",
+      "mechanism": "旧反应塑造可供后来者利用的空间排列。",
+      "prediction": "在等能重排后接替与再次修复减少。",
+      "rival": "边界持续流入或普通再混合产生相同效果。",
+      "falsified_if": "没有旧反应对空间排列的作用，或重排无可辨影响且区间足够窄，都会削弱该链。",
+      "assumption": "能找到共同可比配置，操作不改变边界规则。",
+      "sources": [
+        "64",
+        "175",
+        "N",
+        "O",
+        "P"
+      ]
+    }
+  ]
+}

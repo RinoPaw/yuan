@@ -1,0 +1,97 @@
+{
+  "status": "A/EQ LU candidate only. HOLD. CG vector absent; historical supplement provenance unknown.",
+  "raw_sha256": "f54941f7e84a7168190b9e7fbb9b4616ca3d7e9c89e5e35ee8d31ca8e75ced19",
+  "manifest_matches": 37,
+  "paired_sha256": {
+    "0.eq.npy": "e793561db5fa37560d0382d3afa494cfdeedbbc01fa5dc85f8b2cc3bce9a9c02",
+    "solve0.log": "e011df592f0568b36ce92d2c8dc8d4a4114cc62aa6f5e7c8ccb8a9eee2b4a224",
+    "0.states": "5e627299190db6ea38185790b4e81496be9746fbea8a2cfa48c15c91dc8e0d97",
+    "0.macro": "e80144dfb8fb96086e923b639b8ac9503137f15c713bfcd5b942d6c6f8a755f5",
+    "0.projection": "8efe34002a61eb4fe3cd27431b32d8d7e4769441401b1de653c855ab10a7fd7a",
+    "0.events": "ed1ed9a1ac11843a64246e1fdca0beb5e9d2a7271773d543b6807300b015c8d9"
+  },
+  "unpaired_sha256": {
+    "0.result.json": "af7481438d9a51bfa67b2f39d8720089ad2c1f3d11b89f5731e8b85a37db014e",
+    "solve0_retry.log": "ff5c072a22d6ac50ada7e34209d607547f49df50956bb98c08f04e47ec60c416",
+    "0.supplement.json": "ca933cc694e60efcbe90f7af6f7d8d47f0f90d7c808c672b43112c095624ed2d"
+  },
+  "context_only_sha256": {
+    "solve_lu_initial.py": "d9736f769d409a9ecae14bc55800902ea66e44eabdc286b5307ab9b5c9bdacc6",
+    "solve.py": "287575dce191fc622f84901854779254ddd39b4f8a6f9150539191831d361c9d",
+    "audit_eq.py": "aaaa9c0f03f24c9629eba009ed0f2289d8cd31b80134809bd956b1c87984f631",
+    "README.txt": "d3da9ca885f9c0419733f2470e2eadd853de55e3018fadba41974fcedf77462a",
+    "PROTOCOL.md": "e21dd8dee2e60e6afbbf461e8c8ab8a23cfa59a0242d0c26cc28b1706ddb926b"
+  },
+  "columns": [
+    "field",
+    "depends_on_saved_x",
+    "static_recalculation",
+    "initial_EQ_log",
+    "retry_EQ_log_and_JSON",
+    "equal_initial",
+    "equal_retry"
+  ],
+  "rows": [
+    ["residual_L1", true, 3.552286774195085e-16, 3.552286774195085e-16, 1.4519817606009535e-16, true, false],
+    ["entropy", true, 3.5456580374475864e-19, 3.5456580374475864e-19, 7.391052927469826e-19, true, false],
+    ["boundary_power", true, -5.544241529962634e-16, -5.544241529962634e-16, 6.327158505823687e-17, true, false],
+    ["entropy_minus_power", true, 5.547787188000082e-16, 5.547787188000082e-16, -6.253247976548988e-17, true, false],
+    ["net_chemical", true, -1.3513563640495108e-17, -1.3513563640495108e-17, 2.0159384144652348e-18, true, false],
+    ["chemical_forward", true, 0.0010752302905769583, 0.0010752302905769583, 0.0010752302905764947, true, false],
+    ["chemical_reverse", true, 0.0010752302905769717, 0.0010752302905769717, 0.0010752302905764925, true, false],
+    ["net_spontaneous", true, 2.857414825585547e-16, 2.857414825585547e-16, -3.599551212651875e-17, true, false],
+    ["boundary_MFW", true, [4.516955657164062e-16, -1.279697376711797e-16, -2.1533652749925088e-16], [4.516955657164062e-16, -1.279697376711797e-16, -2.1533652749925088e-16], [-5.1967165379945834e-17, 1.4704491964334654e-17, 2.4578355030478033e-17], true, false],
+    ["drift_MFWABEK", true, [4.516955657164062e-16, -1.1444431556942303e-16, -2.2878402256986015e-16, 2.7137580377312176e-16, 2.545079896614996e-16, -3.1901141206739855e-15, 3.386708773665814e-16], [4.516955657164062e-16, -1.1444431556942303e-16, -2.2878402256986015e-16, 2.7137580377312176e-16, 2.545079896614996e-16, -3.1901141206739855e-15, 3.386708773665814e-16], [-5.1967165379945834e-17, 1.2691941681658436e-17, 2.675014750723806e-17, -3.1712913545201005e-17, -3.127076234673426e-17, 4.993936850421904e-16, -4.5089257848240916e-17], true, false],
+    ["drift_max_MFWAB", true, 4.516955657164062e-16, 4.516955657164062e-16, 5.1967165379945834e-17, true, false],
+    ["ledger_error", true, 8.521151449378261e-19, 8.521151449378261e-19, 2.2666601668525077e-18, true, false],
+    ["min_micro_diag", false, 0.7306547619047621, 0.7306547619047621, 0.7306547619047621, true, true],
+    ["min_p_micro", true, 1.806684317965948e-07, 1.806684317965948e-07, 1.8066843179662301e-07, true, false],
+    ["row_sum_max", false, 4.440892098500626e-16, 4.440892098500626e-16, 4.440892098500626e-16, true, true],
+    ["quotient_states", false, 15284, 15284, 15284, true, true],
+    ["microscopic_states", false, 679127, 679127, 679127, true, true],
+    ["macro_states", false, 43553, 43553, 43553, true, true],
+    ["rep_channels", false, 347490, 347490, 347490, true, true],
+    ["matrix_nnz", false, 245110, 245110, 245110, true, true],
+    ["strong_components", false, 1, 1, 1, true, true],
+    ["projection_L1", true, 4.066149098583216e-13, 4.066149098583216e-13, 4.7185084545703354e-14, true, false],
+    ["micro_L1", true, 4.065813289724299e-13, 4.065813289724299e-13, 4.726344149901104e-14, true, false],
+    ["reference_projection_L1", false, 2.1182181722417836e-16, 2.1182181722417836e-16, 2.1182181722417836e-16, true, true],
+    ["theoretical_steady_residual", false, 1.5460770625246576e-16, 1.5460770625246576e-16, 1.5460770625246576e-16, true, true],
+    ["max_channel_DB", false, 4.235164736271502e-22, 4.235164736271502e-22, 4.235164736271502e-22, true, true],
+    ["max_channel_log_DB", false, 3.552713678800501e-15, 3.552713678800501e-15, 3.552713678800501e-15, true, true]
+  ],
+  "supplement_columns": [
+    "field",
+    "depends_on_saved_x",
+    "derived_now",
+    "old_unpaired",
+    "equal_old"
+  ],
+  "supplement_rows": [
+    ["grid_L1", true, 3.9959147184894347e-13, 4.6231016121250587e-14, false],
+    ["orbit_similarity_antisym_max", false, 2.7755575615628914e-17, 2.7755575615628914e-17, true],
+    ["micro_channel_similarity_antisym_max", false, 1.0408340855860843e-17, 1.0408340855860843e-17, true]
+  ],
+  "ideal_gibbs_outward_intervals": {
+    "macro_L1": [
+      "0.000000000000406559455769399155631837",
+      "0.000000000000406559455769399155631838"
+    ],
+    "grid_L1": [
+      "0.000000000000399543864731245443178092",
+      "0.000000000000399543864731245443178093"
+    ]
+  },
+  "saved_mass_DB_diagnostic_only": {
+    "max_abs": 2.672177190350504e-18,
+    "max_log": 2.8368418725222e-12,
+    "orbit_pair_slot_q": [
+      1774,
+      10019,
+      4,
+      108
+    ],
+    "same_pair_log_ideal_rates_60digits": "2.83678678180963087303131539189682590814499928022E-12",
+    "saved_log_above_1e_12": true
+  }
+}

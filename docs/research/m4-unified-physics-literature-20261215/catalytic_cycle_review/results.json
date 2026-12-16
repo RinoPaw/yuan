@@ -1,0 +1,367 @@
+[
+  {
+    "params": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "rows": [
+      {
+        "n": 1,
+        "graphs": 1,
+        "squares": 0,
+        "nonzero": 0,
+        "balanced": 1,
+        "cliques": 1,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 2,
+        "graphs": 2,
+        "squares": 2,
+        "nonzero": 0,
+        "balanced": 2,
+        "cliques": 2,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 3,
+        "graphs": 8,
+        "squares": 48,
+        "nonzero": 6,
+        "balanced": 5,
+        "cliques": 5,
+        "p3graphs": 3,
+        "maxAbs": 0.30010459245033816
+      },
+      {
+        "n": 4,
+        "graphs": 64,
+        "squares": 1536,
+        "nonzero": 312,
+        "balanced": 15,
+        "cliques": 15,
+        "p3graphs": 49,
+        "maxAbs": 0.35667494393873245
+      },
+      {
+        "n": 5,
+        "graphs": 1024,
+        "squares": 81920,
+        "nonzero": 20800,
+        "balanced": 52,
+        "cliques": 52,
+        "p3graphs": 972,
+        "maxAbs": 0.37729423114146804
+      }
+    ],
+    "witness": {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "i": 0,
+      "j": 1,
+      "x": 4,
+      "ni": 1,
+      "nj": 0,
+      "lhs": 27,
+      "rhs": 20,
+      "affinity": 0.30010459245033816
+    }
+  },
+  {
+    "params": [
+      2,
+      3,
+      3,
+      2
+    ],
+    "rows": [
+      {
+        "n": 1,
+        "graphs": 1,
+        "squares": 0,
+        "nonzero": 0,
+        "balanced": 1,
+        "cliques": 1,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 2,
+        "graphs": 2,
+        "squares": 2,
+        "nonzero": 0,
+        "balanced": 2,
+        "cliques": 2,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 3,
+        "graphs": 8,
+        "squares": 48,
+        "nonzero": 6,
+        "balanced": 5,
+        "cliques": 5,
+        "p3graphs": 3,
+        "maxAbs": 0.2719337154836418
+      },
+      {
+        "n": 4,
+        "graphs": 64,
+        "squares": 1536,
+        "nonzero": 312,
+        "balanced": 15,
+        "cliques": 15,
+        "p3graphs": 49,
+        "maxAbs": 0.3383258052705359
+      },
+      {
+        "n": 5,
+        "graphs": 1024,
+        "squares": 81920,
+        "nonzero": 20800,
+        "balanced": 52,
+        "cliques": 52,
+        "p3graphs": 972,
+        "maxAbs": 0.3649737467534275
+      }
+    ],
+    "witness": {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "i": 0,
+      "j": 1,
+      "x": 4,
+      "ni": 1,
+      "nj": 0,
+      "lhs": 525,
+      "rhs": 400,
+      "affinity": 0.27193371548364176
+    }
+  },
+  {
+    "params": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "rows": [
+      {
+        "n": 1,
+        "graphs": 1,
+        "squares": 0,
+        "nonzero": 0,
+        "balanced": 1,
+        "cliques": 1,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 2,
+        "graphs": 2,
+        "squares": 2,
+        "nonzero": 0,
+        "balanced": 2,
+        "cliques": 2,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 3,
+        "graphs": 8,
+        "squares": 48,
+        "nonzero": 0,
+        "balanced": 8,
+        "cliques": 5,
+        "p3graphs": 3,
+        "maxAbs": 0
+      },
+      {
+        "n": 4,
+        "graphs": 64,
+        "squares": 1536,
+        "nonzero": 0,
+        "balanced": 64,
+        "cliques": 15,
+        "p3graphs": 49,
+        "maxAbs": 0
+      },
+      {
+        "n": 5,
+        "graphs": 1024,
+        "squares": 81920,
+        "nonzero": 0,
+        "balanced": 1024,
+        "cliques": 52,
+        "p3graphs": 972,
+        "maxAbs": 0
+      }
+    ],
+    "witness": null
+  },
+  {
+    "params": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "rows": [
+      {
+        "n": 1,
+        "graphs": 1,
+        "squares": 0,
+        "nonzero": 0,
+        "balanced": 1,
+        "cliques": 1,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 2,
+        "graphs": 2,
+        "squares": 2,
+        "nonzero": 0,
+        "balanced": 2,
+        "cliques": 2,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 3,
+        "graphs": 8,
+        "squares": 48,
+        "nonzero": 0,
+        "balanced": 8,
+        "cliques": 5,
+        "p3graphs": 3,
+        "maxAbs": 0
+      },
+      {
+        "n": 4,
+        "graphs": 64,
+        "squares": 1536,
+        "nonzero": 0,
+        "balanced": 64,
+        "cliques": 15,
+        "p3graphs": 49,
+        "maxAbs": 0
+      },
+      {
+        "n": 5,
+        "graphs": 1024,
+        "squares": 81920,
+        "nonzero": 0,
+        "balanced": 1024,
+        "cliques": 52,
+        "p3graphs": 972,
+        "maxAbs": 0
+      }
+    ],
+    "witness": null
+  },
+  {
+    "params": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "rows": [
+      {
+        "n": 1,
+        "graphs": 1,
+        "squares": 0,
+        "nonzero": 0,
+        "balanced": 1,
+        "cliques": 1,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 2,
+        "graphs": 2,
+        "squares": 2,
+        "nonzero": 0,
+        "balanced": 2,
+        "cliques": 2,
+        "p3graphs": 0,
+        "maxAbs": 0
+      },
+      {
+        "n": 3,
+        "graphs": 8,
+        "squares": 48,
+        "nonzero": 6,
+        "balanced": 5,
+        "cliques": 5,
+        "p3graphs": 3,
+        "maxAbs": 0.30010459245033816
+      },
+      {
+        "n": 4,
+        "graphs": 64,
+        "squares": 1536,
+        "nonzero": 312,
+        "balanced": 15,
+        "cliques": 15,
+        "p3graphs": 49,
+        "maxAbs": 0.35667494393873245
+      },
+      {
+        "n": 5,
+        "graphs": 1024,
+        "squares": 81920,
+        "nonzero": 20800,
+        "balanced": 52,
+        "cliques": 52,
+        "p3graphs": 972,
+        "maxAbs": 0.37729423114146804
+      }
+    ],
+    "witness": {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "i": 0,
+      "j": 1,
+      "x": 4,
+      "ni": 1,
+      "nj": 0,
+      "lhs": 20,
+      "rhs": 27,
+      "affinity": -0.30010459245033816
+    }
+  }
+]

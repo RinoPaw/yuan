@@ -1,0 +1,189 @@
+{
+  "question": "接触在局部促进反应后，能否帮助损伤恢复和跨材料接替？",
+  "date": "2026-12-12",
+  "major_model_change": false,
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "G",
+      "provider": "GitHub plugin • RinoPaw/yuan",
+      "query": "compare 4c00ad3e8709dca2c1d436361694a4982b41c8a4...main, fetch RESEARCH_MAP.md, docs/research/m4-v2-route-causal-branches-20261212/REPORT.md, feedback and turnover records",
+      "regime": "same",
+      "status": "20 intervening commits at comparison. Pinned 4bbb2dc5fcbabb2e02b8449d563e56d8a13cb08c. Route branch report inspected. Other reports used for context."
+    },
+    {
+      "id": "T",
+      "provider": "Prior Tencent excerpts in local reading notes",
+      "query": "reuse #64 pp.5,10,12, #175 p.7. See previous autonomy study references and prior text. No new live catalog search.",
+      "regime": "local",
+      "status": "method excerpts only, live acquisition status not checked, no new literature search or inference of availability"
+    },
+    {
+      "id": "P",
+      "provider": "Local V2 artificial chemistry",
+      "query": "paired orientation, single-channel deletion, restoration, tracking",
+      "regime": "local",
+      "status": "executed I0/I/J/K/L/M; Python checks and single-agent review"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R0",
+      "query": "G",
+      "title": "Yuan R0",
+      "url": "https://github.com/RinoPaw/yuan/blob/4bbb2dc5fcbabb2e02b8449d563e56d8a13cb08c/foundations/R0_CHARTER.md",
+      "depth": "fulltext",
+      "anchor": "Self-maintenance, identity, experiment admission",
+      "limit": "Criteria, no empirical result. Local text read; unchanged by compared additions."
+    },
+    {
+      "id": "R",
+      "query": "G",
+      "title": "V2 common-state route and chemistry branches",
+      "url": "https://github.com/RinoPaw/yuan/blob/4bbb2dc5fcbabb2e02b8449d563e56d8a13cb08c/docs/research/m4-v2-route-causal-branches-20261212/REPORT.md",
+      "depth": "fulltext",
+      "anchor": "1. Failed matched-route support",
+      "limit": "Archived configurations, no matched causal opening result"
+    },
+    {
+      "id": "64",
+      "query": "T",
+      "title": "Montévil & Mossio 2015, Biological organisation as closure of constraints",
+      "url": "https://doi.org/10.1016/j.jtbi.2015.02.029",
+      "depth": "method_excerpt",
+      "anchor": "Tencent #64 pp.5,10,12",
+      "limit": "Theory motivates separate function and renewal tests, supplies no simulator predictions"
+    },
+    {
+      "id": "175",
+      "query": "T",
+      "title": "DiFrisco & Mossio 2020",
+      "url": "https://doi.org/10.4324/9781351066389-10",
+      "depth": "method_excerpt",
+      "anchor": "Tencent #175 p.7",
+      "limit": "Identity concept; coordinate and chain criteria are our proxy"
+    },
+    {
+      "id": "I",
+      "query": "P",
+      "title": "Local I protocol and branch results",
+      "url": "contact_i_summary.csv",
+      "depth": "reproduced",
+      "anchor": "contact_protocol_i.txt",
+      "limit": "Same researcher, fixed geometry, 8x8, development only. K/L reuse J."
+    },
+    {
+      "id": "J",
+      "query": "P",
+      "title": "Local J protocol and branch results",
+      "url": "contact_j_summary.csv",
+      "depth": "reproduced",
+      "anchor": "contact_protocol_j.txt",
+      "limit": "Same researcher, fixed geometry, 8x8, development only. K/L reuse J."
+    },
+    {
+      "id": "K",
+      "query": "P",
+      "title": "Local K protocol and branch results",
+      "url": "contact_k_table.csv",
+      "depth": "reproduced",
+      "anchor": "contact_protocol_k.txt",
+      "limit": "Same researcher, fixed geometry, 8x8, development only. K/L reuse J."
+    },
+    {
+      "id": "L",
+      "query": "P",
+      "title": "Local L protocol and branch results",
+      "url": "contact_l_summary.csv",
+      "depth": "reproduced",
+      "anchor": "contact_protocol_l.txt",
+      "limit": "Same researcher, fixed geometry, 8x8, development only. K/L reuse J."
+    },
+    {
+      "id": "M",
+      "query": "P",
+      "title": "Local M protocol and branch results",
+      "url": "contact_m_summary.csv",
+      "depth": "reproduced",
+      "anchor": "contact_protocol_m.txt",
+      "limit": "Same researcher, fixed geometry, 8x8, development only. K/L reuse J."
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Opening and neutral hops were unmatched in 1200 archived snapshots.",
+      "type": "source_report",
+      "limit": "Failed common support, not a null efficacy estimate.",
+      "sources": [
+        "R"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Keeping the target contact improves immediate capture. Local reaction availability slightly increases short-term recontact.",
+      "type": "observation",
+      "limit": "Specific interventions, no demonstrated extra benefit from drive.",
+      "sources": [
+        "I",
+        "J",
+        "K",
+        "M"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Double replacement without verified continuity increased in L but this did not replicate in M.",
+      "type": "observation",
+      "limit": "Exploratory, selected estimand and finite time windows.",
+      "sources": [
+        "L",
+        "M"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Insufficient evidence for local organizational continuity.",
+      "type": "inference",
+      "limit": "Does not rule out mobile, dormant or distributed organizations.",
+      "sources": [
+        "64",
+        "175",
+        "R0",
+        "L",
+        "M"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "contact",
+      "status": "candidate",
+      "mechanism": "Fuel conversion changes active contacts and reorientation probabilities.",
+      "prediction": "Greater early incidence of recontact after targeted damage.",
+      "rival": "Passive rotation brings most contacts back anyway.",
+      "falsified_if": "Interventions cannot change matched restoration probabilities.",
+      "assumption": "Local spatial law unchanged after release.",
+      "sources": [
+        "I",
+        "J",
+        "K"
+      ]
+    },
+    {
+      "id": "relay",
+      "status": "candidate",
+      "mechanism": "A recovered contact helps the next carriers adopt the same local role.",
+      "prediction": "More supported fresh pairs even after both old IDs exit, with traceable relay.",
+      "rival": "Wholesale reformation independent of the preceding contact.",
+      "falsified_if": "Comparable recurrence under the temporary deletion with very few continuous links weakens this candidate.",
+      "assumption": "The local seven edges cover the relevant moving structure.",
+      "sources": [
+        "J",
+        "L",
+        "M",
+        "175"
+      ]
+    }
+  ]
+}

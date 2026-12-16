@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-14",
+  "question": "材料被替换后，保留同一位置的新关系能否增加周围的化学生成和净处理？",
+  "major_model_change": false,
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "Q1",
+      "regime": "local",
+      "provider": "Yuan 仓库、开发模拟与原轨迹回放",
+      "query": "V3.2 接替、连续化学生成、配对损伤、正逆反应分解",
+      "status": "complete"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S0",
+      "title": "关系接替来源",
+      "url": "../v32_succession/RESULTS.md",
+      "anchor": "主时段末的成键来源和材料更替",
+      "limit": "截面占用不等于因果效应",
+      "query": "Q1",
+      "depth": "fulltext"
+    },
+    {
+      "id": "P1",
+      "title": "一般接替协议",
+      "url": "PROTOCOL.md",
+      "anchor": "入选、对照、统计与验收",
+      "limit": "首个匹配事件，偏向常见来源",
+      "query": "Q1",
+      "depth": "fulltext"
+    },
+    {
+      "id": "P2",
+      "title": "连续化学生成协议",
+      "url": "../v32_chemical_successor/PROTOCOL.md",
+      "anchor": "独立新样本及每浴支持要求",
+      "limit": "前批复核后提出，属于开发筛查",
+      "query": "Q1",
+      "depth": "fulltext"
+    },
+    {
+      "id": "G",
+      "title": "一般接替与原历史普查",
+      "url": "RESULTS.md",
+      "anchor": "主结果与全窗口复核",
+      "limit": "三项局部特征精确匹配，不能保证微环境完全相同",
+      "query": "Q1",
+      "depth": "fulltext"
+    },
+    {
+      "id": "C",
+      "title": "连续化学生成接替",
+      "url": "../v32_chemical_successor/RESULTS.md",
+      "anchor": "净处理交互及完整三臂",
+      "limit": "只覆盖驱动浴 110 条有支持的独立历史",
+      "query": "Q1",
+      "depth": "fulltext"
+    },
+    {
+      "id": "A",
+      "title": "一般接替归档",
+      "url": "raw.zip",
+      "anchor": "summary.json、census.json、components.json",
+      "limit": "全窗口普查与组成分解为事后复核",
+      "query": "Q1",
+      "depth": "reproduced"
+    },
+    {
+      "id": "B",
+      "title": "连续化学接替归档",
+      "url": "../v32_chemical_successor/raw.zip",
+      "anchor": "summary.json、components.json、branches.csv",
+      "limit": "与前批共用模型与观测定义，未作正式验证",
+      "query": "Q1",
+      "depth": "reproduced"
+    },
+    {
+      "id": "R",
+      "title": "组成复核协议",
+      "url": "COMPONENTS_PROTOCOL.md",
+      "anchor": "重放主时段，按三臂与正逆方向拆分",
+      "limit": "在看到两批主结果后提出",
+      "query": "Q1",
+      "depth": "fulltext"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "一般接替 3072 个窗口都有匹配，四项校正区间均含零。",
+      "limit": "限定在原协议的时段与测量区域",
+      "sources": [
+        "P1",
+        "G",
+        "A"
+      ],
+      "type": "observation"
+    },
+    {
+      "id": "C2",
+      "text": "全窗口仅 13 次连续化学生成事件满足换材、机会和匹配要求，原首选中没有这类事件。",
+      "limit": "事后检查，不能更改第一批入选规则",
+      "sources": [
+        "G",
+        "A"
+      ],
+      "type": "observation"
+    },
+    {
+      "id": "C3",
+      "text": "另取 16384 条历史，平衡和驱动各入选 118 和 110 条。净处理 I 为 +0.052841，校正区间为 [+0.005679, +0.100003]。其余三个主区间含零。",
+      "limit": "四项的校正只在本批内进行",
+      "sources": [
+        "P2",
+        "C",
+        "B"
+      ],
+      "type": "observation"
+    },
+    {
+      "id": "C4",
+      "text": "净处理交互里 Δ(K−L) 为 +0.015625，Δ(R−K) 为 +0.037216。正向交互为 +0.014489，逆向为 −0.038352。",
+      "limit": "两个算术分解，未检验因果中介",
+      "sources": [
+        "R",
+        "C",
+        "B"
+      ],
+      "type": "observation"
+    },
+    {
+      "id": "C5",
+      "text": "两批均未显示接替关系同时稳定促进下游生成与净处理。",
+      "limit": "未排除较小效应，也未直接干预前任、检验功能继承或闭合",
+      "sources": [
+        "P1",
+        "G",
+        "P2",
+        "C",
+        "R"
+      ],
+      "type": "inference"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "mechanism": "自然接替的关系通过相邻反应改变周围生产和资源转化",
+      "prediction": "驱动浴保留接替关系使两项下游指标及其速率交互同时为正",
+      "rival": "远端删键、逆反应变化或被动重连改变了比较结果",
+      "assumption": "入选时有直接反应机会，远端对照能代表同等损伤",
+      "falsified_if": "预设筛查要求四项下界和两项未损伤对照均值为正，两批都未达到。较弱的机制仍未排除。",
+      "sources": [
+        "S0",
+        "P1",
+        "P2",
+        "G",
+        "C"
+      ],
+      "status": "candidate"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+v1->v2 sources: 8+8 matched; modified=runner,reference; saved payload SHA=78/78; v1 empty stderr=68
+v1 e3/ files 66 mtime UTC 01:43:47Z 01:43:50Z
+v1 e3/replay_ files 12 mtime UTC 01:43:47Z 01:43:50Z
+v1 e4/ files 144 mtime UTC 01:43:51Z 01:44:01Z
+v2 log: E3 pairs 6, saved replay records 6, E3 marker precedes E4 marker; no per-file v2 timestamps inferred
+E3 arm 0 accepted 8625 event hash checkpoints 21/21; observer 21/21
+E3 arm 1 accepted 8508 event hash checkpoints 21/21; observer 21/21
+E3 arm 2 accepted 10167 event hash checkpoints 21/21; observer 21/21
+E3 arm 3 accepted 12186 event hash checkpoints 21/21; observer 21/21
+E3 arm 4 accepted 11059 event hash checkpoints 21/21; observer 21/21
+E3 arm 5 accepted 10613 event hash checkpoints 21/21; observer 21/21
+E3 saved ON accepts 61158 pairs 6/6; OFF bytes exact incl RNG; distinct hash rows checked 126 (252 paired snapshots)
+E4 48 chains: 9648 saved checkpoints; 6 aggregates; no E4 event trace, no per-event replay
+STATIC_PAYLOAD_MATCH; no chain executed; chronology/signoff not certified

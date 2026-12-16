@@ -1,0 +1,136 @@
+{
+  "question": "在 V2 中，一次旧工作能否留下有利排列并帮助其他资源参与工作？",
+  "date": "2026-12-13",
+  "major_model_change": false,
+  "formal_seeds": "frozen",
+  "queries": [
+    {
+      "id": "G",
+      "provider": "RinoPaw/yuan at 08e91123, local checkout",
+      "query": "R0, research map, V2 N–P records and code",
+      "regime": "same",
+      "status": "Prior record inspected. R0 and V2 reused. No fresh catalog review."
+    },
+    {
+      "id": "P",
+      "provider": "PC V2",
+      "query": "Q and R paired simulation and counterexamples",
+      "regime": "local",
+      "status": "Executed exploratory protocol Q 8d89671 and R 66d8405"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R0",
+      "query": "G",
+      "title": "R0",
+      "url": "../../../foundations/R0_CHARTER.md",
+      "depth": "fulltext",
+      "anchor": "Self-maintenance and identity",
+      "limit": "Research criteria"
+    },
+    {
+      "id": "N",
+      "query": "G",
+      "title": "N–P",
+      "url": "../r0-pc-20261212/README.md",
+      "depth": "fulltext",
+      "anchor": "Mobile labels and orientation",
+      "limit": "Earlier experiments only"
+    },
+    {
+      "id": "Q",
+      "query": "P",
+      "title": "K minus D and matched layout changes",
+      "url": "summary.csv",
+      "depth": "reproduced",
+      "anchor": "K minus D and matched layout changes",
+      "limit": "Single-event effect on fixed region"
+    },
+    {
+      "id": "R",
+      "query": "P",
+      "title": "Factors for resources outside the swap",
+      "url": "resource_summary.csv",
+      "depth": "reproduced",
+      "anchor": "Factors for resources outside the swap",
+      "limit": "Selected Q states reused"
+    },
+    {
+      "id": "W",
+      "query": "P",
+      "title": "Direct support cases",
+      "url": "witnesses.csv",
+      "depth": "reproduced",
+      "anchor": "Direct support cases",
+      "limit": "Conditioned on hits, not a denominator"
+    }
+  ],
+  "claims": [
+    {
+      "id": "Q1",
+      "text": "驱动组保留旧反应的接替率差约 +0.208 个百分点。",
+      "type": "observation",
+      "limit": "区间跨零。",
+      "sources": [
+        "Q"
+      ]
+    },
+    {
+      "id": "R1",
+      "text": "人工改善布局的早期效果约 +8.38 个百分点。后段其他资源的增益区间跨零。",
+      "type": "observation",
+      "limit": "预选有机会的局面。",
+      "sources": [
+        "R"
+      ]
+    },
+    {
+      "id": "W1",
+      "text": "直接帮助可在对照仍有其他工作时出现。",
+      "type": "observation",
+      "limit": "只作筛选个案。",
+      "sources": [
+        "W"
+      ]
+    },
+    {
+      "id": "I",
+      "text": "有功能的布局如何产生仍未解决。",
+      "type": "inference",
+      "limit": "不排除持续或多点反应。",
+      "sources": [
+        "N",
+        "Q",
+        "R",
+        "R0"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "Q",
+      "status": "candidate",
+      "mechanism": "旧反应留下有用的排列",
+      "prediction": "保留反应且保留排列有额外优势",
+      "rival": "回归或持续供给",
+      "falsified_if": "缺少稳定的反应和重排联合效应会削弱这条路径",
+      "assumption": "有限区域与时间覆盖载体",
+      "sources": [
+        "Q"
+      ]
+    },
+    {
+      "id": "R",
+      "status": "candidate",
+      "mechanism": "被交换的资源帮助其他资源投入工作",
+      "prediction": "改善布局增加未标记资源的接替概率且提前暂停后减弱",
+      "rival": "同资源反复使用或其他路径补偿",
+      "falsified_if": "额外帮助限于被交换资源将削弱该解释",
+      "assumption": "窗口、身份与作用范围按方案定义",
+      "sources": [
+        "R"
+      ]
+    }
+  ]
+}

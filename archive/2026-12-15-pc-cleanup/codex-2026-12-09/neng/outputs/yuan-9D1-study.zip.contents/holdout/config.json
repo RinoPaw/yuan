@@ -1,0 +1,82 @@
+{
+  "experiment": "holdout",
+  "horizon": 12000,
+  "cycle": 300,
+  "stress": [
+    0.00065,
+    0.001
+  ],
+  "lags": [
+    [
+      0,
+      0
+    ],
+    [
+      40,
+      180
+    ],
+    [
+      180,
+      40
+    ]
+  ],
+  "seeds": [
+    6310,
+    6311,
+    6312,
+    6313,
+    6314,
+    6315,
+    6316,
+    6317,
+    6318,
+    6319,
+    6320,
+    6321,
+    6322,
+    6323,
+    6324,
+    6325,
+    6326,
+    6327,
+    6328,
+    6329,
+    6330,
+    6331,
+    6332,
+    6333,
+    6334,
+    6335,
+    6336,
+    6337,
+    6338,
+    6339,
+    6340,
+    6341
+  ],
+  "arms": [
+    "fixed",
+    "weak",
+    "predict",
+    "adaptive",
+    "reserve",
+    "replay",
+    "mapping"
+  ],
+  "source_sha256": "fd023d3c25c2ba56b4273d88d7c028220c6a4cd80ce5a51584ee637908235a61",
+  "numpy": "2.5.4",
+  "pilot_source_sha256": "ffeeea0e933bb9ca64a05b4abd3b32c153e210d9049b8fd88629dde002df416e",
+  "pilot_episodes_matched": 240,
+  "primary_contrasts": [
+    [
+      "reserve",
+      "fixed"
+    ],
+    [
+      "reserve",
+      "replay"
+    ]
+  ],
+  "primary_metric": "burden",
+  "bootstrap_unit": "seed"
+}

@@ -1,0 +1,126 @@
+{
+  "counts": {
+    "tuples": 376,
+    "ldb": 24,
+    "eqClock": 12,
+    "bathSum": 3,
+    "passiveProjection": 376,
+    "passivePartition": 12,
+    "originalEQGroups": 53,
+    "originalDriveGroups": 53,
+    "originalDriveMismatch": 27
+  },
+  "rows": [
+    {
+      "mode": "double",
+      "clock": {
+        "EQ": {
+          "origOnF": "1/1",
+          "origOffF": "1/2",
+          "origOnW": "1/1",
+          "origOffW": "1/2",
+          "refOnF": "1/1",
+          "refOnW": "1/1",
+          "refOff": "1/2",
+          "groups": 13,
+          "mismatch": 0,
+          "combinedOrigOn": "2/1",
+          "combinedRefOn": "2/1"
+        },
+        "DRIVE": {
+          "origOnF": "1/1",
+          "origOffF": "1/3",
+          "origOnW": "1/1",
+          "origOffW": "1/1",
+          "refOnF": "3/2",
+          "refOnW": "1/2",
+          "refOff": "1/2",
+          "groups": 13,
+          "mismatch": 7,
+          "combinedOrigOn": "2/1",
+          "combinedRefOn": "2/1"
+        }
+      },
+      "partition": [
+        "1/1",
+        "5/1",
+        "27/1",
+        "155/1"
+      ]
+    },
+    {
+      "mode": "single",
+      "clock": {
+        "EQ": {
+          "origOnF": "1/1",
+          "origOffF": "1/2",
+          "origOnW": "1/1",
+          "origOffW": "1/2",
+          "refOnF": "1/1",
+          "refOnW": "1/1",
+          "refOff": "1/2",
+          "groups": 20,
+          "mismatch": 0,
+          "combinedOrigOn": "2/1",
+          "combinedRefOn": "2/1"
+        },
+        "DRIVE": {
+          "origOnF": "1/1",
+          "origOffF": "1/3",
+          "origOnW": "1/1",
+          "origOffW": "1/1",
+          "refOnF": "3/2",
+          "refOnW": "1/2",
+          "refOff": "1/2",
+          "groups": 20,
+          "mismatch": 10,
+          "combinedOrigOn": "2/1",
+          "combinedRefOn": "2/1"
+        }
+      },
+      "partition": [
+        "1/1",
+        "7/1",
+        "49/1",
+        "343/1"
+      ]
+    },
+    {
+      "mode": "matched",
+      "clock": {
+        "EQ": {
+          "origOnF": "1/1",
+          "origOffF": "37/54",
+          "origOnW": "1/1",
+          "origOffW": "37/54",
+          "refOnF": "1/1",
+          "refOnW": "1/1",
+          "refOff": "37/54",
+          "groups": 20,
+          "mismatch": 0,
+          "combinedOrigOn": "2/1",
+          "combinedRefOn": "2/1"
+        },
+        "DRIVE": {
+          "origOnF": "1/1",
+          "origOffF": "37/81",
+          "origOnW": "27/37",
+          "origOffW": "1/1",
+          "refOnF": "3/2",
+          "refOnW": "1/2",
+          "refOff": "37/54",
+          "groups": 20,
+          "mismatch": 10,
+          "combinedOrigOn": "64/37",
+          "combinedRefOn": "2/1"
+        }
+      },
+      "partition": [
+        "1/1",
+        "155/37",
+        "24025/1369",
+        "3723875/50653"
+      ]
+    }
+  ]
+}

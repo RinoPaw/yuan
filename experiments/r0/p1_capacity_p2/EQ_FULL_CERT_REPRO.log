@@ -1,0 +1,22 @@
+PASS: 18 nontrivial port-fiber integer tests
+model 1 states 10000 mass 8158999580311 edge_weight 11542734310888764
+  PASS sector 0 1 dim 1360 copies 1 margin/2^60 35021077079125
+  PASS sector 0 -1 dim 1255 copies 1 margin/2^60 35079214701981
+  PASS sector 3 1 dim 1265 copies 1 margin/2^60 35070211436606
+  PASS sector 3 -1 dim 1170 copies 1 margin/2^60 35084178477381
+  PASS sector 1 0 dim 2475 copies 2 margin/2^60 34955265781466
+PASS model 1 gap > 41/96768
+model 2 states 10000 mass 40290806179079 edge_weight 62370914858494596
+  PASS sector 0 1 dim 1360 copies 1 margin/2^60 35018258182707
+  PASS sector 0 -1 dim 1255 copies 1 margin/2^60 35075210148575
+  PASS sector 3 1 dim 1265 copies 1 margin/2^60 35067026372019
+  PASS sector 3 -1 dim 1170 copies 1 margin/2^60 35077299904138
+  PASS sector 1 0 dim 2475 copies 2 margin/2^60 34947519776532
+PASS model 2 gap > 41/96768
+model 0 states 23072 mass 17993380906919 edge_weight 22484673132581244
+  PASS sector 0 1 dim 3040 copies 1 margin/2^60 34736859291016
+  PASS sector 0 -1 dim 2914 copies 1 margin/2^60 34942680999080
+  PASS sector 3 1 dim 2886 copies 1 margin/2^60 34941628555993
+  PASS sector 3 -1 dim 2772 copies 1 margin/2^60 34971474595871
+  PASS sector 1 0 dim 5730 copies 2 margin/2^60 34686300941730
+PASS model 0 gap > 41/96768

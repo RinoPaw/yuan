@@ -1,0 +1,38 @@
+['D:/Environment/msys64/ucrt64/bin/g++.exe', '-std=c++17', '-O3', '-Wall', '-Wextra', '-I', 'D:\\Rino\\.codex\\worktrees\\astra-yuan-20261213\\yuan\\continuous_life\\substrate', '-I', 'D:\\yuan-experiments\\v32-chemical-successor-20261214', 'D:\\Rino\\.codex\\worktrees\\astra-yuan-20261213\\yuan\\experiments\\r0\\v32_successor_effect\\components.cpp', '-o', 'D:\\yuan-experiments\\v32-chemical-successor-20261214\\components.exe']
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.cpp: In function 'int main(int, char**)':
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.cpp:65:5: error: 'map' was not declared in this scope
+   65 |     map<int,vector<Selection>> groups;
+      |     ^~~
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.cpp:4:1: note: 'std::map' is defined in header '<map>'; this is probably fixable by adding '#include <map>'
+    3 | #include "v32.cpp"
+  +++ |+#include <map>
+    4 | 
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.cpp:65:9: error: expected primary-expression before 'int'
+   65 |     map<int,vector<Selection>> groups;
+      |         ^~~
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.cpp:68:9: error: 'groups' was not declared in this scope
+   68 |         groups[s.h].push_back(s);
+      |         ^~~~~~
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.cpp:70:30: error: 'groups' was not declared in this scope
+   70 |     for (auto& [h, states] : groups) {
+      |                              ^~~~~~
+In file included from D:\yuan-experiments\v32-chemical-successor-20261214/v31_core.hpp:2,
+                 from D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\continuous_life\substrate/v32.cpp:2,
+                 from D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.cpp:3:
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\continuous_life\substrate/v3.cpp: In function 'int v3_legacy_main(int, char**)':
+D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\continuous_life\substrate/v3.cpp:59:890: warning: control reaches end of non-void function [-Wreturn-type]
+   59 |  assert(cmd=="run"&&argc==9);int L=stoi(argv[2]),mode=stoi(argv[3]),drive=stoi(argv[4]);U seed=stoull(argv[5]);I steps=stoll(argv[6]);int obs=stoi(argv[7]);string path=argv[8];World w(L,mode,drive,seed);I burn=steps/4;ofstream out,trace,regional_out;if(obs){out.open(path+".snap");assert(out);regional_out.open(path+".regional-v2");assert(regional_out);regional_out<<"# regional-v2 doubled cumulative deltas: t cross_M F W A reaction_M F W A\n";if(obs==2)trace.open(path+".trace");}vector<I> hist(L==2?14641:0);for(I t=1;t<=steps;t++){w.step(t,obs==2?&trace:nullptr);if(t%5000==0||t==burn||t==steps){w.verify();if(obs){w.snapshot(out,t);w.regional_snapshot(regional_out,t);}}if(L==2&&t>burn&&t%64==0){int n=0;for(int a:w.g)n=n*11+a;hist[n]++;}}w.verify();ofstream f(path+".final");w.snapshot(f,steps);f<<w.hash<<'\n'<<w.rng<<'\n';if(L==2){ofstream h(path+".hist");for(I v:hist)h<<v<<'\n';}}
+      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          ^
+Traceback (most recent call last):
+  File "D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.py", line 105, in <module>
+    result = replay(folder, sys.argv[2])
+  File "D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_successor_effect\components.py", line 26, in replay
+    compile_cpp(out, HERE/'components.cpp', 'components')
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Rino\.codex\worktrees\astra-yuan-20261213\yuan\experiments\r0\v32_p2\build.py", line 17, in compile_cpp
+    subprocess.run(cmd, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Environment\Python\Lib\subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['D:/Environment/msys64/ucrt64/bin/g++.exe', '-std=c++17', '-O3', '-Wall', '-Wextra', '-I', 'D:\\Rino\\.codex\\worktrees\\astra-yuan-20261213\\yuan\\continuous_life\\substrate', '-I', 'D:\\yuan-experiments\\v32-chemical-successor-20261214', 'D:\\Rino\\.codex\\worktrees\\astra-yuan-20261213\\yuan\\experiments\\r0\\v32_successor_effect\\components.cpp', '-o', 'D:\\yuan-experiments\\v32-chemical-successor-20261214\\components.exe']' returned non-zero exit status 1.

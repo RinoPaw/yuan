@@ -1,0 +1,27 @@
+# V3.1 naturally produced bond dependency — development P3 diagnostic
+Frozen [protocol](PROTOCOL.md) c4244da2723da73a42912ef784979f39b8b09736. Existing native R1 h=0 only, source SHA256 6341f9328b7a97b3d70c9c0e5b745b32ff784d0f1b7109034d4ba19b476f7e16 and V3 source be92d69012673e2d7a38f2881aee87ee2e920f146d79491f9188481f900cca97; prior EQ ZIP SHA256 2edbd015a4faaf5e4a135a0fb2b27743124223557b197ce555e7926af910d7ab and all50 manifest payloads checked. No physical change, B1/B2, formal seeds, independent reviewer or previously denied V1 operation. New V3.1 natural chemical birth paired intervention.
+
+## Execution and audit
+Eight fresh R1 L8 parents EQ/DRIVE x136101..136104, 1M steps, all32 windows yielded actual accepted slot7 birth. 256 paired continuation branches x65536=16,777,216 proposals, plus8M parents and400000 observer comparison steps, total25,177,216. Legal forced passive toggle of exactly selected bit, identical site state and E,K,work and chemical inventory; keep arm retains postbirth state. Copied parent cumulative ledgers, subtract t0. Same initial continuation RNG per pair; streams may diverge after eligibility differences. All1536 snapshots and8 parent terminal snapshots independently audited (energy, relation eligibility, bound birth/death ledger, species and regional-v2 balance), all128 paired initial-state checks and counter partitions pass. Two bath-wise observer/native terminal comparisons (full snapshot, RNG and hashes) byte-identical. No full accepted-event traces or independent re-selection; source and selected birth times/keys/poststates retained. Compiler unused renamed V3 main warning retained.
+
+## Immediate dependence
+32 common-state on/off probability sums, independent Python reference (original checker full state energy and eligibility), 832 scalar checks, zero error. Bound bit suppresses 78 otherwise eligible slots0–5 channels (EQ41, DRIVE37) across selected states; does not enable any such channel. Unchanged allowed rates for remaining slots0–5. Other-edge passive and chemical birth/death propensities exactly unchanged. Target chemistry gate changes by construction, target passive toggle probability unchanged. DRIVE mean per-proposal other chemical birth probability .000648802912 in both arms; mean slot0/1/5 rates with bit on .004479890/.043066825/.000328857 vs off .004556640/.043857265/.000345037. Thus no instantaneous positive dependency on other-edge production; indirect future effects not excluded. Fixed spatial edges are not carrier lineage.
+
+## Branch outcomes
+Equal four parent seed-block means, all4 selected events x4 continuation replicas per parent. Nominal descriptive t intervals, n=4, not adjusted, not independent confirmation.
+| DRIVE at65536 | remove | keep | difference | nominal t95 |
+|---|---:|---:|---:|---:|
+|other chemical births|46.671875|45.25|-1.421875|[-8.503384,5.659634]|
+|local other chemical births|2.765625|2.609375|-.15625|[-.766615,.454115]|
+|net interior conversion|-.375|.671875|1.046875|[-.087409,2.181159]|
+|net F ingress|.359375|.671875|.3125|[-.862122,1.487122]|
+|net W export|.640625|1.859375|1.21875|[-.246824,2.684324]|
+|gross R crossings|32.4375|33.15625|.71875|[-5.614207,7.051707]|
+|net whole conversion|24.5|25.515625|1.015625|[-.978990,3.010240]|
+|gross chemistry|548.4375|537.390625|-11.046875|[-31.398956,9.305206]|
+|work (1/20 kBT)|860.25|851.625|-8.625|[-171.677662,154.427662]|
+
+Gross chemistry -2.014%, work -1.003%, meet predeclared pooled approximate10% match, not clamped. Other chemical birth and local birth contrasts positive1/4 each. Interior conversion and W export positive4/4, suggestive only, intervals span0 and magnitudes small. F ingress positive2/4. EQ other births -.078125, local +.109375, conversion -.1875, all intervals span0. Full horizons and metrics retained. No strict carrier cycle or structural dependency chain measured. DRIVE keep first disappearance median495 steps (all64 disappear by4090); EQ592.5 (all64 by4311). DRIVE removed edge first reappearance median645 (all64 by57974); EQ observed median1354, one censored. Reappearance of spatial bit not identity-preserving repair. At65536 target present fraction DRIVE .171875 keep/.1875 remove. No sustained positive effect on other-edge chemical production, no reliable useful functional candidate or closure. Suggestive directed conversion contrast merits independent development confirmation only if linked to a concrete structural mechanism; do not turn small four-seed contrast into gate or tune law. Next assess whether persistent *groups* of relations, rather than isolated short-lived bits, exert measurable causal dependence on generation of other relations, distinguish trapping and generic rate effects. No P3/A1 promotion, formal32 frozen.
+
+## Reproduction
+Verified local v31_bond_dependency_reference.zip 200596 bytes, SHA256 5302a58fac0570eb29c4272cf109b177babc1f473b1b8dea32b283133649e502;21 payload checksums and ZIP integrity pass. branch.cpp 781cd8ff47a664474bd9c5370139bf6543ab82164a2aea22b74d5733f98e6548, analyze.py 8e6c0083e0b4163d608e925563e36d9147d486c6193b7918373d71c95433a1f5, hazard_reference.py 9b06ab785eb73a0577e25c0369dbfb0f0d5580b30d3b840ad715eee98490102e, results.json 19703dfe4d82641d9fc8c273630285392b196cd1429968ccdf60d60a039c6885. Archive includes exact sources, generated CLI-rename header, selections, parent finals, all branch checkpoint ledgers, hazard totals, independent reference, logs and commands. Source/raw GitHub sync outstanding. No native law change.

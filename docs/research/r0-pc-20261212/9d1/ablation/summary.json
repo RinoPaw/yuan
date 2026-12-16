@@ -1,0 +1,548 @@
+{
+  "episodes": 1152,
+  "groups": [
+    {
+      "stress": 0.00065,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "adaptive",
+      "n": 48,
+      "alive": 43,
+      "burden": 0.025611964744711852,
+      "min_reserve": 0.46681320626497613
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "predict",
+      "n": 48,
+      "alive": 48,
+      "burden": 0.00042383386008775875,
+      "min_reserve": 0.6203237722967138
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "rls_intercept",
+      "n": 48,
+      "alive": 48,
+      "burden": 0.0006151076672575598,
+      "min_reserve": 0.5988404062122502
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "rls_slope",
+      "n": 48,
+      "alive": 44,
+      "burden": 0.018082058432045946,
+      "min_reserve": 0.4739122614599147
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "adaptive",
+      "n": 48,
+      "alive": 43,
+      "burden": 0.026639399446273197,
+      "min_reserve": 0.3437092003680267
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "predict",
+      "n": 48,
+      "alive": 48,
+      "burden": 0.0007036745920931997,
+      "min_reserve": 0.4365457465418827
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "rls_intercept",
+      "n": 48,
+      "alive": 48,
+      "burden": 0.0017005193506530027,
+      "min_reserve": 0.40958852793341055
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "rls_slope",
+      "n": 48,
+      "alive": 33,
+      "burden": 0.09626765077846018,
+      "min_reserve": 0.23498789970956455
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "adaptive",
+      "n": 48,
+      "alive": 34,
+      "burden": 0.07538500859393882,
+      "min_reserve": 0.319862539668135
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "predict",
+      "n": 48,
+      "alive": 48,
+      "burden": 0.0007721459851842446,
+      "min_reserve": 0.5725370860570913
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "rls_intercept",
+      "n": 48,
+      "alive": 48,
+      "burden": 0.000967357645654267,
+      "min_reserve": 0.5646607799284102
+    },
+    {
+      "stress": 0.00065,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "rls_slope",
+      "n": 48,
+      "alive": 34,
+      "burden": 0.07699418664684003,
+      "min_reserve": 0.3173677018609105
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "adaptive",
+      "n": 48,
+      "alive": 4,
+      "burden": 0.4236239937864421,
+      "min_reserve": 0.005101754852481597
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "predict",
+      "n": 48,
+      "alive": 7,
+      "burden": 0.3811928275912709,
+      "min_reserve": 0.014769928416981418
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "rls_intercept",
+      "n": 48,
+      "alive": 4,
+      "burden": 0.40659944983257623,
+      "min_reserve": 0.00859648260679082
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 0,
+      "lag_w": 0,
+      "arm": "rls_slope",
+      "n": 48,
+      "alive": 2,
+      "burden": 0.43929532806059796,
+      "min_reserve": 0.004799607505611199
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "adaptive",
+      "n": 48,
+      "alive": 3,
+      "burden": 0.48937540194176316,
+      "min_reserve": 0.002159764561187372
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "predict",
+      "n": 48,
+      "alive": 5,
+      "burden": 0.4123282116161384,
+      "min_reserve": 0.002303694821915448
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "rls_intercept",
+      "n": 48,
+      "alive": 3,
+      "burden": 0.46420213136121663,
+      "min_reserve": 0.0010858903021857627
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 40,
+      "lag_w": 180,
+      "arm": "rls_slope",
+      "n": 48,
+      "alive": 2,
+      "burden": 0.4860688001694382,
+      "min_reserve": 0.0025246897063661753
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "adaptive",
+      "n": 48,
+      "alive": 2,
+      "burden": 0.5050357488674987,
+      "min_reserve": 0.0024772655433807993
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "predict",
+      "n": 48,
+      "alive": 3,
+      "burden": 0.4254816695572446,
+      "min_reserve": 0.004294806832599011
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "rls_intercept",
+      "n": 48,
+      "alive": 3,
+      "burden": 0.43120810102057866,
+      "min_reserve": 0.0039257383438726055
+    },
+    {
+      "stress": 0.001,
+      "lag_e": 180,
+      "lag_w": 40,
+      "arm": "rls_slope",
+      "n": 48,
+      "alive": 2,
+      "burden": 0.48918169568781966,
+      "min_reserve": 0.0011268980779732974
+    }
+  ],
+  "contrasts": [
+    {
+      "stress": null,
+      "contrast": "rls_intercept-predict",
+      "metric": "burden",
+      "estimate": 0.014065050612652888,
+      "interval": [
+        0.007503906966237203,
+        0.022080444027547875
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "rls_intercept-predict",
+      "metric": "alive",
+      "estimate": -0.01736111111111111,
+      "interval": [
+        -0.03472222222222222,
+        -0.003472222222222222
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "rls_slope-predict",
+      "metric": "burden",
+      "estimate": 0.0641645594288638,
+      "interval": [
+        0.050412140683909576,
+        0.07826085666751643
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "rls_slope-predict",
+      "metric": "alive",
+      "estimate": -0.14583333333333334,
+      "interval": [
+        -0.1909722222222222,
+        -0.10069444444444446
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "adaptive-predict",
+      "metric": "burden",
+      "estimate": 0.05412819236310146,
+      "interval": [
+        0.03921332832648421,
+        0.06937008080596795
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "adaptive-predict",
+      "metric": "alive",
+      "estimate": -0.10416666666666667,
+      "interval": [
+        -0.1527777777777778,
+        -0.0624131944444457
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "adaptive-rls_intercept",
+      "metric": "burden",
+      "estimate": 0.040063141750448575,
+      "interval": [
+        0.026795106104484816,
+        0.0537001052582232
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "adaptive-rls_intercept",
+      "metric": "alive",
+      "estimate": -0.08680555555555554,
+      "interval": [
+        -0.13541666666666666,
+        -0.04513888888888889
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "adaptive-rls_slope",
+      "metric": "burden",
+      "estimate": -0.01003636706576234,
+      "interval": [
+        -0.021629115509591422,
+        0.0015969476259732219
+      ]
+    },
+    {
+      "stress": null,
+      "contrast": "adaptive-rls_slope",
+      "metric": "alive",
+      "estimate": 0.041666666666666664,
+      "interval": [
+        0.013888888888888888,
+        0.07291666666666667
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "rls_intercept-predict",
+      "metric": "burden",
+      "estimate": 0.0004611100753998754,
+      "interval": [
+        2.660095572503889e-05,
+        0.0011425971677858477
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "rls_intercept-predict",
+      "metric": "alive",
+      "estimate": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "rls_slope-predict",
+      "metric": "burden",
+      "estimate": 0.06314808047332698,
+      "interval": [
+        0.03634008096716105,
+        0.09186986077763773
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "rls_slope-predict",
+      "metric": "alive",
+      "estimate": -0.22916666666666666,
+      "interval": [
+        -0.3263888888888889,
+        -0.13888888888888887
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "adaptive-predict",
+      "metric": "burden",
+      "estimate": 0.04191223944918623,
+      "interval": [
+        0.022561898410646104,
+        0.06242252300939869
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "adaptive-predict",
+      "metric": "alive",
+      "estimate": -0.16666666666666663,
+      "interval": [
+        -0.2569444444444445,
+        -0.09027777777777778
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "adaptive-rls_intercept",
+      "metric": "burden",
+      "estimate": 0.041451129373786345,
+      "interval": [
+        0.02222596574888578,
+        0.06180407068644247
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "adaptive-rls_intercept",
+      "metric": "alive",
+      "estimate": -0.16666666666666663,
+      "interval": [
+        -0.2569444444444445,
+        -0.09027777777777778
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "adaptive-rls_slope",
+      "metric": "burden",
+      "estimate": -0.021235841024140764,
+      "interval": [
+        -0.04077081287872063,
+        -0.004144721606364249
+      ]
+    },
+    {
+      "stress": 0.00065,
+      "contrast": "adaptive-rls_slope",
+      "metric": "alive",
+      "estimate": 0.06249999999999999,
+      "interval": [
+        0.013888888888888888,
+        0.11805555555555554
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "rls_intercept-predict",
+      "metric": "burden",
+      "estimate": 0.027668991149905897,
+      "interval": [
+        0.014499453937873873,
+        0.043871626279508365
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "rls_intercept-predict",
+      "metric": "alive",
+      "estimate": -0.03472222222222222,
+      "interval": [
+        -0.06944444444444443,
+        -0.006944444444444444
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "rls_slope-predict",
+      "metric": "burden",
+      "estimate": 0.06518103838440062,
+      "interval": [
+        0.04185024941726781,
+        0.09284112179186711
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "rls_slope-predict",
+      "metric": "alive",
+      "estimate": -0.0625,
+      "interval": [
+        -0.125,
+        -0.013888888888888888
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "adaptive-predict",
+      "metric": "burden",
+      "estimate": 0.0663441452770167,
+      "interval": [
+        0.03875627133515102,
+        0.09705353957005476
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "adaptive-predict",
+      "metric": "alive",
+      "estimate": -0.041666666666666664,
+      "interval": [
+        -0.10416666666666667,
+        0.006944444444444444
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "adaptive-rls_intercept",
+      "metric": "burden",
+      "estimate": 0.038675154127110804,
+      "interval": [
+        0.017724146678277625,
+        0.060807162825531794
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "adaptive-rls_intercept",
+      "metric": "alive",
+      "estimate": -0.006944444444444445,
+      "interval": [
+        -0.048611111111111105,
+        0.027777777777777776
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "adaptive-rls_slope",
+      "metric": "burden",
+      "estimate": 0.0011631068926160823,
+      "interval": [
+        -0.015160603160747648,
+        0.017674188716703412
+      ]
+    },
+    {
+      "stress": 0.001,
+      "contrast": "adaptive-rls_slope",
+      "metric": "alive",
+      "estimate": 0.020833333333333332,
+      "interval": [
+        -0.0071180555555554,
+        0.05555555555555555
+      ]
+    }
+  ],
+  "replay_using_decisions_after_donor_death": 0
+}

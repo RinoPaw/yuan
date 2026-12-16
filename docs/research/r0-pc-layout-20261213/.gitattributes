@@ -1,0 +1,6 @@
+*.gz binary
+*.csv -text
+*.py text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+*.json text eol=lf

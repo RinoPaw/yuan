@@ -1,0 +1,11 @@
+L=3 m=0 all slot and star integer fields agree
+L=3 m=1 all slot and star integer fields agree
+L=3 m=2 all slot and star integer fields agree
+L=8 m=0 all slot and star integer fields agree
+L=8 m=1 all slot and star integer fields agree
+L=8 m=2 all slot and star integer fields agree
+PASS integers=624 slots=48 stars=6
+native calls / positive / reverse / exterior basis 33974641 5499752 5499752 1891200
+single raw / legal / illegal 179999648400 660447489 179339200911
+double profiles / contact both sides >=2 / shared cores 1606340 65044 10176
+max LDB 4.440892098500626e-16
