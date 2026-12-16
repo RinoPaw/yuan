@@ -1,0 +1,6 @@
+CPython 3.12.16 ('glibc', '2.41')
+N 1620000000 ideal_TV_lt_1e-13 True
+conditional_tolerance TV_upper_in_1e-18_units 858377038 selection True formal True
+signatures 2673 always_accept 1337 worst_chi2_class (147, 4)
+threshold_error_upper_in_1e-18_units 329
+local_scalar TV_upper_in_1e-18_units 472691749 selection True formal True
