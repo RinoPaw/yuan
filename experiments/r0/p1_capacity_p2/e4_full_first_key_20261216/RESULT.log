@@ -1,0 +1,7 @@
+difference 2 39 0 0 pA1 0 pB1 0.54881163609402639 gA 1 gB 0.67032004603563933 delta 0.00035338319320817204 guard 1
+keys 4416 weight_sum 387072 different_contributions 1 guard_keys 1 other_nonzero_keys 0
+forced_second_A 0.99723128904002166 forced_second_B 0.99687790584681349 delta 0.00035338319320817204
+pair_present_A 0.99723128904002166 pair_present_B 0.99723128904002166
+guard 0.00035338319320817204 other 0 analytic_guard_prediction 0.00035338319320817204
+slot_delta 0 0 0.00035338319320817204 0 0 0 0 0
+pure_guard_null MATCH
