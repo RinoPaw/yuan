@@ -1,0 +1,12 @@
+exit=0
+cohort_lifetimes=22 distinct_first_ticks=22 sole_contact_lifetimes=9 sole_contact_ticks=9
+tick=374582 edge=107 held=58 target=50 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=NA p1=NA legalAlts=0
+tick=381133 edge=59 held=39 target=47 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=NA p1=(reverse:0.548811636094026,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) legalAlts=1
+tick=424885 edge=104 held=55 target=47 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=NA p1=(reverse:0.548811636094026,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) legalAlts=1
+tick=510601 edge=76 held=40 target=32 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=NA p1=(reverse:1,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) legalAlts=1
+tick=676100 edge=10 held=6 target=7 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=(reverse:1,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) p1=NA legalAlts=1
+tick=692316 edge=105 held=57 target=58 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=(reverse:1,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) p1=NA legalAlts=1
+tick=756948 edge=74 held=47 target=55 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=NA p1=(reverse:1,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) legalAlts=1
+tick=860002 edge=108 held=59 target=58 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=NA p1=(reverse:1,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) legalAlts=1
+tick=903103 edge=31 held=16 target=8 thirdReverseLegal=0 baseDE=-4 baseP=1 p0=(reverse:1,heldFuel:1,lostDE:8,lostFuel:0.670320046035639,signature:1) p1=NA legalAlts=1
+sole_contact=9 has_legal_swap=8 with_mediated_signature=8 distinct_ticks=8 signature_differences=0
