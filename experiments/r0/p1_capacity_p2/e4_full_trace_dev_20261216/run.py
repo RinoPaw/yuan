@@ -30,14 +30,16 @@ for a in range(6):
         require(log[:4] == [str(m),str(d),str(seed),'accepted'], 'run identity')
         rows = [s.split() for s in p.with_suffix('.physical').read_text().splitlines()]
         require(len(rows) == 201, 'count of checkpoints')
+        # t, packed, E, K, B, global[4], inside[4], X[4], C, S, W, Q, dK,
+        # birth, death, accepted, tri_peak, cross2[4], reaction2[4], slots[8], hash, RNG
         with p.with_suffix('.trace').open() as f:
             count = 0
             last = 0
             for n, row in enumerate(rows):
                 require(len(row) == 356 and int(row[0]) == 5000*n, 'checkpoint format')
-                require(int(row[20])-int(row[21]) == int(row[4]), 'relation ledger')
-                require(m != 1 or int(row[23]) == 0, 'trivalent A2')
-                target = int(row[22])
+                require(int(row[22])-int(row[23]) == int(row[4]), 'relation ledger')
+                require(m != 1 or int(row[25]) == 0, 'trivalent A2')
+                target = int(row[24])
                 require(target >= count and target == sum(map(int,row[34:42])), 'slot counts')
                 while count < target:
                     tick, slot, anchor, direction, u = map(int, next(f).split())
