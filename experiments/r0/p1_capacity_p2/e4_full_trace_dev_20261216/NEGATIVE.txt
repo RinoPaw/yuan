@@ -1,0 +1,7 @@
+control accepted 
+late-first rejected @5006 event fingerprint
+missing-suffix rejected @99995 packed state
+truncated-tick rejected @99996 missing snapshot
+wrong-work rejected @5006 checkpoint ledger
+extra-checkpoint rejected @99996 physical trailer
+outside-port rejected @78 stray port
