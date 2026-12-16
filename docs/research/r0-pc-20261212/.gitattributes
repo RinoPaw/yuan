@@ -1,3 +1,0 @@
-# Keep all archived bytes stable, including BOMs and original line endings.
-* -text
-*.tar.xz binary

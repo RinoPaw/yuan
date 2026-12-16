@@ -1,7 +1,0 @@
-{'arm': 0, 'chains': 8, 'proposals': 8000000, 'snapshots': 1608, 'accepted': 761039, 'birth': 28851, 'death': 28547, 'tri_peak': 13, 'tri_chains': 8, 'net_C': 8, 'S': 292, 'slots': [19680, 266766, 370560, 32171, 13879, 585, 57398, 0]}
-{'arm': 1, 'chains': 8, 'proposals': 8000000, 'snapshots': 1608, 'accepted': 773355, 'birth': 29871, 'death': 29576, 'tri_peak': 13, 'tri_chains': 8, 'net_C': 1015, 'S': -726, 'slots': [17509, 270116, 380710, 32074, 12970, 529, 59447, 0]}
-{'arm': 2, 'chains': 8, 'proposals': 8000000, 'snapshots': 1608, 'accepted': 1048476, 'birth': 20073, 'death': 19862, 'tri_peak': 0, 'tri_chains': 0, 'net_C': 17, 'S': 190, 'slots': [24345, 326048, 577586, 52586, 26943, 1033, 39935, 0]}
-{'arm': 3, 'chains': 8, 'proposals': 8000000, 'snapshots': 1608, 'accepted': 1080090, 'birth': 21087, 'death': 20861, 'tri_peak': 0, 'tri_chains': 0, 'net_C': 1887, 'S': -1688, 'slots': [21569, 337455, 603404, 50733, 24109, 872, 41948, 0]}
-{'arm': 4, 'chains': 8, 'proposals': 8000000, 'snapshots': 1608, 'accepted': 971198, 'birth': 30093, 'death': 29771, 'tri_peak': 14, 'tri_chains': 8, 'net_C': -14, 'S': 221, 'slots': [21118, 249038, 584499, 45394, 10823, 462, 59864, 0]}
-{'arm': 5, 'chains': 8, 'proposals': 8000000, 'snapshots': 1608, 'accepted': 983051, 'birth': 31183, 'death': 30859, 'tri_peak': 15, 'tri_chains': 8, 'net_C': 748, 'S': -511, 'slots': [20350, 251901, 596959, 41825, 9529, 445, 62042, 0]}
-INDEPENDENT_SNAPSHOT_RECOUNT_PASS 9648

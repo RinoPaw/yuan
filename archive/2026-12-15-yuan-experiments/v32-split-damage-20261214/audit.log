@@ -1,1 +1,0 @@
-{'pass': True, 'coverage_pass': True, 'selected': 460, 'branches': 706560, 'funnel': {'EQ': {'births': 39777, 'replaced': 5022, 'available': 624, 'chosen': 111}, 'DRIVE': {'births': 114276, 'replaced': 14632, 'available': 1854, 'chosen': 349}}}
