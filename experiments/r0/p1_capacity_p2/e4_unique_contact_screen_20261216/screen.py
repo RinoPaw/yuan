@@ -13,7 +13,7 @@ hook='''                    contact_cells=[jj for dd in range(4)
                             "".join(format(z,"x") for z in y+c)])
                         '''
 # y,c are not yet assigned in original loop before post-acceptance token bookkeeping.
-hook=hook.replace('                    contact_cells=', '                    yy,cc=r.transition(s,b,(a,i,o,u),0)\n                    contact_cells=',1).replace('for z in y+c','for z in yy+cc')
+hook=hook.replace('                    contact_cells=', '                    yy,cc,_=r.transition(s,b,(a,i,o,u),0)\n                    contact_cells=',1).replace('for z in y+c','for z in yy+cc')
 patched=base.replace(marker,hook.rstrip()+"\n"+marker)
 env={"eligible":[],"__name__":"__main__"}
 sys.argv=sys.argv[1:]
