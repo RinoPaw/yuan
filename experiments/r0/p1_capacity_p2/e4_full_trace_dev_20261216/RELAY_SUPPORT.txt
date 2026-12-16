@@ -1,0 +1,10 @@
+A2 relay old=1 y=3 z=5 x_enter=199999 y_enter=200003 z_enter=200009 x_exit=200006 first=200004,0,1,9,2,200001,9,0,1,1,0.75,0.67032004603563933,1 second=200010,1,2,10,4,200007,9,0,1,1,0.75,0.67032004603563933,1
+A2 upstream y=3 x=1 t=200004 compare=1 depends=1 coin=0.75 p_off=0.67032004603563933 x_enter=199999 x_exit=200006 y_enter=200003 y_first_end=0 xyf=0,1,9 fuel=2 fuel_enter=200001 fuel_entry_kind=9 fuel_prev_changes=0
+A2 downstream_during_first_spell 1
+A2 tally entrants=2 slot2_first=0 slot3_first=2 slot5_first=0 departed_P=0 censored_P=0 neighbors0=0 neighbors1=2 neighbors2=0 neighbors3=0 neighbors4=0 legal_first3_one_neighbor_proposals=2 accepted=2 first3_comparable=2 first3_NA=0 first3_dep=2 first3_old_y=1 first3_old_y_cmp=1 first3_old_y_NA=0 first3_old_y_dep=1 old_exit_same_spell=1 relays=1 comparable=1 NA=0 double_dep=1 unique_y=1 unique_z=1 same_fuel=0 both_fresh_distinct_F=1 z_enter_postexit=1
+A2 PASS keys=12 B=0 K=1 net_F_to_W=2
+A relay old=1 y=3 z=5 x_enter=199999 y_enter=200003 z_enter=200009 x_exit=200006 first=200004,0,1,9,2,200001,9,0,1,1,0.75,0.67032004603563933,1 second=200010,1,2,10,4,200007,9,0,1,1,0.75,0.67032004603563933,1
+A upstream y=3 x=1 t=200004 compare=1 depends=1 coin=0.75 p_off=0.67032004603563933 x_enter=199999 x_exit=200006 y_enter=200003 y_first_end=0 xyf=0,1,9 fuel=2 fuel_enter=200001 fuel_entry_kind=9 fuel_prev_changes=0
+A downstream_during_first_spell 1
+A tally entrants=2 slot2_first=0 slot3_first=2 slot5_first=0 departed_P=0 censored_P=0 neighbors0=0 neighbors1=2 neighbors2=0 neighbors3=0 neighbors4=0 legal_first3_one_neighbor_proposals=2 accepted=2 first3_comparable=2 first3_NA=0 first3_dep=2 first3_old_y=1 first3_old_y_cmp=1 first3_old_y_NA=0 first3_old_y_dep=1 old_exit_same_spell=1 relays=1 comparable=1 NA=0 double_dep=1 unique_y=1 unique_z=1 same_fuel=0 both_fresh_distinct_F=1 z_enter_postexit=1
+A PASS keys=12 B=0 K=1 net_F_to_W=2
