@@ -1,0 +1,41 @@
+{
+  "anchor": 1774,
+  "grid_L1": 3.9960005568083094e-13,
+  "metrics": {
+    "boundary_power": -5.544241529962634e-16,
+    "entropy": 3.5456580374475864e-19,
+    "macro_L1": 4.0660475388034446e-13,
+    "net_chemical": -1.3513563640495108e-17,
+    "stationary_L1": 3.552286774195085e-16,
+    "theoretical_DB_abs": 4.235164736271502e-22,
+    "theoretical_DB_log": 3.552713678800501e-15
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "raw_sha256": "f54941f7e84a7168190b9e7fbb9b4616ca3d7e9c89e5e35ee8d31ca8e75ced19",
+  "saved_DB_abs": 2.672177190350504e-18,
+  "saved_DB_log": 2.8368418725222e-12,
+  "saved_DB_log_flag": true,
+  "scipy": "1.17.0",
+  "scope": [
+    15284,
+    679127,
+    43553,
+    347490
+  ],
+  "seed": null,
+  "status": "PASS",
+  "tables_sha256": {
+    "events": "ed1ed9a1ac11843a64246e1fdca0beb5e9d2a7271773d543b6807300b015c8d9",
+    "macro": "e80144dfb8fb96086e923b639b8ac9503137f15c713bfcd5b942d6c6f8a755f5",
+    "projection": "8efe34002a61eb4fe3cd27431b32d8d7e4769441401b1de653c855ab10a7fd7a",
+    "states": "5e627299190db6ea38185790b4e81496be9746fbea8a2cfa48c15c91dc8e0d97"
+  },
+  "vector_sha256": "e793561db5fa37560d0382d3afa494cfdeedbbc01fa5dc85f8b2cc3bce9a9c02",
+  "worst_channel": [
+    1774,
+    10019,
+    4,
+    108
+  ]
+}
