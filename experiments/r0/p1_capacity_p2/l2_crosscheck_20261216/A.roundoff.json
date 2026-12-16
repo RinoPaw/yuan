@@ -1,0 +1,22 @@
+{
+  "acc_vector_tails": {
+    "DR": 5228,
+    "EQ": 4832
+  },
+  "classes": 3,
+  "events": 13397776,
+  "keys_sha256": "3c3ecfa8824942c0e39726060d57194de4431989b1dd617051bc817582818d62",
+  "max_difference": {
+    "acc_ULP": 1,
+    "acc_abs": 5.551115123125783e-17,
+    "p_ULP": 2,
+    "p_abs": 4.336808689942018e-19
+  },
+  "model": "A",
+  "p_vector_tails": {
+    "DR": 5228,
+    "EQ": 4832
+  },
+  "rows": 10060,
+  "scalar_nonidentical": 0
+}
