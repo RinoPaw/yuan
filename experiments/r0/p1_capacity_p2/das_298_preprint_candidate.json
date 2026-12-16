@@ -1,0 +1,23 @@
+{
+  "record_state": "PROPOSAL_ONLY",
+  "candidate_key": "das-20250206-biorxiv-v1",
+  "catalog_id": null,
+  "title": "Dynamical interactions among compositionally distinct protocell populations and its implications for evolution of early membranes",
+  "authors": ["Souradeep Das", "Ruchira Pal", "Sudha Rajamani"],
+  "doi": "10.1101/2025.02.01.636016",
+  "version": "submitted_preprint_v1",
+  "posted": "2025-02-06",
+  "license": "CC-BY-NC-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "metadata_sources": [
+    "https://api.biorxiv.org/details/biorxiv/10.1101/2025.02.01.636016",
+    "https://api.crossref.org/works/10.1101/2025.02.01.636016"
+  ],
+  "availability": "metadata_only",
+  "candidate_pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2025/02/06/2025.02.01.636016.full.pdf",
+  "verified_pdf_url": null,
+  "pdf_sha256": null,
+  "pdf_pages": null,
+  "is_preprint_of": {"catalog_id": "298", "doi": "10.1098/rstb.2025.0104"},
+  "journal_record_change": false
+}
