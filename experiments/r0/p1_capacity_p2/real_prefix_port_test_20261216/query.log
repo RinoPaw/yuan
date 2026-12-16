@@ -1,0 +1,3 @@
+query_exit=0
+tick=170094 observed=21,0,0,0,1 third_reverse=illegal third_fuel=illegal ordinary0=legal ordinary_reverse=756,24,0,0,0.301194211912202 ordinary_fuel=illegal fuel_after_ordinary_reverse=illegal ordinary1=NA legal_alternates=1
+tick=172356 observed=189,-16,0,0,1 third_reverse=illegal third_fuel=189,-16,0,0,1 ordinary0=legal ordinary_reverse=756,0,0,0,1 ordinary_fuel=189,-16,0,0,1 direct_delta=0 fuel_after_ordinary_reverse=189,-4,0,0,1 ordinary1=NA legal_alternates=1
