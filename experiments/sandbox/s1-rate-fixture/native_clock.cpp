@@ -11,6 +11,8 @@
 #include <array>
 #include <cmath>
 #include <iostream>
+#include <random>
+#include <string_view>
 #include <stdexcept>
 
 namespace {
@@ -28,6 +30,9 @@ struct Clock {
         ++tick;
         auto e=propose(l,Model::A,x,t.key);
         char observed='I';
+        // This sandbox only keeps paired channels P+F/A+W and F entry/exit.
+        if (e.valid && t.key.slot==4 && x.material[t.key.anchor]!=0
+            && x.material[t.key.anchor]!=9) e.valid=false;
         if (e.valid) {
             const auto r=propose(l,Model::A,e.target,e.reverse);
             need(r.valid && r.reverse==t.key && r.target.material==x.material
@@ -53,7 +58,7 @@ struct Clock {
                 x=std::move(e.target);
             }
         }
-        need(observed==t.expected,"unexpected ticket result");
+        need(t.expected==0 || observed==t.expected,"unexpected ticket result");
         const auto now=counts25(x);
         const Stock expected{start[0]+exchange[0], start[1]+exchange[1]-net_conversion,
             start[2]+exchange[2]+net_conversion, start[3]+net_conversion};
@@ -85,8 +90,57 @@ void run(int side,Bath25 bath) {
              <<" F-out="<<clock.gross_out<<" net-F="<<clock.exchange[1]
              <<" ledger=LDB=PASS\n";
 }
+
+// WATCH-0621 prespecification: --smoke, alpha=0, 32768 tickets per arm,
+// 8x8/32x32 x EQ/DRIVE. Native sample_key06, paired RNG streams across arms;
+// non-selected slots are identity ticks. Only F entry/exit, any boundary site.
+// Seed domain is std::seed_seq multivalue tagged "S1DEV" plus explicit lane,
+// not the frozen formal scalar seeds. Shared initial inventory per scale.
+// Pass: both dimensions and baths complete, per-step balance/accepted write
+// and LDB checks remain in Clock::step; zero accepted of any event is reportable,
+// not a gate; no statistical/flux claims. Keep fails; do not tune/resample.
+void smoke(int side,Bath25 bath) {
+    const Lattice l(side);
+    MicroState x{};
+    x.material.resize(l.N);
+    x.edge_slots.resize(l.edges.size());
+    for (int row=1;row<side;row+=2) for (int col=0;col+1<side;col+=2) {
+        x.material[row*side+col]=3;
+        x.material[row*side+col+1]=9;
+    }
+    std::seed_seq key_seed{0x53314445u,0x56062100u,0u}, accept_seed{0x53314445u,0x56062100u,1u};
+    std::mt19937_64 keys(key_seed), accepts(accept_seed);
+    std::uniform_real_distribution<double> draw(0.,1.);
+    Clock clock(x);
+    std::array<int,4> results{}; // skipped, illegal, rejected, accepted
+    int reaction=0, exchange=0;
+    for (int t=0;t<32768;++t) {
+        auto k=sample_key06(l,keys);
+        if (k.slot!=3 && (k.slot!=4 || (k.direction!=4 && k.direction!=6))) {
+            k.slot=7;
+            ++results[0];
+        }
+        const auto outcome=clock.step(l,x,bath,{k,draw(accepts),0});
+        if(k.slot==7) need(outcome=='I',"empty tick changed state");
+        else if(outcome=='I') ++results[1];
+        else if(outcome=='R') ++results[2];
+        else {
+            ++results[3];
+            if (k.slot==3) ++reaction; else ++exchange;
+        }
+    }
+    need(clock.tick==32768 && results[0]+results[1]+results[2]+results[3]==clock.tick
+         && reaction+exchange==results[3] && exchange==clock.gross_in+clock.gross_out,"smoke counts");
+    std::cout<<side<<"x"<<side<<" "<<(bath==Bath25::EQ?"EQ":"DRIVE")
+             <<" skipped="<<results[0]<<" illegal="<<results[1]<<" rejected="<<results[2]
+             <<" accepted="<<results[3]<<" reaction="<<reaction<<" F-in="<<clock.gross_in
+             <<" F-out="<<clock.gross_out<<" net-conversion="<<clock.net_conversion
+             <<" ledger=LDB=PASS\n";
 }
-int main() {
+}
+int main(int argc,char** argv) {
+    const bool random=argc==2 && std::string_view(argv[1])=="--smoke";
+    need(argc==1 || random,"usage: native_clock [--smoke]");
     for (const auto side:{8,32}) for (auto bath:{lhidden::Bath25::EQ,lhidden::Bath25::DRIVE})
-        run(side,bath);
+        if (random) smoke(side,bath); else run(side,bath);
 }
