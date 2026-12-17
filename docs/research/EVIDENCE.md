@@ -1,4 +1,4 @@
-# Evidence ledger
+# Historical evidence ledger
 
 | Source | Observed result | Boundary |
 |---|---|---|
@@ -13,4 +13,4 @@
 | archive/cloud-d24-d37 | Independent diagnostic and survival studies | Not original Round9 history; no closed-loop integration |
 | embodied/CLOSURE_REPORT.md | Frozen transfer contract and negative controls | No modifications/tuning; keep seeds23-27 untouched |
 
-The first priority is functional integration into the original continuous loop. Source restoration is not experimental replication. See archive index for exact snapshots and data locations.
+For current priorities see the [route table](../../ROUTE_LEDGER.md). These results retain their original scope. See the [archive index](ARCHIVE_INDEX_20261209.md) for restoration and provenance.

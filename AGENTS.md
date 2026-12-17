@@ -1,24 +1,14 @@
-# Yuan research guide
+# 阿原协作入口
 
-For a factual lookup, cite the primary record. Stop there if it answers the question. Reuse current guidance and evidence. Refresh changed sources and verify live state before consequential decisions.
+先看[路线总表](ROUTE_LEDGER.md)中相关的一行，打开对应 Issue 和原始记录。查事实时核对原件、给出处即可。设计、执行或解释实验前读 [R0](foundations/R0_CHARTER.md) 和该批协议。新会话从已核实的进度接续，历史报告里的“下一步”不自动生效。
 
-## Research
+按任务取用，不用逐份重读。
 
-- Before planning, implementing, running or interpreting an experiment, read [R0](foundations/R0_CHARTER.md). R0 governs research and evaluation. Simulations follow the declared substrate laws. Use [RESEARCH_MAP.md](RESEARCH_MAP.md) for programme status. Check the relevant stage and its primary records. Consult history only as needed. [Archive index](docs/research/ARCHIVE_INDEX_20261209.md).
-- For literature search, cross-field ideation, hypothesis design or evidence audit, use [yuan-research](.agents/skills/yuan-research/SKILL.md) and its evidence ledger. Follow only the relevant route. The skill grants no authority to change the model or validate a claim.
-- This repository is the unified workspace and sole record authority for all agents; see [WORKSPACE.md](WORKSPACE.md) for roles, task claiming, branches and handoff. Chat is not a record: conclusions and task state must land here.
-- Keep protocol minimal (owner correction 2026-12-16): before a run, write down seeds, parameters and acceptance criteria; keep failures, never swap seeds or move thresholds after seeing results; development work never uses the 32 formal seeds; code version, config and results must be reproducible. Drop sign-off, receipt, sealing or layered qualification rituals that cannot name a concrete error they prevent. Downgrade unclear old evidence to reference or rerun cleanly instead of adding process to rescue it.
-- Explain major model changes and record proposed charter amendments separately. Obtain owner approval before either change. Keep all 32 formal validation seeds frozen. Their use requires P6 admission and explicit approval of the frozen confirmation protocol.
-- Preserve the original protocol, code revision, parameters, seeds, raw results, audits, failures and negative findings. Separate development, calibration, reproduction and independent confirmation.
-- Deterministically reconstructible intermediate files, duplicate extractions and replay outputs, temporary build artifacts and caches may be deleted directly after verifying the required primary evidence and reproducibility inputs are retained. Archive each durable evidence item once; record cleanup scope and retained hashes. Do not delete unique evidence or failed-run records under this rule, or rewrite Git history.
-- Prefer local computation. Within the approved design, parallelize independent experiments and resolve routine implementation errors. Record how findings affect the unified programme and update the map when warranted.
+- 研究取舍与证据边界见[研究地图](RESEARCH_MAP.md)。查文献、提出假说或核证时，按需用[研究方法](.agents/skills/yuan-research/SKILL.md)。
+- 分工、权限、实验记录和提交方式见[工作区](WORKSPACE.md)。远程执行、清理与文献同步见[操作说明](docs/AGENT_OPERATIONS.md)。
 
-## Operations
+已授权范围内，优先完成能改变下一步判断的工作。能验证就验证，遇阻保留具体原因并推进独立可做的部分。没有新证据、决策或阻塞变化时，无需另写反思、回执或定时报告。讨论中提出的猜想，先查历史和反例。若原判断仍成立，给出依据。提问本身不改变路线或授权。
 
-Write once at the authoritative source. Preserve raw evidence and provenance. Never publish secrets. Respect explicit denials and do not route blocked actions through another agent.
+## 权限与证据底线
 
-Consult the relevant section of [operations](docs/AGENT_OPERATIONS.md) when needed.
-
-- Run `discover` on first Reinor use per session. Use UTF-8 Base64 for shell commands.
-- Read the authoritative source before editing it. Consult the ownership table for uncertain cases or synchronization. For catalog edits, lock Tencent’s live manifest as described in operations.
-- When an approved experiment cannot run here, prepare and commit the reproducible handoff package before transfer.
+重大物理改动、R0 修订和外层规则搜索须由 Rino 明确批准。机制 A 的 P2 必过项全部通过前不启动 G1。32 个正式种子冻结，仅在 P6 准入且 Rino 批准冻结的验证协议后使用。保留原协议、代码、数据和失败记录。明确拒绝的操作不得重试或转交绕过。不得强推 main、改写已推送历史或泄露私密资料。

@@ -1,16 +1,15 @@
 ---
-name: Independent review / red team
-about: Audit a claim, experiment, or mechanism independently
+name: 独立复核
+about: 针对可能改变结论的一项具体疑点。
 title: "[review] "
 labels: ""
 assignees: ""
 ---
 
-## 审查对象（链接 commit / 报告 / 原始结果）
+## 待核主张与原件
 
-## 要挑的错
-- 证据链：
-- 混淆与替代解释：
-- 投影原则：有没有把现象当模块补？
+<!-- 给出固定版本、报告或数据位置。哪一个错误会改变判定？ -->
 
-## 结论（事实 / 推断 / 猜测分开标，保留分歧）
+## 独立检查与结论
+
+<!-- 标明实际核过的内容、剩余分歧和对原结论的影响。 -->

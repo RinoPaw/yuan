@@ -1,23 +1,19 @@
 ---
-name: Experiment
-about: A pre-declared development or validation experiment
+name: 实验
+about: 提出一个能区分解释的实验，运行细节保存在实验目录。
 title: "[experiment] "
 labels: ""
 assignees: ""
 ---
 
-## 问题与假说
+## 要检验的预测
 
-## 配置（跑前固定）
-- 模型/浴/规模：
-- 种子（开发种子写明公式或清单；正式种子冻结不用）：
-- 代码版本：
-- 运行环境与资源：
+<!-- 对应哪条研究问题？给出最强的替代解释，说明什么结果能区分两者。 -->
 
-## 判据（跑前固定，失败不改门槛、不换种子）
+## 实验记录
 
-## 结果落点
-- 实验目录：`experiments/r0/<slug>/`
-- 原始数据位置与 SHA-256：
+<!-- 链接 experiments/sandbox/<slug>/ 或 experiments/r0/<slug>/ 下的跑前协议。已定参数和判据只写一处。 -->
 
-## 结论（完成后填，含阴性结果）
+## 结果与取舍
+
+<!-- 完成后链接结果提交，说明改变了什么判断。遇阻写明具体缺件。 -->

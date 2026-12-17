@@ -1,20 +1,15 @@
 ---
-name: Research task
-about: A bounded piece of research, literature, or infrastructure work
+name: 研究任务
+about: 提出一个待解决的问题，指向最近的已有工作。
 title: "[task] "
 labels: ""
 assignees: ""
 ---
 
-## 要回答的问题
+## 要做的决定
 
-## 背景与已有证据（链接 commit / 报告）
+<!-- 哪个问题会影响下一步？给出最接近的历史报告或 Issue。 -->
 
-## 做法与范围
+## 这次能多知道什么
 
-## 完成判据
-
-## 红线检查
-- [ ] 不动正式种子
-- [ ] 不预设物种/边界角色
-- [ ] 重大物理修改已获 Rino 确认（或不涉及）
+<!-- 写出旧解释、这次的不同预测或具体阻塞，以及继续或停止的条件。 -->

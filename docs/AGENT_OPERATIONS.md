@@ -1,42 +1,30 @@
-# Yuan operations
+# 阿原操作说明
 
-Consult the applicable section when its trigger arises. The [repository guide](../AGENTS.md) governs this document.
+按需查阅。研究判断见[研究地图](../RESEARCH_MAP.md)，提交与交接见[工作区](../WORKSPACE.md)。
 
-## Approved experiment cannot run locally
+## 记录放在哪里
 
-If an approved experiment cannot be executed in the current agent's environment, continue the implementation work and commit a self-contained, versioned experiment package to GitHub before handoff. Include the R0 admission protocol, source and runner, dependencies and exact run commands, parameter/seed manifest, input and output paths, resource estimates, smoke tests, audit/acceptance criteria, and instructions for collecting results. Reuse existing code and document any required local data; keep secrets and private device credentials out of the repository. Clearly label implementation, compilation, execution, and validation status separately; identify the exact unresolved blocker and commit SHA. Another authorized AI or researcher should be able to pull the code and reproduce the experiment through its own permitted execution environment. Preserve all completed and negative results. Respect tool access and safety controls during handoff. Major model changes still require owner approval. Keep the validation seeds frozen under the repository guide.
+| 要查或改的内容 | 回到哪一份原件 |
+| --- | --- |
+| 研究目标与权限 | [R0](../foundations/R0_CHARTER.md)、[协作入口](../AGENTS.md)和 Rino 明确批准的范围。路线决定写在[路线总表](../ROUTE_LEDGER.md)。 |
+| 代码与实验 | GitHub 的固定提交、该实验的版本化协议、实际输出和报告。PC 与云端检出保留版本和本地差异。已运行协议的修订另记。 |
+| 原始轨迹 | 实验指定的原始运行目录。PC 现用 `D:/yuan-experiments/`。在报告里登记路径、大小、SHA-256 和复现入口，[实验目录](research/experiment-catalog/README.md)引用该记录。 |
+| 文献和独立意见 | 腾讯云文献原件按稳定编号定位。独立审查保留原作者与版本，现有笔记在 `~/yuan-research-notes/`。研究结论回到对应实验。 |
 
-## Reinor
+修改前读原件。镜像、索引或笔记与原件冲突时，按版本和来源核实。原件不可用时标记待核，不能另起一份冒充已同步。保留不同意见和同步失败记录。
 
-- On first Reinor use in a session, run `discover` to obtain current operation names, effects, schemas and revisions. Refresh after a revision change or interface mismatch. Use `query` for read operations and `invoke` for authorized actions. Enumerate devices using discovered `device.list`, and use current device IDs and capabilities. Keep owner-requested Base64 UTF-8 transport for shell commands; it does not alter authorization.
-- Distinguish interface mismatch (`unknown tool`/stale revision), connection or device unavailability, remote process error (exit status/stderr), and explicit access/safety denial. An obsolete tool failure is not evidence of offline devices or denial. A specific denied action is not evidence that all unrelated operations are unavailable; respect that denial and do not circumvent it. Never recast a documented denial as an interface error without original evidence.
-- Record exact operation, error category, and result with timestamp in experiment records; do not turn historical invocation failures into permanent claims about Reinor, the device, or the research subject. C0/C1/C2-X acceptance requires authorized independent review. See the [map](../RESEARCH_MAP.md) for status. Do not access previously blocked audits to test this interface.
+## 文献
 
-### Historical compatibility note
+唯一可编辑清单是腾讯云 `~/yuan-literature/literature.tsv`。新增编号或改获取状态前持有同目录的 `.literature-tsv.lock`，锁内重读清单，保持六列、稳定编号，核实文件后才确认获取。保留版本与校验信息，用清单刷新[仓库镜像](research/literature.tsv)和派生索引 `ai-reading/catalog.jsonl`、`summary.json`。索引缺失时查原件。
 
-The canonical operational contract is the live Gateway catalog, not the remembered client tool list. Reinor switched to dynamic discovery/dispatch on 2026-11-27 (RinoPaw/Reinor PR #33, commit 42da70c232a5b3fe234195165aee5002a1eab33a). The client may still advertise legacy direct tool names; their presence is not evidence that the Gateway implements them. A 2026-12-11 live probe reproduced legacy `list_devices` returning `unknown tool` while `discover`, `query(device.list)`, and `invoke(command.execute)` with Base64 command text succeeded on rino-tx (exit 0). The precise origin of any client-side stale tool metadata remains unverified.
+只从合法公开的出版社、预印本、机构仓或作者渠道获取。不购买、不绕付费墙，不用 Sci-Hub、ResearchGate 或 Academia.edu。私有材料未经允许不外传。
 
-## Record ownership and synchronization
+## 远程执行与交接
 
-Each maintained entity has exactly one designated writable authority. This applies to research, software, data and operational decisions. A mirror, working checkout, generated index, review, cache, backup, or historical snapshot is never a competing authority. Authority is per entity, not a demand to put every kind of content in one file.
+优先本地计算。获准的工作需要移交时，先提交可复现的代码、协议、依赖、命令、输入输出位置、资源估计与核验方法。注明最后完成的是实现、编译、运行还是验证，以及具体阻塞和提交号。只在授权环境执行。
 
-| Entity | Canonical authority | Other copies and records |
-|---|---|---|
-| Research ontology, criteria and boundaries | [R0 charter](../foundations/R0_CHARTER.md) | Summaries link here; amendments require owner approval. |
-| Agent workflow and governance | [AGENTS.md](../AGENTS.md) | Skills implement specific methods; local instructions point here. |
-| Current priorities, open questions and programme status | [RESEARCH_MAP.md](../RESEARCH_MAP.md) | Dated reports and old roadmaps are historical; no competing live task list. |
-| Source code and reusable tools | GitHub repository default branch, with an exact commit pinned per run | PC/cloud working copies are execution material or explicit unpublished branches; never independent production versions. |
-| Research method skill | [yuan-research/SKILL.md](../.agents/skills/yuan-research/SKILL.md) | Other agents load this file, not separately maintained forks of the instructions. |
-| Experimental design | Each experiment's declared, versioned protocol | Plans are proposals until approved/frozen; changes are explicit amendments, never silent edits of an executed protocol. |
-| Experimental outcomes | Each experiment's designated results report and linked machine-readable outputs | Global summaries link to the experiment; numerical contradictions resolved against verified raw evidence, with an audit trail. |
-| Literature identity and acquisition status | Tencent `~/yuan-literature/literature.tsv` | GitHub mirror and derived reading indexes, as specified below. |
-| Primary literature files and extracted text | Tencent `~/yuan-literature/`, resolved by stable manifest IDs | Derived extracts/indexes may be rebuilt; do not maintain separate acquisition lists. |
-| Original independent review notes | Original versioned reviewer record (currently Muse's notes on Tencent `~/yuan-research-notes/`) | Preserve as attributed evidence; accepted conclusions go into the relevant canonical experiment report or map. Do not treat a reviewer roadmap as project authority. |
-| Raw simulation output | The designated immutable run directory and its checksum manifest in the experiment report (current PC runs under `D:/yuan-experiments/`) | Verified backups and reconstructions are explicitly labeled; never overwrite original data or treat reruns as new independent evidence. |
-| Historical evidence and archives | Original dated/versioned artifacts and archive index | Read-only history; not current instructions. |
+Reinor 每会话首次用 `discover` 核对操作与版本。用 `query` 调用 `device.list`，确认设备和能力，按目录用 `query` 读取、`invoke` 执行获准操作。Shell 命令用 UTF-8 Base64 传输。区分接口过期、设备离线、进程失败和明确拒绝，记录影响结果的操作、时间和错误。接口不匹配可重新发现，明确拒绝的操作不得重试或转交绕过。
 
-Before modifying anything, identify the entity and read its current authority. Write changes there once, then refresh dependent mirrors or indexes from that version, preserving hashes/revisions and recording any sync failure. Resolve conflicting versions against primary evidence and owner decisions; never silently select the newest timestamp. A proposal or unresolved disagreement stays explicitly labeled until adopted. If the authority is inaccessible, record a pending change as a proposal rather than inventing a second authority. Preserve original evidence, independent reviews, version history and redundant verified backups. Only retire duplicate *active* records after checking that their information is preserved and references redirected. Don't delete raw data or the sole copy of any artifact to enforce uniqueness.
+## 存储与清理
 
-## Literature catalog changes
-
-The only editable literature acquisition manifest is Tencent `~/yuan-literature/literature.tsv`. Before assigning IDs or changing status, read that live file and use the existing lock `.literature-tsv.lock`; preserve six-column format and stable IDs. Merge new candidates there immediately, never create a competing acquisition queue. `ai-reading/catalog.jsonl` and `summary.json` are derived indexes. [GitHub literature.tsv](research/literature.tsv) is a snapshot mirror of the live manifest, refreshed from Tencent after changes; never independently edit or infer live download status from a stale mirror. Research notes may refer to stable IDs; they are not acquisition queues. Preserve provenance and do not mark a candidate as downloaded until verified.
+大轨迹留在原运行目录。备份、重放与独立样本分别标明。确认原始证据、校验值、版本、参数、种子和复现输入齐全后，可清理确定可重建的中间文件、重复解包与重放输出、临时构建物和缓存。记录清理范围与保留校验值。原始数据、唯一证据、审查记录、失败批次和已验证备份保留。
