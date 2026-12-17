@@ -21,12 +21,19 @@ using Stock = std::array<int,4>;
 using Mass = std::array<int,3>;
 void need(bool ok, const char* what) { if (!ok) throw std::runtime_error(what); }
 struct Ticket { Key06 key; double draw; char expected; };
+int spectator(const Lattice& l,const MicroState& x,Key06 k) {
+    const int i=k.anchor,j=l.neighbor[i][k.direction];
+    for (const int v:{i,j}) for(const int q:l.neighbor[v])
+        if (q>=0 && q!=i && q!=j && is_active(x.material[q])) return 1;
+    return 0;
+}
 struct Clock {
     int tick=0, net_conversion=0, gross_in=0, gross_out=0;
     Mass exchange{};
+    int enabled=0;
     Stock start;
     explicit Clock(const MicroState& x):start(counts25(x)){}
-    char step(const Lattice& l, MicroState& x, Bath25 bath, Ticket t) {
+    char step(const Lattice& l, MicroState& x, Bath25 bath, Ticket t, bool paired=false, bool catalytic=false) {
         ++tick;
         auto e=propose(l,Model::A,x,t.key);
         char observed='I';
@@ -42,7 +49,13 @@ struct Clock {
                 "inverse accounts");
             const auto p=probability06(l,x,e,bath), pr=probability06(l,e.target,r,bath);
             need(p>0 && pr>0 && std::abs(std::log(p/pr)+z06(x,e,bath))<1e-12,"LDB");
-            const auto acceptance=std::exp(-std::max(0.0,z06(x,e,bath)));
+            const int c=paired && t.key.slot==3?spectator(l,x,t.key):0;
+            const int cr=paired && t.key.slot==3?spectator(l,e.target,e.reverse):0;
+            need(c==cr,"catalyst reversibility"); enabled+=c;
+            const double scale=paired?(catalytic&&c?1.:0.5):1.;
+            const double sr=paired?(catalytic&&cr?1.:0.5):1.;
+            need(std::abs(std::log((p*scale)/(pr*sr))+z06(x,e,bath))<1e-12,"scaled LDB");
+            const auto acceptance=scale*std::exp(-std::max(0.0,z06(x,e,bath)));
             observed=t.draw<acceptance?'A':'R'; // Given this ticket was proposed.
             if (observed=='A') {
                 const int from=x.material[t.key.anchor], to=e.target.material[t.key.anchor];
@@ -99,7 +112,18 @@ void run(int side,Bath25 bath) {
 // Pass: both dimensions and baths complete, per-step balance/accepted write
 // and LDB checks remain in Clock::step; zero accepted of any event is reportable,
 // not a gate; no statistical/flux claims. Keep fails; do not tune/resample.
-void smoke(int side,Bath25 bath) {
+// WATCH-0651 --catalyst: finite-clock, boundary-only paired smoke.
+// Native proposal law, two virtual proposals per base interval; same draws and
+// exposure for all arms. Below 'ticks' = 256*N = 128 base-equivalent/site.
+// C=any active neighbor of either reaction endpoint, excluding both endpoints.
+// Alpha ln2: slot3 accepted mass times (1+C)/2 vs control 1/2;
+// slot4 both times 1/2. No other changes, no clipping.
+// Same prespecified tagged seeds and initial states as WATCH-0621. Main readout
+// (net conversion on-off)/N, secondary gross turnover and F exchange by arm.
+// Pass engineering checks only: all kappa pairs preserve LDB, all tickets
+// balance, same ticket exposure, some C=1 on two scales. No persistence claim.
+// No extension/reseed if no consistent positive paired DRIVE net direction.
+void smoke(int side,Bath25 bath,bool paired=false,bool catalytic=false) {
     const Lattice l(side);
     MicroState x{};
     x.material.resize(l.N);
@@ -114,13 +138,14 @@ void smoke(int side,Bath25 bath) {
     Clock clock(x);
     std::array<int,4> results{}; // skipped, illegal, rejected, accepted
     int reaction=0, exchange=0;
-    for (int t=0;t<32768;++t) {
+    const int ticks=paired?256*l.N:32768;
+    for (int t=0;t<ticks;++t) {
         auto k=sample_key06(l,keys);
         if (k.slot!=3 && (k.slot!=4 || (k.direction!=4 && k.direction!=6))) {
             k.slot=7;
             ++results[0];
         }
-        const auto outcome=clock.step(l,x,bath,{k,draw(accepts),0});
+        const auto outcome=clock.step(l,x,bath,{k,draw(accepts),0},paired,catalytic);
         if(k.slot==7) need(outcome=='I',"empty tick changed state");
         else if(outcome=='I') ++results[1];
         else if(outcome=='R') ++results[2];
@@ -129,9 +154,10 @@ void smoke(int side,Bath25 bath) {
             if (k.slot==3) ++reaction; else ++exchange;
         }
     }
-    need(clock.tick==32768 && results[0]+results[1]+results[2]+results[3]==clock.tick
+    need(clock.tick==ticks && results[0]+results[1]+results[2]+results[3]==clock.tick
          && reaction+exchange==results[3] && exchange==clock.gross_in+clock.gross_out,"smoke counts");
     std::cout<<side<<"x"<<side<<" "<<(bath==Bath25::EQ?"EQ":"DRIVE")
+             <<" paired="<<paired<<" cat="<<catalytic<<" ticks="<<ticks<<" eligible-C1="<<clock.enabled
              <<" skipped="<<results[0]<<" illegal="<<results[1]<<" rejected="<<results[2]
              <<" accepted="<<results[3]<<" reaction="<<reaction<<" F-in="<<clock.gross_in
              <<" F-out="<<clock.gross_out<<" net-conversion="<<clock.net_conversion
@@ -140,7 +166,9 @@ void smoke(int side,Bath25 bath) {
 }
 int main(int argc,char** argv) {
     const bool random=argc==2 && std::string_view(argv[1])=="--smoke";
-    need(argc==1 || random,"usage: native_clock [--smoke]");
+    const bool paired=argc==2 && std::string_view(argv[1])=="--catalyst";
+    need(argc==1 || random || paired,"usage: native_clock [--smoke|--catalyst]");
     for (const auto side:{8,32}) for (auto bath:{lhidden::Bath25::EQ,lhidden::Bath25::DRIVE})
-        if (random) smoke(side,bath); else run(side,bath);
+        if (paired) { smoke(side,bath,true,false); smoke(side,bath,true,true); }
+        else if (random) smoke(side,bath); else run(side,bath);
 }
