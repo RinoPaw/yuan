@@ -1,0 +1,1355 @@
+{
+  "mode": "engineering-only",
+  "exact": {
+    "distinct_small_states": 1728,
+    "state_arm_rows": 3456,
+    "directed_edges_including_both_arms": 14464,
+    "max_log_ratio_residual": 0,
+    "reference_fuel_in_out_per_time_local_half_full": {
+      "2": [
+        0.5,
+        0.5
+      ],
+      "32": [
+        8.0,
+        8.0
+      ]
+    },
+    "clock_tickets_per_unit": 128,
+    "integer_balance_and_rational_LDB": "PASS"
+  },
+  "pilot_rows": [
+    {
+      "pair": 0,
+      "arm": "mutual",
+      "ticks": 453,
+      "exit": "capacity-censor",
+      "end": [
+        8,
+        16,
+        21,
+        22,
+        13,
+        5094
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          11,
+          6,
+          0,
+          21
+        ],
+        [
+          11,
+          7,
+          0,
+          12
+        ]
+      ],
+      "fuel_in_out": [
+        25,
+        19
+      ],
+      "key_proposals": {
+        "fuel:in": 125,
+        "Y:out": 27,
+        "Y:produce": 112,
+        "X:produce": 118,
+        "null": 31,
+        "X:out": 40
+      },
+      "eligible_by_signed_key": {
+        "Y:out+": 12,
+        "fuel:in+": 25,
+        "Y:produce-": 11,
+        "fuel:in-": 19,
+        "X:out+": 21,
+        "X:produce-": 7,
+        "Y:produce+": 16,
+        "X:produce+": 19
+      },
+      "decisions": {
+        "illegal": 292,
+        "accepted": 112,
+        "legal-rejected": 18,
+        "clock-null": 31
+      },
+      "key_proposals_before_exit": {
+        "fuel:in": 125,
+        "Y:out": 27,
+        "Y:produce": 112,
+        "X:produce": 118,
+        "null": 31,
+        "X:out": 39
+      },
+      "eligible_before_exit_by_signed_key": {
+        "Y:out+": 12,
+        "fuel:in+": 25,
+        "Y:produce-": 11,
+        "fuel:in-": 19,
+        "X:out+": 20,
+        "X:produce-": 7,
+        "Y:produce+": 16,
+        "X:produce+": 19
+      },
+      "tickets_before_exit": 452,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 453
+      },
+      "trace_sha256": "7b5d969a5d91db4afe2d74b99d847385dc6990a8a3c07e5ae24d86bc160ef58d"
+    },
+    {
+      "pair": 0,
+      "arm": "weak",
+      "ticks": 429,
+      "exit": "capacity-censor",
+      "end": [
+        13,
+        14,
+        19,
+        22,
+        13,
+        5093
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          17,
+          7,
+          0,
+          21
+        ],
+        [
+          3,
+          1,
+          0,
+          12
+        ]
+      ],
+      "fuel_in_out": [
+        25,
+        18
+      ],
+      "key_proposals": {
+        "fuel:in": 117,
+        "Y:out": 26,
+        "Y:produce": 106,
+        "X:produce": 111,
+        "null": 30,
+        "X:out": 39
+      },
+      "eligible_by_signed_key": {
+        "Y:out+": 12,
+        "fuel:in+": 25,
+        "Y:produce-": 9,
+        "fuel:in-": 18,
+        "X:out+": 21,
+        "X:produce-": 7,
+        "Y:produce+": 16,
+        "X:produce+": 17
+      },
+      "decisions": {
+        "illegal": 274,
+        "accepted": 104,
+        "legal-rejected": 21,
+        "clock-null": 30
+      },
+      "key_proposals_before_exit": {
+        "fuel:in": 117,
+        "Y:out": 26,
+        "Y:produce": 106,
+        "X:produce": 111,
+        "null": 30,
+        "X:out": 38
+      },
+      "eligible_before_exit_by_signed_key": {
+        "Y:out+": 12,
+        "fuel:in+": 25,
+        "Y:produce-": 9,
+        "fuel:in-": 18,
+        "X:out+": 20,
+        "X:produce-": 7,
+        "Y:produce+": 16,
+        "X:produce+": 17
+      },
+      "tickets_before_exit": 428,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 429
+      },
+      "trace_sha256": "bc691be1a4e5daefbb8762811d9af175bdd84b0e18de2d324d80b6308af61eda"
+    },
+    {
+      "pair": 1,
+      "arm": "mutual",
+      "ticks": 499,
+      "exit": "capacity-censor",
+      "end": [
+        16,
+        12,
+        19,
+        14,
+        22,
+        5091
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          10,
+          5,
+          0,
+          13
+        ],
+        [
+          17,
+          8,
+          0,
+          21
+        ]
+      ],
+      "fuel_in_out": [
+        34,
+        25
+      ],
+      "key_proposals": {
+        "Y:produce": 134,
+        "X:produce": 123,
+        "fuel:in": 138,
+        "Y:out": 36,
+        "null": 38,
+        "X:out": 30
+      },
+      "eligible_by_signed_key": {
+        "Y:out+": 21,
+        "Y:produce+": 25,
+        "X:produce+": 22,
+        "fuel:in-": 25,
+        "fuel:in+": 34,
+        "X:out+": 13,
+        "Y:produce-": 12,
+        "X:produce-": 10
+      },
+      "decisions": {
+        "illegal": 299,
+        "accepted": 133,
+        "legal-rejected": 29,
+        "clock-null": 38
+      },
+      "key_proposals_before_exit": {
+        "Y:produce": 134,
+        "X:produce": 123,
+        "fuel:in": 138,
+        "Y:out": 35,
+        "null": 38,
+        "X:out": 30
+      },
+      "eligible_before_exit_by_signed_key": {
+        "Y:out+": 20,
+        "Y:produce+": 25,
+        "X:produce+": 22,
+        "fuel:in-": 25,
+        "fuel:in+": 34,
+        "X:out+": 13,
+        "Y:produce-": 12,
+        "X:produce-": 10
+      },
+      "tickets_before_exit": 498,
+      "crossing_ticket": {
+        "key": "Y:out",
+        "signed_key": "Y:out+",
+        "decision": "accepted",
+        "tick": 499
+      },
+      "trace_sha256": "633845ca2eab8276deac5059bed3dc1a11b99e880afe1f53b076a41106f0a98a"
+    },
+    {
+      "pair": 1,
+      "arm": "weak",
+      "ticks": 674,
+      "exit": "capacity-censor",
+      "end": [
+        13,
+        5,
+        22,
+        22,
+        21,
+        5091
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          23,
+          13,
+          0,
+          21
+        ],
+        [
+          5,
+          4,
+          0,
+          20
+        ]
+      ],
+      "fuel_in_out": [
+        43,
+        34
+      ],
+      "key_proposals": {
+        "Y:produce": 184,
+        "X:produce": 179,
+        "fuel:in": 174,
+        "Y:out": 45,
+        "null": 48,
+        "X:out": 44
+      },
+      "eligible_by_signed_key": {
+        "Y:out+": 20,
+        "Y:produce+": 40,
+        "X:produce+": 23,
+        "fuel:in-": 34,
+        "fuel:in+": 43,
+        "X:out+": 21,
+        "Y:produce-": 14,
+        "X:produce-": 13
+      },
+      "decisions": {
+        "illegal": 418,
+        "accepted": 163,
+        "legal-rejected": 45,
+        "clock-null": 48
+      },
+      "key_proposals_before_exit": {
+        "Y:produce": 184,
+        "X:produce": 179,
+        "fuel:in": 174,
+        "Y:out": 45,
+        "null": 48,
+        "X:out": 43
+      },
+      "eligible_before_exit_by_signed_key": {
+        "Y:out+": 20,
+        "Y:produce+": 40,
+        "X:produce+": 23,
+        "fuel:in-": 34,
+        "fuel:in+": 43,
+        "X:out+": 20,
+        "Y:produce-": 14,
+        "X:produce-": 13
+      },
+      "tickets_before_exit": 673,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 674
+      },
+      "trace_sha256": "17d7961c34dd6b342ccf40a8cb4a7048cb05155416f72d4a40118049d4836d9d"
+    },
+    {
+      "pair": 2,
+      "arm": "mutual",
+      "ticks": 641,
+      "exit": "capacity-censor",
+      "end": [
+        6,
+        9,
+        20,
+        18,
+        22,
+        5099
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          8,
+          9,
+          0,
+          17
+        ],
+        [
+          15,
+          9,
+          0,
+          21
+        ]
+      ],
+      "fuel_in_out": [
+        37,
+        36
+      ],
+      "key_proposals": {
+        "Y:produce": 161,
+        "X:produce": 171,
+        "fuel:in": 173,
+        "Y:out": 47,
+        "null": 36,
+        "X:out": 53
+      },
+      "eligible_by_signed_key": {
+        "X:produce+": 19,
+        "fuel:in+": 37,
+        "fuel:in-": 36,
+        "Y:produce+": 35,
+        "X:produce-": 12,
+        "Y:out+": 21,
+        "Y:produce-": 11,
+        "X:out+": 17
+      },
+      "decisions": {
+        "illegal": 417,
+        "legal-rejected": 36,
+        "accepted": 152,
+        "clock-null": 36
+      },
+      "key_proposals_before_exit": {
+        "Y:produce": 161,
+        "X:produce": 171,
+        "fuel:in": 173,
+        "Y:out": 46,
+        "null": 36,
+        "X:out": 53
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:produce+": 19,
+        "fuel:in+": 37,
+        "fuel:in-": 36,
+        "Y:produce+": 35,
+        "X:produce-": 12,
+        "Y:out+": 20,
+        "Y:produce-": 11,
+        "X:out+": 17
+      },
+      "tickets_before_exit": 640,
+      "crossing_ticket": {
+        "key": "Y:out",
+        "signed_key": "Y:out+",
+        "decision": "accepted",
+        "tick": 641
+      },
+      "trace_sha256": "917b1102b92d706457a610906199b6bc242137911292ee6575346c575fff7dfa"
+    },
+    {
+      "pair": 2,
+      "arm": "weak",
+      "ticks": 615,
+      "exit": "capacity-censor",
+      "end": [
+        10,
+        7,
+        21,
+        19,
+        22,
+        5095
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          15,
+          11,
+          0,
+          18
+        ],
+        [
+          6,
+          2,
+          0,
+          21
+        ]
+      ],
+      "fuel_in_out": [
+        39,
+        34
+      ],
+      "key_proposals": {
+        "Y:produce": 155,
+        "X:produce": 164,
+        "fuel:in": 167,
+        "Y:out": 46,
+        "null": 33,
+        "X:out": 50
+      },
+      "eligible_by_signed_key": {
+        "X:produce+": 15,
+        "fuel:in+": 39,
+        "fuel:in-": 34,
+        "Y:produce+": 41,
+        "X:produce-": 11,
+        "Y:out+": 21,
+        "Y:produce-": 11,
+        "X:out+": 18
+      },
+      "decisions": {
+        "illegal": 392,
+        "accepted": 146,
+        "legal-rejected": 44,
+        "clock-null": 33
+      },
+      "key_proposals_before_exit": {
+        "Y:produce": 155,
+        "X:produce": 164,
+        "fuel:in": 167,
+        "Y:out": 45,
+        "null": 33,
+        "X:out": 50
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:produce+": 15,
+        "fuel:in+": 39,
+        "fuel:in-": 34,
+        "Y:produce+": 41,
+        "X:produce-": 11,
+        "Y:out+": 20,
+        "Y:produce-": 11,
+        "X:out+": 18
+      },
+      "tickets_before_exit": 614,
+      "crossing_ticket": {
+        "key": "Y:out",
+        "signed_key": "Y:out+",
+        "decision": "accepted",
+        "tick": 615
+      },
+      "trace_sha256": "6273553a606d0630afed2801c019cfd624a6111b244cd4ee2214883e94463bce"
+    },
+    {
+      "pair": 3,
+      "arm": "mutual",
+      "ticks": 733,
+      "exit": "capacity-censor",
+      "end": [
+        11,
+        5,
+        17,
+        21,
+        22,
+        5098
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          13,
+          6,
+          0,
+          20
+        ],
+        [
+          10,
+          8,
+          0,
+          21
+        ]
+      ],
+      "fuel_in_out": [
+        31,
+        29
+      ],
+      "key_proposals": {
+        "fuel:in": 166,
+        "X:produce": 196,
+        "Y:produce": 195,
+        "Y:out": 62,
+        "null": 61,
+        "X:out": 53
+      },
+      "eligible_by_signed_key": {
+        "fuel:in+": 31,
+        "Y:out+": 21,
+        "Y:produce-": 10,
+        "fuel:in-": 29,
+        "X:produce-": 11,
+        "Y:produce+": 22,
+        "X:out+": 20,
+        "X:produce+": 19
+      },
+      "decisions": {
+        "illegal": 509,
+        "accepted": 138,
+        "clock-null": 61,
+        "legal-rejected": 25
+      },
+      "key_proposals_before_exit": {
+        "fuel:in": 166,
+        "X:produce": 196,
+        "Y:produce": 195,
+        "Y:out": 61,
+        "null": 61,
+        "X:out": 53
+      },
+      "eligible_before_exit_by_signed_key": {
+        "fuel:in+": 31,
+        "Y:out+": 20,
+        "Y:produce-": 10,
+        "fuel:in-": 29,
+        "X:produce-": 11,
+        "Y:produce+": 22,
+        "X:out+": 20,
+        "X:produce+": 19
+      },
+      "tickets_before_exit": 732,
+      "crossing_ticket": {
+        "key": "Y:out",
+        "signed_key": "Y:out+",
+        "decision": "accepted",
+        "tick": 733
+      },
+      "trace_sha256": "411364e196761d2631e99164f598aa165e6fc2cad0a68a886c638a3de0a086ed"
+    },
+    {
+      "pair": 3,
+      "arm": "weak",
+      "ticks": 733,
+      "exit": "capacity-censor",
+      "end": [
+        11,
+        4,
+        17,
+        21,
+        22,
+        5099
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          20,
+          13,
+          0,
+          20
+        ],
+        [
+          2,
+          1,
+          0,
+          21
+        ]
+      ],
+      "fuel_in_out": [
+        31,
+        30
+      ],
+      "key_proposals": {
+        "fuel:in": 166,
+        "X:produce": 196,
+        "Y:produce": 195,
+        "Y:out": 62,
+        "null": 61,
+        "X:out": 53
+      },
+      "eligible_by_signed_key": {
+        "fuel:in+": 31,
+        "Y:out+": 21,
+        "Y:produce-": 10,
+        "fuel:in-": 30,
+        "X:produce-": 13,
+        "Y:produce+": 22,
+        "X:out+": 20,
+        "X:produce+": 20
+      },
+      "decisions": {
+        "illegal": 505,
+        "accepted": 138,
+        "legal-rejected": 29,
+        "clock-null": 61
+      },
+      "key_proposals_before_exit": {
+        "fuel:in": 166,
+        "X:produce": 196,
+        "Y:produce": 195,
+        "Y:out": 61,
+        "null": 61,
+        "X:out": 53
+      },
+      "eligible_before_exit_by_signed_key": {
+        "fuel:in+": 31,
+        "Y:out+": 20,
+        "Y:produce-": 10,
+        "fuel:in-": 30,
+        "X:produce-": 13,
+        "Y:produce+": 22,
+        "X:out+": 20,
+        "X:produce+": 20
+      },
+      "tickets_before_exit": 732,
+      "crossing_ticket": {
+        "key": "Y:out",
+        "signed_key": "Y:out+",
+        "decision": "accepted",
+        "tick": 733
+      },
+      "trace_sha256": "19691245aaea8e7a069db388ffabd05b9b1a2e8d88ddd8c2e66b990c9c6b5166"
+    },
+    {
+      "pair": 4,
+      "arm": "mutual",
+      "ticks": 642,
+      "exit": "capacity-censor",
+      "end": [
+        15,
+        12,
+        9,
+        22,
+        20,
+        5096
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          18,
+          6,
+          0,
+          21
+        ],
+        [
+          14,
+          7,
+          0,
+          19
+        ]
+      ],
+      "fuel_in_out": [
+        34,
+        30
+      ],
+      "key_proposals": {
+        "null": 41,
+        "X:produce": 189,
+        "Y:produce": 165,
+        "fuel:in": 154,
+        "X:out": 50,
+        "Y:out": 43
+      },
+      "eligible_by_signed_key": {
+        "X:produce-": 12,
+        "Y:produce-": 15,
+        "X:produce+": 38,
+        "X:out+": 21,
+        "Y:out+": 19,
+        "fuel:in-": 30,
+        "fuel:in+": 34,
+        "Y:produce+": 25
+      },
+      "decisions": {
+        "clock-null": 41,
+        "illegal": 407,
+        "accepted": 149,
+        "legal-rejected": 45
+      },
+      "key_proposals_before_exit": {
+        "null": 41,
+        "X:produce": 189,
+        "Y:produce": 165,
+        "fuel:in": 154,
+        "X:out": 49,
+        "Y:out": 43
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:produce-": 12,
+        "Y:produce-": 15,
+        "X:produce+": 38,
+        "X:out+": 20,
+        "Y:out+": 19,
+        "fuel:in-": 30,
+        "fuel:in+": 34,
+        "Y:produce+": 25
+      },
+      "tickets_before_exit": 641,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 642
+      },
+      "trace_sha256": "edb08b8933e6f75b83f7bfd69ddefc5e759c96e68a4d1c3e260e262ee6eafaca"
+    },
+    {
+      "pair": 4,
+      "arm": "weak",
+      "ticks": 576,
+      "exit": "capacity-censor",
+      "end": [
+        16,
+        9,
+        16,
+        22,
+        19,
+        5092
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          25,
+          12,
+          0,
+          21
+        ],
+        [
+          3,
+          0,
+          0,
+          18
+        ]
+      ],
+      "fuel_in_out": [
+        33,
+        25
+      ],
+      "key_proposals": {
+        "null": 38,
+        "X:produce": 164,
+        "Y:produce": 146,
+        "fuel:in": 145,
+        "X:out": 44,
+        "Y:out": 39
+      },
+      "eligible_by_signed_key": {
+        "X:produce-": 12,
+        "Y:produce-": 12,
+        "X:produce+": 25,
+        "X:out+": 21,
+        "Y:out+": 18,
+        "fuel:in-": 25,
+        "fuel:in+": 33,
+        "Y:produce+": 28
+      },
+      "decisions": {
+        "clock-null": 38,
+        "illegal": 364,
+        "accepted": 137,
+        "legal-rejected": 37
+      },
+      "key_proposals_before_exit": {
+        "null": 38,
+        "X:produce": 164,
+        "Y:produce": 146,
+        "fuel:in": 145,
+        "X:out": 43,
+        "Y:out": 39
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:produce-": 12,
+        "Y:produce-": 12,
+        "X:produce+": 25,
+        "X:out+": 20,
+        "Y:out+": 18,
+        "fuel:in-": 25,
+        "fuel:in+": 33,
+        "Y:produce+": 28
+      },
+      "tickets_before_exit": 575,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 576
+      },
+      "trace_sha256": "feb36a5526e8945de0d8aab39abb039d2e2bd91d5f17bc0e759cd3cf64795b56"
+    },
+    {
+      "pair": 5,
+      "arm": "mutual",
+      "ticks": 596,
+      "exit": "capacity-censor",
+      "end": [
+        5,
+        5,
+        23,
+        22,
+        19,
+        5100
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          5,
+          3,
+          0,
+          21
+        ],
+        [
+          5,
+          6,
+          0,
+          18
+        ]
+      ],
+      "fuel_in_out": [
+        36,
+        36
+      ],
+      "key_proposals": {
+        "X:produce": 143,
+        "X:out": 46,
+        "null": 42,
+        "Y:produce": 155,
+        "Y:out": 43,
+        "fuel:in": 167
+      },
+      "eligible_by_signed_key": {
+        "X:out+": 21,
+        "Y:produce-": 8,
+        "Y:out+": 18,
+        "fuel:in+": 36,
+        "Y:produce+": 13,
+        "X:produce-": 7,
+        "X:produce+": 15,
+        "fuel:in-": 36
+      },
+      "decisions": {
+        "illegal": 400,
+        "accepted": 130,
+        "clock-null": 42,
+        "legal-rejected": 24
+      },
+      "key_proposals_before_exit": {
+        "X:produce": 143,
+        "X:out": 45,
+        "null": 42,
+        "Y:produce": 155,
+        "Y:out": 43,
+        "fuel:in": 167
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:out+": 20,
+        "Y:produce-": 8,
+        "Y:out+": 18,
+        "fuel:in+": 36,
+        "Y:produce+": 13,
+        "X:produce-": 7,
+        "X:produce+": 15,
+        "fuel:in-": 36
+      },
+      "tickets_before_exit": 595,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 596
+      },
+      "trace_sha256": "26dfa2cec30675a281d91102f18f8583cb64f506f258b00b2fbd7a4198f8b333"
+    },
+    {
+      "pair": 5,
+      "arm": "weak",
+      "ticks": 496,
+      "exit": "capacity-censor",
+      "end": [
+        8,
+        7,
+        21,
+        22,
+        17,
+        5099
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          13,
+          8,
+          0,
+          21
+        ],
+        [
+          1,
+          2,
+          0,
+          16
+        ]
+      ],
+      "fuel_in_out": [
+        30,
+        29
+      ],
+      "key_proposals": {
+        "X:produce": 122,
+        "X:out": 33,
+        "null": 36,
+        "Y:produce": 132,
+        "Y:out": 37,
+        "fuel:in": 136
+      },
+      "eligible_by_signed_key": {
+        "X:out+": 21,
+        "Y:produce-": 7,
+        "X:produce-": 8,
+        "Y:out+": 16,
+        "fuel:in+": 30,
+        "Y:produce+": 19,
+        "X:produce+": 13,
+        "fuel:in-": 29
+      },
+      "decisions": {
+        "illegal": 317,
+        "accepted": 120,
+        "clock-null": 36,
+        "legal-rejected": 23
+      },
+      "key_proposals_before_exit": {
+        "X:produce": 122,
+        "X:out": 32,
+        "null": 36,
+        "Y:produce": 132,
+        "Y:out": 37,
+        "fuel:in": 136
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:out+": 20,
+        "Y:produce-": 7,
+        "X:produce-": 8,
+        "Y:out+": 16,
+        "fuel:in+": 30,
+        "Y:produce+": 19,
+        "X:produce+": 13,
+        "fuel:in-": 29
+      },
+      "tickets_before_exit": 495,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 496
+      },
+      "trace_sha256": "f71d9559faf8be6fdd84100d099b7e4811aa6b8cd9515037a238ff5fe12eb157"
+    },
+    {
+      "pair": 6,
+      "arm": "mutual",
+      "ticks": 503,
+      "exit": "capacity-censor",
+      "end": [
+        5,
+        13,
+        24,
+        22,
+        18,
+        5092
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          10,
+          8,
+          0,
+          21
+        ],
+        [
+          11,
+          5,
+          0,
+          17
+        ]
+      ],
+      "fuel_in_out": [
+        29,
+        21
+      ],
+      "key_proposals": {
+        "X:out": 42,
+        "Y:produce": 131,
+        "fuel:in": 140,
+        "X:produce": 127,
+        "null": 30,
+        "Y:out": 33
+      },
+      "eligible_by_signed_key": {
+        "X:out+": 21,
+        "Y:produce+": 17,
+        "fuel:in-": 21,
+        "fuel:in+": 29,
+        "X:produce-": 9,
+        "X:produce+": 24,
+        "Y:out+": 17,
+        "Y:produce-": 8
+      },
+      "decisions": {
+        "accepted": 122,
+        "illegal": 327,
+        "clock-null": 30,
+        "legal-rejected": 24
+      },
+      "key_proposals_before_exit": {
+        "X:out": 41,
+        "Y:produce": 131,
+        "fuel:in": 140,
+        "X:produce": 127,
+        "null": 30,
+        "Y:out": 33
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:out+": 20,
+        "Y:produce+": 17,
+        "fuel:in-": 21,
+        "fuel:in+": 29,
+        "X:produce-": 9,
+        "X:produce+": 24,
+        "Y:out+": 17,
+        "Y:produce-": 8
+      },
+      "tickets_before_exit": 502,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 503
+      },
+      "trace_sha256": "48e4a51ad2016121ee2c5cdc1e589bb148ecdb8c9939c62ca16df69c1a8d2771"
+    },
+    {
+      "pair": 6,
+      "arm": "weak",
+      "ticks": 502,
+      "exit": "capacity-censor",
+      "end": [
+        9,
+        14,
+        22,
+        22,
+        17,
+        5090
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          19,
+          13,
+          0,
+          21
+        ],
+        [
+          6,
+          0,
+          0,
+          16
+        ]
+      ],
+      "fuel_in_out": [
+        31,
+        21
+      ],
+      "key_proposals": {
+        "X:out": 41,
+        "Y:produce": 131,
+        "fuel:in": 140,
+        "X:produce": 127,
+        "null": 30,
+        "Y:out": 33
+      },
+      "eligible_by_signed_key": {
+        "X:out+": 21,
+        "Y:produce+": 29,
+        "fuel:in-": 21,
+        "fuel:in+": 31,
+        "X:produce-": 13,
+        "X:produce+": 19,
+        "Y:out+": 16,
+        "Y:produce-": 8
+      },
+      "decisions": {
+        "accepted": 127,
+        "legal-rejected": 31,
+        "illegal": 314,
+        "clock-null": 30
+      },
+      "key_proposals_before_exit": {
+        "X:out": 40,
+        "Y:produce": 131,
+        "fuel:in": 140,
+        "X:produce": 127,
+        "null": 30,
+        "Y:out": 33
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:out+": 20,
+        "Y:produce+": 29,
+        "fuel:in-": 21,
+        "fuel:in+": 31,
+        "X:produce-": 13,
+        "X:produce+": 19,
+        "Y:out+": 16,
+        "Y:produce-": 8
+      },
+      "tickets_before_exit": 501,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 502
+      },
+      "trace_sha256": "85854226fb249686b358a7a1638106f0fec95e876a244450082b0d11ae2f958b"
+    },
+    {
+      "pair": 7,
+      "arm": "mutual",
+      "ticks": 588,
+      "exit": "capacity-censor",
+      "end": [
+        16,
+        12,
+        20,
+        18,
+        22,
+        5086
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          16,
+          7,
+          0,
+          17
+        ],
+        [
+          19,
+          10,
+          0,
+          21
+        ]
+      ],
+      "fuel_in_out": [
+        41,
+        27
+      ],
+      "key_proposals": {
+        "X:produce": 176,
+        "fuel:in": 147,
+        "X:out": 45,
+        "null": 33,
+        "Y:produce": 149,
+        "Y:out": 38
+      },
+      "eligible_by_signed_key": {
+        "X:out+": 17,
+        "X:produce+": 25,
+        "fuel:in-": 27,
+        "X:produce-": 17,
+        "fuel:in+": 41,
+        "Y:out+": 21,
+        "Y:produce+": 32,
+        "Y:produce-": 14
+      },
+      "decisions": {
+        "illegal": 361,
+        "accepted": 158,
+        "legal-rejected": 36,
+        "clock-null": 33
+      },
+      "key_proposals_before_exit": {
+        "X:produce": 176,
+        "fuel:in": 147,
+        "X:out": 45,
+        "null": 33,
+        "Y:produce": 149,
+        "Y:out": 37
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:out+": 17,
+        "X:produce+": 25,
+        "fuel:in-": 27,
+        "X:produce-": 17,
+        "fuel:in+": 41,
+        "Y:out+": 20,
+        "Y:produce+": 32,
+        "Y:produce-": 14
+      },
+      "tickets_before_exit": 587,
+      "crossing_ticket": {
+        "key": "Y:out",
+        "signed_key": "Y:out+",
+        "decision": "accepted",
+        "tick": 588
+      },
+      "trace_sha256": "1ec6af04177ad26449276365b7ebaa05f3ff6b01f1238eaae905b3feb24551b7"
+    },
+    {
+      "pair": 7,
+      "arm": "weak",
+      "ticks": 721,
+      "exit": "capacity-censor",
+      "end": [
+        10,
+        7,
+        19,
+        22,
+        21,
+        5095
+      ],
+      "disposition": "censored",
+      "four_counts_order_Iplus_Iminus_R_L": [
+        [
+          22,
+          15,
+          0,
+          21
+        ],
+        [
+          6,
+          3,
+          0,
+          20
+        ]
+      ],
+      "fuel_in_out": [
+        42,
+        37
+      ],
+      "key_proposals": {
+        "X:produce": 213,
+        "fuel:in": 186,
+        "X:out": 57,
+        "null": 37,
+        "Y:produce": 179,
+        "Y:out": 49
+      },
+      "eligible_by_signed_key": {
+        "X:out+": 21,
+        "X:produce+": 22,
+        "fuel:in-": 37,
+        "X:produce-": 15,
+        "fuel:in+": 42,
+        "Y:out+": 20,
+        "Y:produce+": 44,
+        "Y:produce-": 12
+      },
+      "decisions": {
+        "illegal": 471,
+        "accepted": 166,
+        "clock-null": 37,
+        "legal-rejected": 47
+      },
+      "key_proposals_before_exit": {
+        "X:produce": 213,
+        "fuel:in": 186,
+        "X:out": 56,
+        "null": 37,
+        "Y:produce": 179,
+        "Y:out": 49
+      },
+      "eligible_before_exit_by_signed_key": {
+        "X:out+": 20,
+        "X:produce+": 22,
+        "fuel:in-": 37,
+        "X:produce-": 15,
+        "fuel:in+": 42,
+        "Y:out+": 20,
+        "Y:produce+": 44,
+        "Y:produce-": 12
+      },
+      "tickets_before_exit": 720,
+      "crossing_ticket": {
+        "key": "X:out",
+        "signed_key": "X:out+",
+        "decision": "accepted",
+        "tick": 721
+      },
+      "trace_sha256": "b520c559e25e4397ea3a4bc35c08105f6e5aa98fdabde81fe0a9ba99c43402ec"
+    }
+  ],
+  "calibration_pairs_meeting_exposure_gate": [
+    3
+  ],
+  "efficacy_decision": "eligible-for-separate-preregistration"
+}
