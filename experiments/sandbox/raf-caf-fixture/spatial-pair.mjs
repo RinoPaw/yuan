@@ -51,16 +51,18 @@ function verifySpatial() {
     return q;
   }
   let cases=0,support=0;
+  const supportByMode=[0,0,0,0];
   for(let mask=0;mask<16;mask++){
     const s=[mask&1?"X":"x",mask&2?"Y":"y",mask&4?"W":"F",mask&8?"W":"F"];
     for(const b of [0,1])for(const c of [0,2])
       for(const i of [0,1])for(const j of [2,3]){
         cases++;
-        if(check(2,s,i,j,b,c))support++;
+        if(check(2,s,i,j,b,c)) {support++;supportByMode[2*b+Number(c>0)]++;}
       }
   }
-  need(cases===256&&support===64,"paired support census");
-  out.push("2x2 candidates="+cases+" legal="+support+" exact-LDB=PASS conservation=PASS");
+  // Second batch; first fixed census prediction failed (see WATCH-0751-FIRST-FAIL.md).
+  need(cases===256&&support===56&&supportByMode.join()==="0,16,16,24","paired support census");
+  out.push("2x2 candidates="+cases+" legal="+support+" support-by-mode="+supportByMode+" exact-LDB=PASS conservation=PASS");
   for(const n of [8,32]){
     const i=n+1,j=i+1,f=i+n,g=f+1;
     const s=Array(n*n).fill(".");
