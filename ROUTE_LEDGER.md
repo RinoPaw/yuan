@@ -4,7 +4,7 @@
 
 ## 本轮主线 · 后继能否在创始者退场后接手生产？
 
-继续从已知功能往回拆。先在有完整逐票记录的 S2 参照上验证能否识别接手。Stringmol 保留为自指参照，等待缺件，当前推进不依赖它。
+继续从已知功能往回拆。先在有完整逐票记录的 S2 参照上验证能否识别接手。Stringmol 只保留已核的种类级更替作背景，当前判断不依赖它；实例接手与原运行条件未证。见下方 [3→2 证据清单](#32-证据清单--orch-20261218-1851)。
 
 **为什么换重点。** [原批](https://github.com/RinoPaw/yuan/pull/25) 8 对均未达到预定外流次数。[逐票复核](https://github.com/RinoPaw/yuan/pull/27)中，5/16 条轨迹能确定一次窗内活化的产物后来参与了对族的正向生产。更严格地问“两枚初始活性模板是否均已外流，随后又有生产”，9 条容许相反的身份解释，另 7 条可排除，0 条能确证。前后两问不同，槽位排序不能当作固定身份。后生参与不等于完成接替，三项 R0 联合判据仍未验证。
 
@@ -18,12 +18,28 @@
 | 路线 | 现有证据 | 何时再动 |
 | --- | --- | --- |
 | S2 有限浴 | [#25](https://github.com/RinoPaw/yuan/pull/25) 已获准的隔离首批 16 臂完整、无截尾，单窗单族最多 8 次外流，目标 20。[#26](https://github.com/RinoPaw/yuan/pull/26) 复核 16,384 票及越界计数。 | 暂停固定窗效应比较。[只扩浴容](experiments/sandbox/reverse-3to2/FINITE-BATH-OPPORTUNITY-1541.md)和[只增外流票](experiments/sandbox/reverse-3to2/FINITE-BATH-CLOCK-1551.md)均已判退。先证明两族可同时保有足够参与机会，另审后再考虑新批。 |
-| [Stringmol 2017](experiments/sandbox/reverse-3to2/README.md) | [源码和补件](docs/research/META-REFLECT-20261218-0352.md)已锁。初始 C/E/G 各 50，无游离 P。[唯一限步试次](https://github.com/RinoPaw/yuan/pull/23)退出 134，无种群轨迹。 | 待原环境与矩阵出处或保留语义的适用修复。撤除还需[实例级导出](experiments/sandbox/reverse-3to2/EXPORT-GATE-AND-ORIGIN-BOUND.md)。不重复相同环境试跑或同一出处核查。 |
+| [Stringmol 2017](experiments/sandbox/reverse-3to2/README.md) | [论文](https://doi.org/10.1098/rsif.2016.1033)及[作者 Run 87 留存](experiments/sandbox/reverse-3to2/UCA-2017-run087-reference.md)只支持种类级更替。初始 C/E/G 各 50，无游离 P。[唯一限步试次](https://github.com/RinoPaw/yuan/pull/23)退出 134，无种群轨迹。 | 实例接手及原运行条件未证，不能引作 3→2 实例接手或复现支撑。仅在补齐原环境、实际所用矩阵、[原生实例导出](experiments/sandbox/reverse-3to2/EXPORT-GATE-AND-ORIGIN-BOUND.md)后再议。不重复试跑或同一出处核查。 |
 | [代谢参照](experiments/r0/mr_reference_2010/RESULTS.md) | [单删恢复、双删两顺序均未恢复](experiments/sandbox/reverse-3to2/PIEDRAFITA-ORDER-1601-RESULTS.md)。[通量](experiments/sandbox/reverse-3to2/PIEDRAFITA-FLUX-1621.md)能排除只靠初始库存，但[早期回升](experiments/sandbox/reverse-3to2/PIEDRAFiTA-FORWARD-AXIS.md)可由逆向补池解释。 | 停止扫延迟和重复推导同一总量。能区分补池与新生成的来源记录才重启。与[有限粒子试验](experiments/r0/mr_stochastic_20261211/RESULTS.md)、[删边试验](docs/research/network-dependent-persistence-20261211/REPORT.md)分开解释。 |
 | [S1](https://github.com/RinoPaw/yuan/pull/21) 与 [封闭 S2](https://github.com/RinoPaw/yuan/pull/22) | S1 的 DRIVE 周转增加，净转化未增。S2 同格 Y 末两窗再激活在 8×8 为 0、0，32×32 为 2、2。封闭版净产受初始 F 限制，单元互不相连。 | 按原判收口。新空间设计要能区分边界和分布式供给、实际输运及跨单元效应。 |
 | [S3 模板组装](experiments/sandbox/S3-TEMPLATE-BALANCE.md) | [纸面判断](experiments/sandbox/reverse-3to2/S3-STOP-AND-RECOVERY-AUDIT.md)已完成，原 S1/S2 缺双模板释放、连续身份和所需逆步。 | 止于工程参照，暂不实现。 |
 
 [双通道四态](experiments/sandbox/dual-channel/ANALYTIC-FIXTURE.md)的解析靶值只回答耗散问题，暂缓实现。[外层规则搜索](experiments/sandbox/SCALE-SEARCH-20261218-0345.md)未获批准，不启动。重大物理、R0 修订、正式验证沿用[原权限](AGENTS.md)。本轮由 GPT 按 Rino 授权调整工作顺序，本轮无 Gemini 独立复核。
+
+## 3→2 证据清单 · ORCH-20261218-1851
+
+以 `113a24d` 路线总表、[#20](https://github.com/RinoPaw/yuan/issues/20) 与其已归档参照为边界，只清理证据用途。编号是证据组，不是试验次数；同一参照的续算不当独立支持。
+
+| 编号 | 已有记录与出处 | 现状态 |
+| --- | --- | --- |
+| 3R-01 | S2 旧档 5/16 条可确认窗内新活化参与对族下一次正向生产，[逐票报告](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/README.md)。 | **保留：局部功能参与。** 独立于 Stringmol/Piedrafita，限旧窗和预置规则，不证明完成接手。 |
+| 3R-02 | 同一 S2 复读问双创始实际外流后又有正向生产：9 条允许相反身份解释、7 条排除、0 条确证，[事后身份表](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/observed.csv)。 | **未证：真实实例接手。** 不把相容范围当作已恢复的真实身份；原 0/8 外流机会门不改。 |
+| 3R-03 | Stringmol 2017 图 6b、§5.4 Run 87，[作者 2.1d 种类计数与祖先记录](experiments/sandbox/reverse-3to2/UCA-2017-run087-reference.md)。 | **保留：种类级更替已核，仅背景。** |
+| 3R-04 | Stringmol 原码按相同序列归类，缺连续出生、读写和退场实例；§7 仅明载 v0.2.3.3；原配置的 SUBMAT 绝对路径与同版仓库矩阵不能证明历史字节一致，原编译/运行环境未证，[导出核查](experiments/sandbox/reverse-3to2/EXPORT-GATE-AND-ORIGIN-BOUND.md)、[配置锁定记录](docs/research/META-REFLECT-20261218-0352.md)。 | **随本次降级失效：不得当作 3→2 的实例接手或复现支撑。** 历史失败保留，无合法重启依据。 |
+| 3R-05 | Piedrafita [物料上界](experiments/sandbox/reverse-3to2/PIEDRAFITA-FEED-BUDGET-1611.md)排除库存独撑长窗，[扰动](experiments/sandbox/reverse-3to2/PIEDRAFiTA-FORWARD-AXIS.md)未排除逆向补池与固定底物传递；[撤除顺序](experiments/sandbox/reverse-3to2/PIEDRAFITA-ORDER-1601-RESULTS.md)、[有限粒子延伸](experiments/r0/mr_stochastic_20261211/RESULTS.md)仅给定参照及初态。 | **随本次降级失效：不得以恢复、周转或物料差推实例接手。** 排除库存独撑的已核结论保留，原账不重开。 |
+| 3R-06 | 12-11 独立 Brownian 短窗造边、持续删边与一次删边，[原实验](docs/research/network-dependent-persistence-20261211/REPORT.md)、[旧档周转核查](experiments/sandbox/reverse-3to2/S3-STOP-AND-RECOVERY-AUDIT.md)。 | **保留：有限窗周转工程参照。** 边反复退出和恢复未辨哪个新边实际催生下一代。 |
+| 3R-07 | [合成事件验收](experiments/sandbox/reverse-3to2/SYNTHETIC-HANDOFF-CHECK.md)用预置身份检查接手、反例与未知。 | **保留：观察工具检查。** 合成正例不是实际系统的接手。 |
+
+合计 7 组：局部功能参与 1、完整实例接手未证 1、背景 1、同接手／复现归因脱钩 2、有限窗工程参照 1、工具检查 1。**有独立的局部证据，完整 3→2 实例接手仍无已核支撑，建议该验证线暂停待 Rino。** 不补跑、不扩项、不追新证据；不处理 S2 待批项或 PR 合并。
 
 ## 理论线 · 智能的规模复杂性（SCALE-COMPLEXITY-0518，期末后再定投入）
 
