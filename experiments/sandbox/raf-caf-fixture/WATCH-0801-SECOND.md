@@ -1,9 +1,7 @@
-# S2 deterministic second run
+Frozen second fixture 7b1193f71677f00959d8835127c9cd5db76404a9; ran exact remote source in V8, no seed. A preceding runner invocation failed before loading code (missing commit ref), so it did not execute the model. Original first-batch FAIL stays archived 2af2867.
 
-Executed exact remote blob `undefined` in hosted V8 via `verifySpatial()`; no seed, new physics, or changes to the preserved first FAIL `2af2867`.
+- 2x2 candidates=256 legal=56 support-by-mode=0,16,16,24 exact-LDB=PASS conservation=PASS
+- 8x8 startup=1 X-to-Y=2 Y-to-X=12(reverse) inventory=PASS LDB=PASS
+- 32x32 startup=1 X-to-Y=2 Y-to-X=12(reverse) inventory=PASS LDB=PASS
 
-```text
-ReferenceError: verifySpatial is not defined
-```
-
-Deterministic finite geometry fixture with preinstalled X/Y orientations and shared F/W sites. The census is 256 fixture combinations, not independent trajectories; 8/32 check local wiring only. No bath, transport, molecular emergence, elapsed time, or formal validation. Next run should only ask a distinct question: whether shared supply supports sustained mutual production rather than a transient activation.
+8/32 each test one local spatial fixture with installed X/Y, no baths, transport or stochastic evolution.
