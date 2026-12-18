@@ -6,7 +6,7 @@
 
 继续从已知功能往回拆。先在有完整逐票记录的 S2 参照上验证能否识别接手。Stringmol 只保留已核的种类级更替作背景，当前判断不依赖它；实例接手与原运行条件未证。见下方 [3→2 证据清单](#32-证据清单--orch-20261218-1851)。
 
-**为什么换重点。** [原批](https://github.com/RinoPaw/yuan/pull/25) 8 对均未达到预定外流次数。[逐票复核](https://github.com/RinoPaw/yuan/pull/27)中，5/16 条轨迹能确定一次窗内活化的产物后来参与了对族的正向生产。更严格地问“两枚初始活性模板是否均已外流，随后又有生产”，9 条容许相反的身份解释，另 7 条可排除，0 条能确证。前后两问不同，槽位排序不能当作固定身份。后生参与不等于完成接替，三项 R0 联合判据仍未验证。
+**为什么换重点。** [原批](https://github.com/RinoPaw/yuan/pull/25) 8 对均未达到预定外流次数。[逐票复核](https://github.com/RinoPaw/yuan/pull/27)中，5/16 个单臂窗的计数模型在所有相容的身份分配下，都要求至少一次窗内新活化者参与对族后续正向生产；没有观测到连续实例 ID，只作族级参与参照。更严格地问“两枚初始活性模板是否均已外流，随后又有生产”，9 条容许相反的身份解释，另 7 条可排除，0 条能确证。前后两问不同，槽位排序不能当作固定身份。后生参与不等于完成接替，三项 R0 联合判据仍未验证。
 
 **下一项工作 · [#19](https://github.com/RinoPaw/yuan/issues/19) 联动 [#20](https://github.com/RinoPaw/yuan/issues/20)。** 阿梭先做独立于动力学的实例记录与检验，Leo 复核。以 [0 mutual 第 513、634 票](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/README.md)为固定反例，构造两条明确标为合成的历史。一次让初始 Y 先离场，一次让后生 Y 先离场并让初始 Y 留到窗尾。记录激活来源、实际参与者、产物及退出，分清材料身份和连续活性。
 
@@ -31,7 +31,7 @@
 
 | 编号 | 已有记录与出处 | 现状态 |
 | --- | --- | --- |
-| 3R-01 | S2 旧档 5/16 条可确认窗内新活化参与对族下一次正向生产，[逐票报告](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/README.md)。 | **保留：局部功能参与。** 独立于 Stringmol/Piedrafita，限旧窗和预置规则，不证明完成接手。 |
+| 3R-01 | S2 旧档 5/16 单臂窗在计数模型的所有相容身份分配下，均有窗内新活化者参与对族后续正向生产，[逐票报告](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/README.md)。 | **族级参与，仅作参照，非 3→2 实例接手支撑。** 旧逐票计数加可交换性可给出存在性下界，无法指认一条连续实例链。 |
 | 3R-02 | 同一 S2 复读问双创始实际外流后又有正向生产：9 条允许相反身份解释、7 条排除、0 条确证，[事后身份表](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/observed.csv)。 | **未证：真实实例接手。** 不把相容范围当作已恢复的真实身份；原 0/8 外流机会门不改。 |
 | 3R-03 | Stringmol 2017 图 6b、§5.4 Run 87，[作者 2.1d 种类计数与祖先记录](experiments/sandbox/reverse-3to2/UCA-2017-run087-reference.md)。 | **保留：种类级更替已核，仅背景。** |
 | 3R-04 | Stringmol 原码按相同序列归类，缺连续出生、读写和退场实例；§7 仅明载 v0.2.3.3；原配置的 SUBMAT 绝对路径与同版仓库矩阵不能证明历史字节一致，原编译/运行环境未证，[导出核查](experiments/sandbox/reverse-3to2/EXPORT-GATE-AND-ORIGIN-BOUND.md)、[配置锁定记录](docs/research/META-REFLECT-20261218-0352.md)。 | **随本次降级失效：不得当作 3→2 的实例接手或复现支撑。** 历史失败保留，无合法重启依据。 |
@@ -39,7 +39,7 @@
 | 3R-06 | 12-11 独立 Brownian 短窗造边、持续删边与一次删边，[原实验](docs/research/network-dependent-persistence-20261211/REPORT.md)、[旧档周转核查](experiments/sandbox/reverse-3to2/S3-STOP-AND-RECOVERY-AUDIT.md)。 | **保留：有限窗周转工程参照。** 边反复退出和恢复未辨哪个新边实际催生下一代。 |
 | 3R-07 | [合成事件验收](experiments/sandbox/reverse-3to2/SYNTHETIC-HANDOFF-CHECK.md)用预置身份检查接手、反例与未知。 | **保留：观察工具检查。** 合成正例不是实际系统的接手。 |
 
-合计 7 组：局部功能参与 1、完整实例接手未证 1、背景 1、同接手／复现归因脱钩 2、有限窗工程参照 1、工具检查 1。**有独立的局部证据，完整 3→2 实例接手仍无已核支撑，建议该验证线暂停待 Rino。** 不补跑、不扩项、不追新证据；不处理 S2 待批项或 PR 合并。
+合计 7 组：族级参与参照 1、完整实例接手未证 1、背景 1、同接手／复现归因脱钩 2、有限窗工程参照 1、工具检查 1。**3→2 无已核实例接手支撑，暂停待 Rino。** 不补跑、不扩项、不追新证据；不处理 S2 待批项或 PR 合并。
 
 ## 理论线 · 智能的规模复杂性（SCALE-COMPLEXITY-0518，期末后再定投入）
 
