@@ -1,6 +1,8 @@
 # 阿原探索实验
 
-[逆向主线](reverse-3to2/README.md)从已知功能出发。下面的 S1、S2 从局部相互作用出发，检验新结构能否促进后续生产。两类工作各自记录假设、对照与结果。进度见[路线总表](../../ROUTE_LEDGER.md)，实验记录见[工作区](../../WORKSPACE.md)。
+[当前工作见路线总表](../../ROUTE_LEDGER.md)。先用 [S2 旧票](https://github.com/RinoPaw/yuan/pull/27)检验后继接手的实例证据。[逆向参照](reverse-3to2/README.md)保留原设计，Stringmol 等待运行与实例导出条件。
+
+以下为首轮设计。[S1](https://github.com/RinoPaw/yuan/pull/21) 做了边界 F 交换，[封闭 S2](https://github.com/RinoPaw/yuan/pull/22) 使用隔离单元，[有限浴 S2](https://github.com/RinoPaw/yuan/pull/25) 是零维开发。尚未完成尺度与供给的交叉比较。[S3 纸面判断](reverse-3to2/S3-STOP-AND-RECOVERY-AUDIT.md)已完成。各批原判保留，运行权限见[工作区](../../WORKSPACE.md)。
 
 ## 尺度与供给
 
