@@ -8,9 +8,9 @@
 
 | 路线 | 已有证据与缺口 | 下一步如何取舍 |
 | --- | --- | --- |
-| **主线 · [#20](https://github.com/RinoPaw/yuan/issues/20) 自指参照** | [Stringmol 2017](experiments/sandbox/reverse-3to2/README.md) 的[源码和补件](docs/research/META-REFLECT-20261218-0352.md)已锁定版本和校验值。初始 C0/E0/G0 各 50，游离 P0 为 0，已撤销初始移除 P 的方案。尚未复现。 | 先核 2.1a 配置、矩阵和执行入口，在预定预算内试跑原版。能追到新表达器 E 读取记录、生成复制器 C，以及新 C 复制的记录被后继读取，且具备等量对照，才比较创始 E 撤除与对照。缺实例记录就标明缺口，不能按总数推定接替。 |
+| **主线 · [#20](https://github.com/RinoPaw/yuan/issues/20) 自指参照** | [Stringmol 2017](experiments/sandbox/reverse-3to2/README.md) 的[源码和补件](docs/research/META-REFLECT-20261218-0352.md)已锁定版本和校验值。初始 C0/E0/G0 各 50，游离 P0 为 0，已撤销初始移除 P 的方案。作者 Run 87 的初始种串计数对上；[限步隔离适配](https://github.com/RinoPaw/yuan/commit/016ae75ed04b1fc2f7e5aa55da6775626b9faf12)编译通过，唯一试次退出 134，无种群轨迹。 | 暂停原版试跑。仅在可核作者运行环境及矩阵出处，或找到明确适用且保持科学语义的上游修复后重启。先验证实例连续读写，再考虑创始 E 等量撤除；不按总数推定接替。 |
 | **自维持参照 · [代谢模型](experiments/r0/mr_reference_2010/RESULTS.md)** | 移除特定催化物后可恢复。八次各切断一条非降解反应，内部浓度均趋零。[有限粒子试验](experiments/r0/mr_stochastic_20261211/RESULTS.md)中末态活跃比例随规模和初态而变。 | 复用“移除现存物”和“切断生产”的区别。与[另一项网络切断试验](docs/research/network-dependent-persistence-20261211/REPORT.md)分开解释。预设网络不能证明起源。 |
-| **并行 · [#19](https://github.com/RinoPaw/yuan/issues/19) 原型与尺度** | [S1、S2](experiments/sandbox/README.md) 已有设计，未取得运行结论。 | S1 先核正逆率和守恒，区分加速与净生产。S2 先核两种构型能否自行组装，再看材料更替后能否持续互促。两者首轮均含 8×8 与 32×32、边界与分布式供给。 |
+| **并行 · [#19](https://github.com/RinoPaw/yuan/issues/19) 原型与尺度** | [S1](https://github.com/RinoPaw/yuan/issues/19#issuecomment-7824180615)：8×8/32×32 等暴露短测中 DRIVE 周转增加、净转化未增加，按原协议收口。[S2](https://github.com/RinoPaw/yuan/issues/19#issuecomment-7825697738)：空间守恒和局部细致平衡过，封闭库存持续性未过；两尺度都是不相连的局部单元重复铺设。 | 保留阴性，不延窗、不换种。S2 的 `net = W = active`（初始为零），且 `net ≤ F_initial`，因此封闭版长时平均净生产趋零，放大铺设不能解决。后续若另立开放供料/输运，先锁定真实输入输出账、边界与分布式供给、跨单元读出；新物理须 Rino 批准再跑。 |
 
 **待决事项**　[外层规则搜索](experiments/sandbox/SCALE-SEARCH-20261218-0345.md)仅交审，未获 Rino 批准不运行，禁用 R0 性质及其代理作奖励。S3 仅在 2026-12-31 18:00（北京时间）前提交纸面守恒判断。是否实现另行决定。
 
