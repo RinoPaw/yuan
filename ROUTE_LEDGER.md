@@ -94,3 +94,16 @@
 | [V3.2](experiments/r0/v32_p3/RESULTS.md) 与 [L-hidden A / E4](https://github.com/RinoPaw/yuan/issues/18) | V3.2 限定 P2 开发验证通过，P3 未显示稳定优势。A 可增加可用位点、阻断逆反应，未证生产闭合。#18 已结。 | 暂停回扫旧轨迹。出现连续生产和使用记录、合法对照及不同预测时另立项。 |
 
 [整体 P2 仍为 HOLD](experiments/r0/p1_capacity_p2/acceptance_20261216/P2_SIGNOFF_MATRIX.md)，G1/G2 未启动，尚未达到 P6。32 个正式种子冻结。已批准的探索可独立推进。
+
+## S2 活化占比判别线证据清单 · ORCH-20261219-0319
+
+以 0234 分辨率核算、0237 独立回读与曲线验收、0306 独立回读为边界。以下编号为证据组；所有读数只在原口径内使用。
+
+| 编号 | 已有记录与出处 | 现状态 |
+| --- | --- | --- |
+| SEL-01 | [旧协议与逐票档](https://github.com/RinoPaw/yuan/tree/e8d931eec6c1684e447eaebaaca8a2583f4df8d1/experiments/sandbox/s2-finite-bath)；数字据 0234、0237 独立回读及 0306 验收。32 槽／族、8 对开发窗、每臂每窗 1,024 票，统计单位为 8 对。3σ 最小可分辨差 X 3.469882 pp、Y 2.095203 pp，分别大于旧档同侧差绝对值 0.949860、1.506805 pp。2σ 分别为 2.313254、1.396802 pp，均高于分辨目标 1.136364 pp（四态效应量 3.409091 pp 的三分之一）；相对各自旧差，X 高于、Y 低于。两臂 SE 相加的保守 2σ 上界为 4.263909、3.914871 pp。 | **现有设计分辨率不够；不提交运行申请。** |
+| SEL-02 | [0237 同通量曲线](https://github.com/RinoPaw/yuan/blob/bdd837de96925bd3a8394e4df60a1f12fd6ffa38/experiments/sandbox/selectivity-curve-0237/README.md)：固定四态下 `J_overall(c)=3c/34`，`J_sel(a)=3/(27+7/a)`（上确界 `1/9`）。有限非平凡匹配当且仅当 `1<c<34/27`，`a*=7c/(34−27c)`。整体臂占比 `1/2`、选择性臂 `(4+3c)/14`，差 `3(c−1)/14` 严格递增，上确界 `1/18` 仅在 `a*→∞` 的端点极限，那里没有有限生成矩阵。 | **共同净流下的区分限该图、该口径；不外推 S2。** |
+| SEL-03 | [0221 固定网格失败档](https://github.com/RinoPaw/yuan/blob/cf2a3233855874f77ccc18ccaf8fb41f7be56456/experiments/sandbox/selectivity-control-0221/README.md)只检 `c∈{1,2,3}`、无非平凡匹配；[0237](https://github.com/RinoPaw/yuan/blob/bdd837de96925bd3a8394e4df60a1f12fd6ffa38/experiments/sandbox/selectivity-curve-0237/README.md)补明连续内点可分。 | **保留三点阴性，修正外推范围。** 不写「判别量失效」或「已证有效」。 |
+| SEL-04 | [0111 四态稳态读数](https://github.com/RinoPaw/yuan/blob/adfe867c0bec412239f97c872f1e47aac1fa8013/experiments/sandbox/dual-channel/RESULTS-0111.md#L23-L25)与 [S2 旧档有限窗](https://github.com/RinoPaw/yuan/blob/e8d931eec6c1684e447eaebaaca8a2583f4df8d1/experiments/sandbox/s2-finite-bath/PROTOCOL.md#L6-L10)无可核的时钟换算与载体状态映射。 | **跨口径不可比；只作量级比较。** |
+
+**撤销项：** 带活化占比观测与匹配整体加速对照的判别运行申请。**复活条件：** 须 Rino 在待批区明示；高功效重设计涉及新种子或新窗口，须另行明批。
