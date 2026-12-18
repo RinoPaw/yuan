@@ -80,4 +80,63 @@ function verifySpatial() {
   }
   return out;
 }
-if(typeof console!=="undefined")for(const line of verifySpatial())console.log(line);
+function runPersistence() {
+  // WATCH-0821: frozen closed-stock development trajectory; no bath or motion.
+  // Same 2x2 geometry/rates, tiled at four-site pitch within 8/32. Eight
+  // 16-ticket-per-site blocks. Coupling 2 vs 0, both X basal=1, same initial
+  // x/y/F/F, common separate proposal and acceptance xorshift32 dev words.
+  // Uniform native toy pair selection and max rate 12 null-ticket clock.
+  // Report block Y births/deaths, net conversions, joint occupancy. Evidence
+  // sought: Y birth after prior decay in both late blocks (7/8), coupling-on
+  // at both scales, no births off. This only means reversible late turnover.
+  // Stop immediately at conservation error; otherwise never expand horizon.
+  const logs=[];
+  for(const n of [8,32])for(const coupling of [0,2]){
+    let x=0x53320821,y=0x0821ca7a;
+    const next=(s)=>{s^=s<<13;s^=s>>>17;s^=s<<5;return s>>>0;};
+    let b=Array(n*n).fill(".");
+    for(let i=0;i<n;i+=4)for(let j=0;j<n;j+=4){
+      const k=i*n+j;b[k]="x";b[k+1]="y";b[k+n]="F";b[k+n+1]="F";
+    }
+    const start=b.filter(a=>a==="F").length;
+    let births=0,deaths=0,net=0;
+    const decay=new Set(), stats=[];
+    const dirs=[[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1]];
+    for(let block=0;block<8;block++){
+      let joint=0,renew=0,tb=0,td=0;
+      for(let step=0;step<16*n*n;step++){
+        x=next(x); // index is decoded from high uniform bits
+        const k=x>>>(n===8?26:22);
+        const d=dirs[(x>>>12)&7],u=k%n+d[1],v=Math.floor(k/n)+d[0];
+        y=next(y);
+        if(u<0||u>=n||v<0||v>=n)continue;
+        const j=v*n+u,a=b[k],f=b[j];
+        if(!"xXyY".includes(a))continue;
+        const forward=a===a.toLowerCase();
+        if(f!==(forward?"F":"W"))continue;
+        let c=0;
+        const partner=a.toLowerCase()==="x"?"Y":"X";
+        for(const [dr,dc] of dirs){
+          const rr=Math.floor(k/n)+dr,cc=k%n+dc,t=rr*n+cc;
+          if(rr>=0&&rr<n&&cc>=0&&cc<n&&t!==j&&b[t]===partner)c=1;
+        }
+        const amp=Number(a.toLowerCase()==="x")+coupling*c;
+        if(y/4294967296>=amp*(forward?1:4)/12)continue;
+        b[k]=forward?a.toUpperCase():a.toLowerCase();b[j]=forward?"W":"F";
+        net+=forward?1:-1;
+        if(a==="y"){births++;tb++;if(decay.has(k))renew++;}
+        if(a==="Y"){deaths++;td++;decay.add(k);}
+        if(net<0||net>start)throw Error("closed ledger bound");
+      }
+      const w=b.filter(a=>a==="W").length,f=b.filter(a=>a==="F").length;
+      const active=b.filter(a=>a==="X"||a==="Y").length;
+      if(w!==net||active!==net||f+w!==start)throw Error("closed ledger");
+      for(let i=0;i<n;i+=4)for(let j=0;j<n;j+=4){const k=i*n+j;if(b[k]==="X"&&b[k+1]==="Y")joint++;}
+      stats.push([tb,td,renew,joint,net]);
+    }
+    if(!coupling&&births)throw Error("uncoupled Y birth");
+    logs.push(JSON.stringify({n,coupling,births,deaths,net,stats}));
+  }
+  return logs;
+}
+if(typeof console!=="undefined")for(const line of (globalThis.process?.argv?.includes("--persistence")?runPersistence():verifySpatial()))console.log(line);
