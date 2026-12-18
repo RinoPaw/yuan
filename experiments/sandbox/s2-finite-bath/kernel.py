@@ -145,7 +145,7 @@ def guard_test():
 def pilot(i,name,trace):
     seed="S2-dev-1445:"+str(i)
     rng=random.Random(int.from_bytes(hashlib.sha256(seed.encode()).digest(),"big"))
-    n,b,g=32,86016,6800; arm=ARMS[name]; s=start=(1,1,24,1,1,5100)
+    n,b,g=32,86016,6800; arm=ARMS[name]; s=start=(24,24,24,1,1,5100)
     ledger=[[0]*4 for _ in (0,1)]; fuel=[0,0]; proposals=Counter(); opp=Counter(); verdicts=Counter()
     before_proposals=Counter(); before_opp=Counter(); crossing_ticket=None
     digest=hashlib.sha256(); end=None
