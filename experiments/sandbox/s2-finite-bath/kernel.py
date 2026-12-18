@@ -108,6 +108,29 @@ def classify(s,start,led,breach=False):
     return "achieved" if all(led[i][3]>=20 and led[i][2]<=2 and led[i][0]-led[i][1]>=18
                              and s[i]==start[i] for i in (0,1)) else "unmet"
 def cut(s): return s[3]>21 or s[4]>21 or abs(s[5]-5100)>136
+def record_ticket(k, sign, decision, crossing, proposals, before_proposals,
+                  eligible, before_eligible, ledger, fuel):
+    """Keep the boundary-crossing transition in the material ledger, never in the risk set."""
+    label=NAMES[k] if k>=0 else "null"
+    proposals[label]+=1
+    signed=label+("+" if sign==1 else "-") if sign else None
+    if signed:
+        eligible[signed]+=1
+    if not crossing:
+        before_proposals[label]+=1
+        if signed:
+            before_eligible[signed]+=1
+    if decision=="accepted":
+        if k<2: ledger[k][int(sign<0)]+=1
+        elif k<4: ledger[k-2][3 if sign==1 else 2]+=1
+        else: fuel[int(sign<0)]+=1
+    return {"key":label,"signed_key":signed,"decision":decision} if crossing else None
+
+def opportunity_eligible(row):
+    q=row["eligible_before_exit_by_signed_key"]
+    # Actual fuel supply is deterministic on a legal signed fuel-in ticket in this kernel.
+    return min(q.get("X:out+",0),q.get("Y:out+",0))>=20 and q.get("fuel:in+",0)>0
+
 def guard_test():
     base=(1,1,24,1,1,5100)
     for seq,expected in [([1]*20+[-1,1],False),([1]*21+[-1],True)]:
@@ -124,24 +147,23 @@ def pilot(i,name,trace):
     rng=random.Random(int.from_bytes(hashlib.sha256(seed.encode()).digest(),"big"))
     n,b,g=32,86016,6800; arm=ARMS[name]; s=start=(1,1,24,1,1,5100)
     ledger=[[0]*4 for _ in (0,1)]; fuel=[0,0]; proposals=Counter(); opp=Counter(); verdicts=Counter()
+    before_proposals=Counter(); before_opp=Counter(); crossing_ticket=None
     digest=hashlib.sha256(); end=None
     for tick in range(1,1025):
         k=key(rng.randrange(30*CLOCK),n); a=rng.randrange(n)
         idx=rng.randrange(n if k<2 else b if k<4 else g)
         c=rng.randrange(n); sel=rng.randrange(80)
         t,d,v=transition(s,k,a,idx,c,sel,arm);label=NAMES[k] if k>=0 else "null"
-        proposals[label]+=1;verdicts[v]+=1
-        if d: opp[label+("+" if d==1 else "-")]+=1
-        if v=="accepted":
-            if k<2:ledger[k][int(d<0)]+=1
-            elif k<4:ledger[k-2][3 if d==1 else 2]+=1
-            else:fuel[int(d<0)]+=1
+        verdicts[v]+=1
+        hit=cut(t)
+        crossing_ticket=record_ticket(k,d,v,hit,proposals,before_proposals,opp,before_opp,ledger,fuel)
+        if crossing_ticket is not None: crossing_ticket["tick"]=tick
         for j,z in enumerate(ledger):
             J=z[0]-z[1]
             claim(t[j]-start[j]==J+z[2]-z[3] and t[j+3]-start[j+3]==z[3]-z[2],"four ledgers")
         J=sum(z[0]-z[1] for z in ledger); vfuel=fuel[0]-fuel[1]
         claim(t[2]-start[2]==vfuel-J and t[5]-start[5]==-vfuel and sum(t)==sum(start),"fuel/total")
-        if cut(t): end="capacity-censor"
+        if hit: end="capacity-censor"
         elif tick==1024:end="full-window"
         ticket=[i,name,tick,k,a,idx,c,sel,label,d,v,s,t,ledger,fuel,end]
         raw=json.dumps(ticket,separators=(",",":")).encode()
@@ -152,15 +174,16 @@ def pilot(i,name,trace):
     return {"pair":i,"arm":name,"ticks":tick,"exit":end,"end":s,"disposition":classify(s,start,ledger,end!="full-window"),
             "four_counts_order_Iplus_Iminus_R_L":ledger,"fuel_in_out":fuel,
             "key_proposals":dict(proposals),"eligible_by_signed_key":dict(opp),"decisions":dict(verdicts),
+            "key_proposals_before_exit":dict(before_proposals),
+            "eligible_before_exit_by_signed_key":dict(before_opp),
+            "tickets_before_exit":sum(before_proposals.values()),"crossing_ticket":crossing_ticket,
             "trace_sha256":digest.hexdigest()}
 
 def main():
     guard_test(); tests=exact()
     trace="--trace" in sys.argv
     rows=[pilot(i,a,trace) for i in range(8) for a in ARMS]
-    pairs=[i for i in range(8) if all(
-        min(*(z["eligible_by_signed_key"].get(n+"+",0) for n in ("X:out","Y:out")))>=20 and
-        z["fuel_in_out"][0]>0 for z in rows if z["pair"]==i)]
+    pairs=[i for i in range(8) if all(opportunity_eligible(z) for z in rows if z["pair"]==i)]
     if not trace:
         print(json.dumps({"mode":"engineering-only","exact":tests,"calibration_pairs_meeting_exposure_gate":pairs,
                           "efficacy_decision":"eligible-for-separate-preregistration" if pairs else "NO-GO",
