@@ -1,0 +1,21 @@
+healthy rows=6 status=COMPLETE
+kill=before exit=-9 recovered=2 equals_healthy_prefix=True status=INCOMPLETE@3
+kill=half exit=-9 recovered=2 equals_healthy_prefix=True status=INCOMPLETE@3
+kill=full_uncommitted exit=-9 recovered=2 equals_healthy_prefix=True status=INCOMPLETE@3
+kill=after_commit exit=-9 recovered=3 equals_healthy_prefix=True status=INCOMPLETE@4
+kill=after_final_commit exit=-9 recovered=6 equals_healthy_prefix=True status=COMPLETE
+read_control=malformed status=INCOMPLETE@3
+read_control=wrong_key status=INCOMPLETE@3
+read_control=gap status=INCOMPLETE@3
+read_control=no_primary_horizon status=INCOMPLETE@unknown-end
+return=complete_active classification=OBSERVED_ACTIVE_ACROSS_BATH
+return=deactivate_then_reactivate classification=OBSERVED_INTERRUPTED
+return=material_and_endpoints_only classification=UNKNOWN
+return=missing_step classification=UNKNOWN
+return=snapshots classification=UNKNOWN
+return=wrong_material classification=UNKNOWN
+return=duplicate classification=UNKNOWN
+return=inconsistent classification=UNKNOWN
+return=inconsistent_return classification=UNKNOWN
+native_observer same_material=True old_local_spell=CLOSED return_active_spell=UNKNOWN
+PASS synthetic_only=True kernel_imported=False model_seeds=0 model_tickets=0
