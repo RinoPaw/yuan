@@ -1,0 +1,116 @@
+{
+  "approval": "APPROVE-20261219-2311",
+  "closed": 3893,
+  "cohorts": {
+    "X": {
+      "bath_proxy_S_minus_G": {
+        "SE": 1.7365873462111627,
+        "half3": 5.209762038633488,
+        "hi3": 8.039752811285606,
+        "lo3": -2.3797712659813697,
+        "mean": 2.8299907726521183,
+        "n": 386
+      },
+      "censored_arms": 0,
+      "eligible": false,
+      "gates": {
+        "bath_proxy_match": false,
+        "complete_exposure": true,
+        "complete_identity": true,
+        "net_flow_match": false,
+        "precision": true,
+        "separated": false
+      },
+      "internal_net_events_S_minus_G": {
+        "SE": 0.26965796574761897,
+        "half3": 0.8089738972428568,
+        "hi3": 2.6069013583827534,
+        "lo3": 0.9889535638970395,
+        "mean": 1.7979274611398963,
+        "n": 386
+      },
+      "occ_S_minus_G_pp": {
+        "SE": 0.14631547818651988,
+        "half3": 0.4389464345595596,
+        "hi3": 0.41824033686283035,
+        "lo3": -0.4596525322562889,
+        "mean": -0.020706097696729275,
+        "n": 386
+      }
+    },
+    "Y": {
+      "bath_proxy_S_minus_G": {
+        "SE": 2.8252207450628006,
+        "half3": 8.475662235188402,
+        "hi3": 9.369401430677845,
+        "lo3": -7.5819230396989585,
+        "mean": 0.8937391954894434,
+        "n": 141
+      },
+      "censored_arms": 0,
+      "eligible": false,
+      "gates": {
+        "bath_proxy_match": false,
+        "complete_exposure": true,
+        "complete_identity": true,
+        "net_flow_match": false,
+        "precision": false,
+        "separated": true
+      },
+      "internal_net_events_S_minus_G": {
+        "SE": 0.41330283276394664,
+        "half3": 1.23990849829184,
+        "hi3": 2.892390767795386,
+        "lo3": 0.41257377121170613,
+        "mean": 1.6524822695035462,
+        "n": 141
+      },
+      "occ_S_minus_G_pp": {
+        "SE": 0.21816759078272638,
+        "half3": 0.6545027723481791,
+        "hi3": 2.9167427019802714,
+        "lo3": 1.6077371572839132,
+        "mean": 2.2622399296320923,
+        "n": 141
+      }
+    }
+  },
+  "cut": 0,
+  "fault_checks_passed": 6,
+  "files": {
+    "faults.json": "48cb82f54bb583cb7df10980d82c85c17fbe7d8956f3ddd9b73b7d89099e6660",
+    "manifest.json": "fb75baaa9812447c6590e4217ba22e5bd4f87f6127dda4fdbc57ad93c6d79cb6",
+    "traces.zip": "7a77aeab76b0b357333dcbe73af7669f5e60e6a0908de16bf55b891d32e4551e",
+    "windows.json": "d01a946e865555327f0e6901b1e596061328b4cd7c57de024809f2f18efb19b5"
+  },
+  "formal_seeds_used": 0,
+  "full": 772,
+  "identity_actions": {
+    "activate": 4219,
+    "clock-hold": 99921,
+    "clock-null": 46076,
+    "export": 3764,
+    "fuel_exchange": 66920,
+    "illegal": 564774,
+    "legal-rejected": 4724,
+    "return": 1,
+    "reverse": 129
+  },
+  "identity_complete": 772,
+  "identity_readers": {
+    "0:initial:-1": 28,
+    "0:initial:1": 1385,
+    "0:window_activation:-1": 48,
+    "0:window_activation:1": 1219,
+    "1:initial:-1": 9,
+    "1:initial:1": 528,
+    "1:window_activation:-1": 44,
+    "1:window_activation:1": 1087
+  },
+  "issued": 5763,
+  "on_off_byte_draw_cut_checked": 772,
+  "pairs": 386,
+  "selectivity": "NO_GO_AT_THIS_DESIGN",
+  "tickets": 790528,
+  "windows": 772
+}
