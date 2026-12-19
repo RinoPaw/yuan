@@ -1,0 +1,16 @@
+horizon=8 bath_events=4 return=OBSERVED_ACTIVE_ACROSS_BATH local_spell=UNKNOWN
+horizon=8 bath_events=4 return=OBSERVED_INTERRUPTED local_spell=UNKNOWN
+main rows=8 end=full-window wire_sha256=04f5ed5870f974cc2926c7202c152fac5062ddb38164b873d98ebdd073c05a7c bytes/order/values/proposals/cut=identical
+fault=before@3 first_incomplete=3 visible_event_ids=[1] main_end=8 policy=A
+fault=first-event@3 first_incomplete=3 visible_event_ids=[1] main_end=8 policy=A
+fault=precommit@3 first_incomplete=3 visible_event_ids=[1] main_end=8 policy=A
+horizon=50 bath_events=4 return=OBSERVED_ACTIVE_ACROSS_BATH local_spell=UNKNOWN
+horizon=50 bath_events=4 return=OBSERVED_INTERRUPTED local_spell=UNKNOWN
+main rows=46 end=capacity-censor wire_sha256=c85573b3b0d299b25de9cf313489ffa18ac49408fc493b4d73de0d819dc5b255 bytes/order/values/proposals/cut=identical
+fault=before@3 first_incomplete=3 visible_event_ids=[1] main_end=46 policy=A
+fault=first-event@3 first_incomplete=3 visible_event_ids=[1] main_end=46 policy=A
+fault=precommit@3 first_incomplete=3 visible_event_ids=[1] main_end=46 policy=A
+unknown_controls=11 wrong_upgrades=0 real_return=UNKNOWN native_bath_source=absent
+PASS synthetic_only kernel_runs=0 model_seeds=0 machine_power_loss=untested
+SCRIPT_EXIT=0
+temp_removed=True
