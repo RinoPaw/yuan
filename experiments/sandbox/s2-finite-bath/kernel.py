@@ -142,9 +142,10 @@ def guard_test():
     claim(classify(base,base,[[19,0,1,20]]*2)=="achieved","legal nonzero return")
     claim(classify(base,base,[[18,0,3,21]]*2)=="unmet","return cap")
     claim(classify(base,base,[[19,0,1,20]]*2,True)=="censored","censor precedence")
-def pilot(i,name,trace):
-    seed="S2-dev-1445:"+str(i)
-    rng=random.Random(int.from_bytes(hashlib.sha256(seed.encode()).digest(),"big"))
+def pilot(i,name,trace,*,seed_text=None,make_rng=random.Random,gate=None,wire=None,side=None):
+    # Default protocol, original seed and draw order unchanged. Observer sees bytes only.
+    seed="S2-dev-1445:"+str(i) if seed_text is None else seed_text
+    rng=make_rng(int.from_bytes(hashlib.sha256(seed.encode()).digest(),"big"))
     n,b,g=32,86016,6800; arm=ARMS[name]; s=start=(1,1,24,1,1,5100)
     ledger=[[0]*4 for _ in (0,1)]; fuel=[0,0]; proposals=Counter(); opp=Counter(); verdicts=Counter()
     before_proposals=Counter(); before_opp=Counter(); crossing_ticket=None
@@ -153,7 +154,8 @@ def pilot(i,name,trace):
         k=key(rng.randrange(30*CLOCK),n); a=rng.randrange(n)
         idx=rng.randrange(n if k<2 else b if k<4 else g)
         c=rng.randrange(n); sel=rng.randrange(80)
-        t,d,v=transition(s,k,a,idx,c,sel,arm);label=NAMES[k] if k>=0 else "null"
+        t,d,v=transition(s,k,a,idx,c,sel,arm) if gate is None or gate() else (s,0,"clock-hold")
+        label=NAMES[k] if k>=0 else "null"
         verdicts[v]+=1
         hit=cut(t)
         crossing_ticket=record_ticket(k,d,v,hit,proposals,before_proposals,opp,before_opp,ledger,fuel)
@@ -169,6 +171,8 @@ def pilot(i,name,trace):
         raw=json.dumps(ticket,separators=(",",":")).encode()
         digest.update(raw+b"\n")
         if trace: print(raw.decode())
+        if wire is not None: wire(raw)
+        if side is not None: side(raw)  # independently fail-closed recorder; no model references
         s=t
         if end: break
     return {"pair":i,"arm":name,"ticks":tick,"exit":end,"end":s,"disposition":classify(s,start,ledger,end!="full-window"),
