@@ -2,6 +2,7 @@
 import argparse,hashlib,json,math,random,sqlite3,statistics,sys,zipfile,os
 from pathlib import Path
 from collections import Counter
+from contextlib import closing
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"s2-finite-bath"))
 import kernel as k
 from identity import Side,open_sink
@@ -35,16 +36,23 @@ def batch(out):
     wins=[];faultlog=[];manifest=[]
     k.guard_test()
     with zipfile.ZipFile(out/"traces.zip","x",compression=zipfile.ZIP_DEFLATED,compresslevel=4) as traces:
-        db=open_sink(out/"notes.sqlite")
+        try: db=open_sink(out/"notes.sqlite"); backend_error=None
+        except (OSError,sqlite3.Error) as e: db=None;backend_error=str(e)
         for i in range(386):
             for arm in ("mutual","weak"):
                 off,od,oc,orr=native(i,arm); sid=Side(db,i,arm)
+                if backend_error is not None: sid.failed={"from_tick":1,"status":"INCOMPLETE","error":backend_error}
                 rows,dr,cl,r=native(i,arm,sid)
                 assert rows==off and dr==od and cl==oc and r==orr
                 prefix=f"{i:03}/{arm}";raw=b"".join(x+b"\n" for x in rows)
                 traces.writestr(prefix+".jsonl",raw)
-                with sqlite3.connect(out/"notes.sqlite") as check:
-                    ns=[x[0].encode() for x in check.execute("SELECT data FROM notes WHERE run=? ORDER BY tick",(sid.key,))]
+                ns=[]
+                if backend_error is None:
+                    try:
+                        with closing(sqlite3.connect(out/"notes.sqlite")) as check:
+                            ns=[x[0].encode() for x in check.execute("SELECT data FROM notes WHERE run=? ORDER BY tick",(sid.key,))]
+                    except (OSError,sqlite3.Error) as e:
+                        backend_error=str(e);sid.failed={"from_tick":1,"status":"INCOMPLETE","error":backend_error};ns=[]
                 assert len(ns)==(sid.failed["from_tick"]-1 if sid.failed else len(rows))
                 notes=b"".join(x+b"\n" for x in ns);traces.writestr(prefix+".side.jsonl",notes)
                 manifest.append({"path":prefix,"old_sha256":H(raw),"side_sha256":H(notes),"draw_sha256":H(json.dumps([dr,cl],separators=(",",":")).encode()),"side_status":sid.failed or "COMPLETE"})
@@ -63,18 +71,25 @@ def batch(out):
                   "issued":len(sid.id.issued),"closed":len(sid.id.closed),"actions":sid.id.actions,
                   "readers":{"%d:%s:%d"%t:a for t,a in sid.id.readers.items()},"last":r["end"]})
                 # Per-run data is archived; discard DB copy to bound its high-water mark.
-                db.execute("DELETE FROM notes WHERE run=?",(sid.key,))
-                if i==0:
+                if backend_error is None:
+                    try: db.execute("DELETE FROM notes WHERE run=?",(sid.key,))
+                    except (OSError,sqlite3.Error) as e: backend_error=str(e)
+                if i==0 and backend_error is None and not sid.failed:
                     for fail in ("before","half","flush"):
                         si=Side(db,i,arm,fail);rr,dd,cc,report=native(i,arm,si)
                         assert rr==off and dd==od and cc==oc and report==orr and si.failed["from_tick"]==3
-                        with sqlite3.connect(out/"notes.sqlite") as reader:
+                        with closing(sqlite3.connect(out/"notes.sqlite")) as reader:
                             rec=reader.execute("SELECT tick,data FROM notes WHERE run=? ORDER BY tick",(si.key,)).fetchall()
                         assert [a for a,_ in rec]==[1,2] and [b.encode() for _,b in rec]==ns[:2]
                         faultlog.append([arm,fail,si.failed,len(rr),len(dd),[1,2]])
                         db.execute("DELETE FROM notes WHERE run=?",(si.key,))
-        db.close()
-    (out/"notes.sqlite").unlink()
+        if db is not None:
+            try: db.close()
+            except sqlite3.Error: pass
+    # These files belong exclusively to this run; published archive is independent.
+    for name in ("notes.sqlite","notes.sqlite-shm","notes.sqlite-wal"):
+        try:(out/name).unlink(missing_ok=True)
+        except OSError:pass
     for nm,val in [("windows.json",wins),("manifest.json",manifest),("faults.json",faultlog)]:
         (out/nm).write_text(json.dumps(val,sort_keys=True,separators=(",",":"))+"\n")
     cohorts={}
@@ -89,7 +104,8 @@ def batch(out):
         cohorts["XY"[f]]={"occ_S_minus_G_pp":ag,"internal_net_events_S_minus_G":flow,"bath_proxy_S_minus_G":bath,
                            "censored_arms":cut,"gates":gates,"eligible":all(gates.values())}
     ac=Counter();rd=Counter()
-    for w in wins:ac.update(w["actions"]);rd.update(w["readers"])
+    for w in wins:
+        if w["side"]=="COMPLETE": ac.update(w["actions"]);rd.update(w["readers"])
     res={"approval":"APPROVE-20261219-2311","cohorts":cohorts,"windows":len(wins),"pairs":len(wins)//2,"tickets":sum(w["ticks"] for w in wins),
          "cut":sum(w["exit"]!="full-window" for w in wins),"full":sum(w["exit"]=="full-window" for w in wins),
          "identity_complete":sum(w["side"]=="COMPLETE" for w in wins),"identity_actions":ac,"identity_readers":rd,
