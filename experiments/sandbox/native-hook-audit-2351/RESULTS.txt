@@ -1,0 +1,5 @@
+ON_OFF full-window rows 8 raw/order/values/proposals/cut=equal sha256 9acdf00c61feb01367e1e5774b1b2802476e0afd6abfed35e4cd9d3540ae5a58
+ON_OFF capacity-censor rows 46 raw/order/values/proposals/cut=equal sha256 5a4b03b5e5a1bf86b4f502b0b80f6bd3f4c033719f4937aca20118a20877c08b
+VERDICTS continuous=ACTIVE_ACROSS_COVERED_RESIDENCE off_on=INTERRUPTED controls=10/10_UNKNOWN
+A_FAILURE comparisons=12/12 primary_equal; note_decode/data_queue/fence_store: side_only
+NATIVE not_connected return=UNKNOWN whole_machine_power_loss=UNTESTED formal_seeds=0
