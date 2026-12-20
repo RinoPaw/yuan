@@ -1,6 +1,6 @@
 # 阿原探索实验
 
-[当前工作见路线总表](../../ROUTE_LEDGER.md)。先用 [S2 旧票](https://github.com/RinoPaw/yuan/pull/27)检验后继接手的实例证据。[逆向参照](reverse-3to2/README.md)保留原设计，Stringmol 等待运行与实例导出条件。
+[当前工作见路线总表](../../ROUTE_LEDGER.md)。先检验新写入的状态能否恢复后续操作能力，分别报告改写次数和功能变化。[数字区室旧批](digital-compartments-1601/RESULTS.md)维持原判。[S2 旧票](https://github.com/RinoPaw/yuan/pull/27)已复核，[逆向参照](reverse-3to2/README.md)暂停待 Rino。
 
 以下为首轮设计。[S1](https://github.com/RinoPaw/yuan/pull/21) 做了边界 F 交换，[封闭 S2](https://github.com/RinoPaw/yuan/pull/22) 使用隔离单元，[有限浴 S2](https://github.com/RinoPaw/yuan/pull/25) 是零维开发。尚未完成尺度与供给的交叉比较。[S3 纸面判断](reverse-3to2/S3-STOP-AND-RECOVERY-AUDIT.md)已完成。各批原判保留，运行权限见[工作区](../../WORKSPACE.md)。
 
