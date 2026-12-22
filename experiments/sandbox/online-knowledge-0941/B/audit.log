@@ -1,0 +1,13 @@
+low fixed10 net_diff=6.59062500 W/L/T=22/10/0 ruin=0/15 probe_gain=0.31756250
+low fixed20 net_diff=8.85000000 W/L/T=24/8/0 ruin=0/18 probe_gain=0.38337500
+low fixed30 net_diff=12.50468750 W/L/T=24/8/0 ruin=0/22 probe_gain=0.51431250
+low risk_only net_diff=-1.79375000 W/L/T=17/15/0 ruin=0/0 probe_gain=-0.00668750
+low placebo net_diff=4.24687500 W/L/T=21/11/0 ruin=0/0 probe_gain=0.10850000
+low exploit net_diff=-0.54375000 W/L/T=16/16/0 ruin=0/0 probe_gain=0.10850000
+high fixed10 net_diff=-1.94375000 W/L/T=15/17/0 ruin=0/2 probe_gain=0.01418750
+high fixed20 net_diff=5.75000000 W/L/T=20/12/0 ruin=0/9 probe_gain=0.14825000
+high fixed30 net_diff=10.60312500 W/L/T=16/4/12 ruin=0/15 probe_gain=0.29831250
+high risk_only net_diff=-0.47656250 W/L/T=17/15/0 ruin=0/0 probe_gain=-0.02943750
+high placebo net_diff=7.23593750 W/L/T=23/9/0 ruin=0/0 probe_gain=0.10987500
+high exploit net_diff=2.58750000 W/L/T=18/14/0 ruin=0/0 probe_gain=0.10987500
+AUDIT PASS all 448 paired-arm endpoints, costs, probe count and absorbing convention

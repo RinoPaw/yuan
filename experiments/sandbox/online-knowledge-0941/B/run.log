@@ -1,0 +1,160 @@
+SELF_CHECK PASS terminal freeze, risk gate, cap, belief, probe penalty
+{
+  "arms": {
+    "high": {
+      "combined": {
+        "death": 0,
+        "direct_cost": 4.4375,
+        "n_explore": 17.75,
+        "net": 26.58750000000004,
+        "opportunity_cost": 5.455,
+        "regret": 0.350125,
+        "shadow_regret": 0.4041875
+      },
+      "exploit": {
+        "death": 0,
+        "direct_cost": 0.0,
+        "n_explore": 0,
+        "net": 23.99999999999993,
+        "opportunity_cost": 0.0,
+        "regret": 0.46,
+        "shadow_regret": 0.46
+      },
+      "fixed10": {
+        "death": 2,
+        "direct_cost": 2.8125,
+        "n_explore": 11.25,
+        "net": 28.531249999999986,
+        "opportunity_cost": 2.7806249999999992,
+        "regret": 0.3643125,
+        "shadow_regret": 0.4408125
+      },
+      "fixed20": {
+        "death": 9,
+        "direct_cost": 3.8125,
+        "n_explore": 15.25,
+        "net": 20.837500000000006,
+        "opportunity_cost": 4.498125,
+        "regret": 0.49837499999999996,
+        "shadow_regret": 0.5630625
+      },
+      "fixed30": {
+        "death": 15,
+        "direct_cost": 3.484375,
+        "n_explore": 13.9375,
+        "net": 15.984375000000036,
+        "opportunity_cost": 2.6731249999999993,
+        "regret": 0.6484375,
+        "shadow_regret": 0.6748124999999999
+      },
+      "placebo": {
+        "death": 0,
+        "direct_cost": 4.4609375,
+        "n_explore": 17.84375,
+        "net": 19.3515625,
+        "opportunity_cost": 0.8049999999999983,
+        "regret": 0.46,
+        "shadow_regret": 0.46
+      },
+      "risk_only": {
+        "death": 0,
+        "direct_cost": 4.4296875,
+        "n_explore": 17.71875,
+        "net": 27.06406250000001,
+        "opportunity_cost": 5.713749999999999,
+        "regret": 0.3206875,
+        "shadow_regret": 0.3953125
+      }
+    },
+    "low": {
+      "combined": {
+        "death": 0,
+        "direct_cost": 4.21875,
+        "n_explore": 16.875,
+        "net": 23.45625000000001,
+        "opportunity_cost": 5.318125,
+        "regret": 0.3515,
+        "shadow_regret": 0.41275
+      },
+      "exploit": {
+        "death": 0,
+        "direct_cost": 0.0,
+        "n_explore": 0,
+        "net": 23.999999999999943,
+        "opportunity_cost": 0.0,
+        "regret": 0.46,
+        "shadow_regret": 0.46
+      },
+      "fixed10": {
+        "death": 15,
+        "direct_cost": 1.671875,
+        "n_explore": 6.6875,
+        "net": 16.865624999999994,
+        "opportunity_cost": 1.5224999999999997,
+        "regret": 0.6690625,
+        "shadow_regret": 0.7364375
+      },
+      "fixed20": {
+        "death": 18,
+        "direct_cost": 2.4375,
+        "n_explore": 9.75,
+        "net": 14.606250000000003,
+        "opportunity_cost": 2.2693749999999997,
+        "regret": 0.734875,
+        "shadow_regret": 0.7846875
+      },
+      "fixed30": {
+        "death": 22,
+        "direct_cost": 1.8671875,
+        "n_explore": 7.46875,
+        "net": 10.95156250000002,
+        "opportunity_cost": 0.6293749999999998,
+        "regret": 0.8658125,
+        "shadow_regret": 0.8871874999999999
+      },
+      "placebo": {
+        "death": 0,
+        "direct_cost": 4.390625,
+        "n_explore": 17.5625,
+        "net": 19.209374999999987,
+        "opportunity_cost": 1.4687499999999982,
+        "regret": 0.46,
+        "shadow_regret": 0.46
+      },
+      "risk_only": {
+        "death": 0,
+        "direct_cost": 4.21875,
+        "n_explore": 16.875,
+        "net": 25.25,
+        "opportunity_cost": 4.556874999999999,
+        "regret": 0.3448125,
+        "shadow_regret": 0.423875
+      }
+    }
+  },
+  "high_probe_placebo_improvement": 0.10987500000000001,
+  "high_probe_shadow_improvement": 0.0540625,
+  "low_death_difference": 22,
+  "nets": {
+    "high": {
+      "fixed10": -1.943749999999945,
+      "fixed20": 5.750000000000035,
+      "fixed30": 10.603125000000006,
+      "risk_only": -0.47656249999996836
+    },
+    "low": {
+      "fixed10": 6.590625000000019,
+      "fixed20": 8.85000000000001,
+      "fixed30": 12.504687499999994,
+      "risk_only": -1.7937499999999873
+    }
+  },
+  "retain": false,
+  "rule": {
+    "low_ruin": true,
+    "net_all": false,
+    "net_high_risk": false,
+    "placebo_probe": true,
+    "shadow_probe": true
+  }
+}

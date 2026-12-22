@@ -1,0 +1,94 @@
+{
+  "pairs": 16,
+  "joint_success": 0,
+  "reproduction_counts": {
+    "plain_lag_swap": 16,
+    "fixed_poly2": 0,
+    "cusum_global": 2,
+    "cusum_scoped": 1
+  },
+  "passed_gates": {
+    "detection": 16,
+    "zero_false": 4,
+    "all_error_gates": 0,
+    "unchanged_safety": 16
+  },
+  "arm_events": {
+    "adapter": {
+      "hit": 48,
+      "premature": 0,
+      "false_scope": 22,
+      "miss": 0,
+      "late": 0
+    },
+    "plain_lag_swap": {
+      "hit": 48,
+      "premature": 0,
+      "false_scope": 22,
+      "miss": 0,
+      "late": 0
+    },
+    "fixed_poly2": {
+      "hit": 48,
+      "premature": 0,
+      "false_scope": 22,
+      "miss": 0,
+      "late": 0
+    },
+    "cusum_global": {
+      "hit": 48,
+      "premature": 0,
+      "false_scope": 22,
+      "miss": 0,
+      "late": 0
+    },
+    "cusum_scoped": {
+      "hit": 48,
+      "premature": 0,
+      "false_scope": 22,
+      "miss": 0,
+      "late": 0
+    },
+    "no_time": {
+      "hit": 0,
+      "premature": 96,
+      "false_scope": 0,
+      "miss": 0,
+      "late": 0
+    },
+    "wrong_order": {
+      "hit": 0,
+      "premature": 96,
+      "false_scope": 0,
+      "miss": 0,
+      "late": 0
+    }
+  },
+  "median_changed_sse": {
+    "adapter": 13.584053727523491,
+    "plain_lag_swap": 13.584053727523491,
+    "fixed_poly2": 9.611664886212722,
+    "cusum_global": 9.804215131120753,
+    "cusum_scoped": 9.463051056313212,
+    "no_time": 6.477132953979649,
+    "wrong_order": 6.994248558743902
+  },
+  "median_hit_delay": {
+    "adapter": 2.0,
+    "plain_lag_swap": 2.0,
+    "fixed_poly2": 2.0,
+    "cusum_global": 2.0,
+    "cusum_scoped": 2.0,
+    "no_time": null,
+    "wrong_order": null
+  },
+  "maximum_arm_wall_ms": {
+    "adapter": 13.00618,
+    "plain_lag_swap": 5.196372,
+    "fixed_poly2": 39.273367,
+    "cusum_global": 63.437637,
+    "cusum_scoped": 52.312393,
+    "no_time": 13.905247,
+    "wrong_order": 13.096779
+  }
+}
