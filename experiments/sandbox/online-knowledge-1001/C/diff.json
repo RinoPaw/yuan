@@ -1,0 +1,7 @@
+{
+  "differences": [],
+  "A_scalar_checks": 396,
+  "C_gate_checks": 5,
+  "C_compatible_mse_roundoff": 6.776263578034403e-21,
+  "C_pair_prediction_delta": 1.1102230246251565e-16
+}

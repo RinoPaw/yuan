@@ -1,0 +1,1190 @@
+{
+  "A": {
+    "gates": {
+      "count_0": 1,
+      "count_1": 2,
+      "count_2": 16,
+      "wall_0": 0,
+      "wall_1": 0,
+      "wall_2": 0
+    },
+    "wins": {
+      "wall_allarms_strict": 0,
+      "joint": 0
+    },
+    "summary": [
+      [
+        16,
+        "continuous",
+        "count",
+        "genetic",
+        0.02889396888327412,
+        27.110701892524958,
+        850.0,
+        2,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "count",
+        "poly2",
+        0.05219428198646506,
+        0.3720181994140148,
+        null,
+        0,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "count",
+        "sparse_omp",
+        0.00011116566598574725,
+        12.101784581318498,
+        1752.5,
+        12,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "count",
+        "truncdict",
+        0.029663926012860838,
+        41.21555597521365,
+        2048.0,
+        5,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "count",
+        "yuan",
+        0.00010265871925144338,
+        18.261649645864964,
+        455.0,
+        13,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "wall",
+        "genetic",
+        0.02889396888327412,
+        26.879672659561038,
+        850.0,
+        2,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "wall",
+        "poly2",
+        0.05219428198646506,
+        0.4147975705564022,
+        null,
+        0,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "wall",
+        "sparse_omp",
+        0.00011116566598574725,
+        12.840426992624998,
+        1752.5,
+        12,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "wall",
+        "truncdict",
+        0.035319866653460125,
+        40.11047608219087,
+        2148.5,
+        1,
+        0
+      ],
+      [
+        16,
+        "continuous",
+        "wall",
+        "yuan",
+        0.00010265871925144338,
+        17.802570946514606,
+        455.0,
+        13,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "count",
+        "genetic",
+        1.0768532118100076,
+        27.26015681400895,
+        869.0,
+        5,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "count",
+        "poly2",
+        2.1393247503322597,
+        0.35179173573851585,
+        null,
+        0,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "count",
+        "sparse_omp",
+        1.0129726080246912,
+        11.924200458452106,
+        1756.0,
+        4,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "count",
+        "truncdict",
+        1.0044608410493827,
+        40.04764836281538,
+        2048.0,
+        7,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "count",
+        "yuan",
+        1.026223323697804,
+        15.92770335264504,
+        428.0,
+        0,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "wall",
+        "genetic",
+        1.0768532118100076,
+        27.05277595669031,
+        869.0,
+        5,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "wall",
+        "poly2",
+        2.1393247503322597,
+        0.3741425462067127,
+        null,
+        0,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "wall",
+        "sparse_omp",
+        1.0129726080246912,
+        11.97615871205926,
+        1756.0,
+        4,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "wall",
+        "truncdict",
+        1.0063898533950617,
+        40.07192747667432,
+        2162.5,
+        6,
+        0
+      ],
+      [
+        16,
+        "binary-parity",
+        "wall",
+        "yuan",
+        1.026223323697804,
+        15.926075633615255,
+        428.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "count",
+        "genetic",
+        0.04157227426210808,
+        27.677176520228386,
+        941.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "count",
+        "poly2",
+        0.08341092889945693,
+        0.5188428331166506,
+        null,
+        0,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "count",
+        "sparse_omp",
+        0.00018266439965302603,
+        11.696952860802412,
+        2048.0,
+        10,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "count",
+        "truncdict",
+        0.03428238739175522,
+        42.26917261257768,
+        2048.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "count",
+        "yuan",
+        0.026219123952644134,
+        77.82558701001108,
+        648.0,
+        6,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "wall",
+        "genetic",
+        0.04157227426210808,
+        27.38400222733617,
+        941.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "wall",
+        "poly2",
+        0.08341092889945693,
+        0.5621835589408875,
+        null,
+        0,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "wall",
+        "sparse_omp",
+        0.00024188935552127644,
+        12.397052021697164,
+        2329.5,
+        9,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "wall",
+        "truncdict",
+        0.06288504648951729,
+        40.11985589750111,
+        2057.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "continuous",
+        "wall",
+        "yuan",
+        0.034628972557232435,
+        40.95948301255703,
+        380.0,
+        0,
+        1
+      ],
+      [
+        64,
+        "binary-parity",
+        "count",
+        "genetic",
+        1.1030341054284722,
+        28.471449622884393,
+        944.5,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "count",
+        "poly2",
+        1.3957960767332842,
+        0.5190093070268631,
+        null,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "count",
+        "sparse_omp",
+        1.0993971980725623,
+        11.211130069568753,
+        2048.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "count",
+        "truncdict",
+        1.135161294661141,
+        42.01392503455281,
+        2048.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "count",
+        "yuan",
+        1.0233169367283952,
+        72.18061899766326,
+        620.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "wall",
+        "genetic",
+        1.1030341054284722,
+        28.622897109016776,
+        943.5,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "wall",
+        "poly2",
+        1.3957960767332842,
+        0.5846570711582899,
+        null,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "wall",
+        "sparse_omp",
+        1.0805393550267182,
+        12.35063117928803,
+        2332.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "wall",
+        "truncdict",
+        1.0931842949984345,
+        40.16109695658088,
+        2038.0,
+        0,
+        0
+      ],
+      [
+        64,
+        "binary-parity",
+        "wall",
+        "yuan",
+        1.0233169367283952,
+        40.82239978015423,
+        374.0,
+        0,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "count",
+        "genetic",
+        0.07132064585209327,
+        28.033334529027343,
+        950.5,
+        0,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "count",
+        "poly2",
+        0.12441577207812062,
+        0.7452028803527355,
+        null,
+        0,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "count",
+        "sparse_omp",
+        0.005472105407474004,
+        8.844011696055532,
+        2048.0,
+        7,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "count",
+        "truncdict",
+        0.036909820610377835,
+        41.99627251364291,
+        2048.0,
+        0,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "count",
+        "yuan",
+        0.028031475223683704,
+        140.31852316111326,
+        904.0,
+        5,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "wall",
+        "genetic",
+        0.07132064585209327,
+        27.54063019528985,
+        948.5,
+        0,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "wall",
+        "poly2",
+        0.12441577207812062,
+        0.785899581387639,
+        null,
+        0,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "wall",
+        "sparse_omp",
+        0.002669231048554641,
+        12.682769447565079,
+        3098.0,
+        8,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "wall",
+        "truncdict",
+        0.09750890125665587,
+        40.210464503616095,
+        2173.0,
+        0,
+        0
+      ],
+      [
+        128,
+        "continuous",
+        "wall",
+        "yuan",
+        0.10486067052186007,
+        45.613540802150965,
+        347.0,
+        0,
+        10
+      ],
+      [
+        128,
+        "binary-parity",
+        "count",
+        "genetic",
+        1.182345139588872,
+        27.72677200846374,
+        948.5,
+        0,
+        0
+      ],
+      [
+        128,
+        "binary-parity",
+        "count",
+        "poly2",
+        1.2603296312896015,
+        0.7358547300100327,
+        null,
+        0,
+        0
+      ],
+      [
+        128,
+        "binary-parity",
+        "count",
+        "sparse_omp",
+        1.0202787422839505,
+        8.590715937316418,
+        2048.0,
+        0,
+        0
+      ],
+      [
+        128,
+        "binary-parity",
+        "count",
+        "truncdict",
+        1.0987658649200318,
+        41.819111444056034,
+        2048.0,
+        0,
+        0
+      ],
+      [
+        128,
+        "binary-parity",
+        "count",
+        "yuan",
+        1.0202787422839505,
+        127.976298565045,
+        876.0,
+        0,
+        0
+      ],
+      [
+        128,
+        "binary-parity",
+        "wall",
+        "genetic",
+        1.1767323974888602,
+        27.60076615959406,
+        947.5,
+        0,
+        1
+      ],
+      [
+        128,
+        "binary-parity",
+        "wall",
+        "poly2",
+        1.2603296312896015,
+        0.7851757109165192,
+        null,
+        0,
+        0
+      ],
+      [
+        128,
+        "binary-parity",
+        "wall",
+        "sparse_omp",
+        1.0202787422839505,
+        12.55692052654922,
+        3100.0,
+        0,
+        0
+      ],
+      [
+        128,
+        "binary-parity",
+        "wall",
+        "truncdict",
+        1.0599922839506173,
+        40.22752866148949,
+        2180.0,
+        0,
+        1
+      ],
+      [
+        128,
+        "binary-parity",
+        "wall",
+        "yuan",
+        1.0202787422839505,
+        42.21075098030269,
+        347.0,
+        0,
+        2
+      ]
+    ],
+    "row_count": 192,
+    "over": [
+      [
+        [
+          64,
+          "continuous",
+          "yuan"
+        ],
+        1
+      ],
+      [
+        [
+          128,
+          "binary-parity",
+          "genetic"
+        ],
+        1
+      ],
+      [
+        [
+          128,
+          "binary-parity",
+          "truncdict"
+        ],
+        1
+      ],
+      [
+        [
+          128,
+          "binary-parity",
+          "yuan"
+        ],
+        2
+      ],
+      [
+        [
+          128,
+          "continuous",
+          "yuan"
+        ],
+        10
+      ]
+    ]
+  },
+  "C": {
+    "gates": {
+      "source_exact": 32,
+      "compatible": 16,
+      "reverse_reject": 16,
+      "alternate_reject": 16,
+      "joint": 0,
+      "equivalent": 16
+    },
+    "expanded_coefficient_difference": 0,
+    "recomputed_prediction_error": 5.551115123125783e-17,
+    "stored_heldout_max_difference": 1.1102230246251565e-16,
+    "median_mse": {
+      "frozen_product": 3.139276307071558e-05,
+      "generic_symbolic": 3.139276307071552e-05,
+      "cold_dictionary": 0.01988415165276891,
+      "source_refit": 3.70109010756253e-05
+    }
+  },
+  "pairs": [
+    {
+      "pair": 1,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 2,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 3,
+      "A": {
+        "count": {
+          "rival": "truncdict",
+          "gates": [
+            true,
+            true,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "truncdict",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 4,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 5,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 6,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 7,
+      "A": {
+        "count": {
+          "rival": "truncdict",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "truncdict",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 8,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 9,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 10,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 11,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 12,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            true,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 13,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 14,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 15,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    },
+    {
+      "pair": 16,
+      "A": {
+        "count": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            true
+          ]
+        },
+        "wall": {
+          "rival": "sparse_omp",
+          "gates": [
+            false,
+            false,
+            false
+          ]
+        }
+      },
+      "C": {
+        "compatible": true,
+        "reverse_reject": true,
+        "alternate_reject": true,
+        "equivalent": true,
+        "joint": false
+      }
+    }
+  ]
+}

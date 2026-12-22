@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/yuan-1001/B/audit.py", line 36, in <module>
+    assert math.isclose(bal-res,v['net'],abs_tol=1e-10)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

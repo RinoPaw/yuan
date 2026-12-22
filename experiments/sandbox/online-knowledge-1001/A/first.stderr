@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/yuan-1001/A/run.py", line 70, in <module>
+    run()
+    ~~~^^
+  File "/home/ubuntu/yuan-1001/A/run.py", line 65, in run
+    arms={a:h.armfit(a,mode,X,y,T,z,hidden,s,n) for a in methods}
+            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/yuan-1001/A/harness.py", line 119, in armfit
+    if loss<best*.995:
+       ^^^^^^^^^^^^^^
+  File "/home/ubuntu/yuan-1001/A/harness.py", line 16, in alarm
+    def alarm(signum, frame):raise StopSearch()
+                             ^^^^^^^^^^^^^^^^^^
+harness.StopSearch
