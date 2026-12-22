@@ -1,0 +1,3511 @@
+[
+  {
+    "round": "0951",
+    "law": "quadratic",
+    "reserve": 1.5,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 17.088461092040397,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": 0.6166947823807212,
+          "positive": 12,
+          "negative": 8,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 17.70515587442112,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 17.84905472971595,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": -0.76059363767555,
+          "positive": 13,
+          "negative": 14,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": -0.4923190417771145,
+          "positive": 15,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.024325552836471462,
+          "positive": 16,
+          "negative": 4,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": -0.5166445946135859,
+          "positive": 0,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -2.6875,
+          "positive": 0,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": -2,
+          "positive": 1,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 1.0445087825612673,
+        "ratio_n": 31,
+        "unfavorable_denominators": 1
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 17.088461092040397,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": 0.007066545533266244,
+          "positive": 7,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 17.095527637573664,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 18.955019139885586,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": -1.8665580478451864,
+          "positive": 11,
+          "negative": 19,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.0021037265867181083,
+          "positive": 10,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.0021037265867181083,
+          "positive": 10,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.5625,
+          "positive": 1,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 1.1092281373052508,
+        "ratio_n": 31,
+        "unfavorable_denominators": 1
+      }
+    },
+    "metrics": {
+      "correct/frozen": {
+        "net": 15.145822363425777,
+        "choice_gap": 0.0,
+        "dead_gap": 2.825174781842173,
+        "pseudo_regret": 2.825174781842173,
+        "hit": 18.4375,
+        "sustained": 19.65625,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      },
+      "correct/yuan": {
+        "net": 15.289721218720606,
+        "choice_gap": 0.028975145860511108,
+        "dead_gap": 2.9273310696753896,
+        "pseudo_regret": 2.956306215535901,
+        "hit": 18.46875,
+        "sustained": 19.6875,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      },
+      "correct/poly2": {
+        "net": 17.005313865737698,
+        "choice_gap": 0.09388486387215338,
+        "dead_gap": 1.783694906277205,
+        "pseudo_regret": 1.8775797701493582,
+        "hit": 12.84375,
+        "sustained": 14.5625,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "neutral/frozen": {
+        "net": 5.286246337270848,
+        "choice_gap": 6.407974530585929,
+        "dead_gap": 7.454002715985266,
+        "pseudo_regret": 13.861977246571195,
+        "hit": 44.6875,
+        "sustained": 48.0625,
+        "ruin": 14,
+        "hit_n": 18,
+        "sustained_n": 18
+      },
+      "neutral/yuan": {
+        "net": 15.908204303858247,
+        "choice_gap": 0.07809092471412797,
+        "dead_gap": 2.410686475061804,
+        "pseudo_regret": 2.4887773997759317,
+        "hit": 15.78125,
+        "sustained": 17.6875,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "neutral/poly2": {
+        "net": 16.993629222184698,
+        "choice_gap": 0.10118376235541662,
+        "dead_gap": 1.783694906277205,
+        "pseudo_regret": 1.8848786686326215,
+        "hit": 12.84375,
+        "sustained": 15.125,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "reversed/frozen": {
+        "net": -1.9426387286146207,
+        "choice_gap": 2.315427566203604,
+        "dead_gap": 18.49879362349165,
+        "pseudo_regret": 20.814221189695253,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "reversed/yuan": {
+        "net": 15.906416001101327,
+        "choice_gap": 0.05330069869698257,
+        "dead_gap": 2.410686475061804,
+        "pseudo_regret": 2.4639871737587864,
+        "hit": 15.78125,
+        "sustained": 17.6875,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "reversed/poly2": {
+        "net": 17.012380411270964,
+        "choice_gap": 0.0959885904588715,
+        "dead_gap": 1.783694906277205,
+        "pseudo_regret": 1.8796834967360763,
+        "hit": 12.84375,
+        "sustained": 15.125,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": -1.1059644101696366,
+      "positive": 10,
+      "negative": 15,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "0951",
+    "law": "quadratic",
+    "reserve": 4.0,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 22.675327736831925,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": 0.02419958738517919,
+          "positive": 13,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 22.6995273242171,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 22.64582070854946,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 0.0295070282824606,
+          "positive": 15,
+          "negative": 14,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.022691575199221624,
+          "positive": 17,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.022691575199221624,
+          "positive": 17,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -0.3125,
+          "positive": 0,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.375,
+          "positive": 1,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9986987165687341,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 22.675327736831925,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": 0.007066545533267021,
+          "positive": 7,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 22.68239428236519,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 22.789179974864073,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": -0.11385223803214856,
+          "positive": 13,
+          "negative": 19,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.0021037265867181083,
+          "positive": 10,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.0021037265867181083,
+          "positive": 10,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.5625,
+          "positive": 1,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 1.0050209743097656,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      }
+    },
+    "metrics": {
+      "correct/frozen": {
+        "net": 18.256062299450026,
+        "choice_gap": 0.0,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.0,
+        "hit": 5.15625,
+        "sustained": 7,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "correct/yuan": {
+        "net": 18.202355683782386,
+        "choice_gap": 0.03262306684168703,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.03262306684168703,
+        "hit": 5.21875,
+        "sustained": 7.03125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "correct/poly2": {
+        "net": 18.362847991948907,
+        "choice_gap": 0.09738370474482295,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.09738370474482295,
+        "hit": 4.875,
+        "sustained": 7.1875,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "neutral/frozen": {
+        "net": 8.179332452714794,
+        "choice_gap": 10.393147090764646,
+        "dead_gap": 0.44767559385507655,
+        "pseudo_regret": 10.840822684619722,
+        "hit": 9.3125,
+        "sustained": 28.03125,
+        "ruin": 1,
+        "hit_n": 31,
+        "sustained_n": 31
+      },
+      "neutral/yuan": {
+        "net": 18.264284639236404,
+        "choice_gap": 0.08010661299082951,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.08010661299082951,
+        "hit": 4.90625,
+        "sustained": 7.40625,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "neutral/poly2": {
+        "net": 18.351163348395907,
+        "choice_gap": 0.1046826032280862,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.1046826032280862,
+        "hit": 4.875,
+        "sustained": 7.75,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "reversed/frozen": {
+        "net": -4.419265437381899,
+        "choice_gap": 8.75822736125038,
+        "dead_gap": 14.949036547498967,
+        "pseudo_regret": 23.70726390874935,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "reversed/yuan": {
+        "net": 18.226555271167562,
+        "choice_gap": 0.055314642040908656,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.055314642040908656,
+        "hit": 4.90625,
+        "sustained": 7.40625,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "reversed/poly2": {
+        "net": 18.369914537482174,
+        "choice_gap": 0.09948743133154106,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.09948743133154106,
+        "hit": 4.875,
+        "sustained": 7.75,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": -0.14335926631460905,
+      "positive": 11,
+      "negative": 15,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "cubic",
+    "reserve": 1.0,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 20.27701535642567,
+          "positive": 29,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.9399017100922177,
+          "positive": 5,
+          "negative": 21,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 19.337113646333457,
+          "positive": 28,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 18.63214293485438,
+          "positive": 28,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 1.6448724215712938,
+          "positive": 21,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.8748469787198151,
+          "positive": 25,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.9126892135665935,
+          "positive": 26,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": -0.03784223484677851,
+          "positive": 1,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -0.25,
+          "positive": 1,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": -0.5625,
+          "positive": 1,
+          "negative": 4,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9189036372085551,
+        "ratio_n": 29,
+        "unfavorable_denominators": 3
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 20.27701535642567,
+          "positive": 29,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -2.008429177800919,
+          "positive": 3,
+          "negative": 25,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 18.268586178624755,
+          "positive": 28,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 17.564408969031692,
+          "positive": 28,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 2.7126063873939796,
+          "positive": 25,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.8322440000250315,
+          "positive": 26,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.0582127200102736,
+          "positive": 26,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.774031280014758,
+          "positive": 3,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 3.5,
+          "positive": 5,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 2.96875,
+          "positive": 7,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.8662616572461282,
+        "ratio_n": 29,
+        "unfavorable_denominators": 3
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 18.825988105136584,
+        "choice_gap": 0.0,
+        "dead_gap": 4.643594614204561,
+        "pseudo_regret": 4.643594614204561,
+        "hit": 20.8125,
+        "sustained": 22.09375,
+        "ruin": 6,
+        "hit_n": 26,
+        "sustained_n": 26
+      },
+      "0.0/yuan": {
+        "net": 18.12101739365751,
+        "choice_gap": 0.02431855810633063,
+        "dead_gap": 5.435048874070087,
+        "pseudo_regret": 5.459367432176417,
+        "hit": 23.71875,
+        "sustained": 25,
+        "ruin": 7,
+        "hit_n": 25,
+        "sustained_n": 25
+      },
+      "0.0/poly2": {
+        "net": 18.121810895543526,
+        "choice_gap": 0.06618115774275575,
+        "dead_gap": 5.379222673150912,
+        "pseudo_regret": 5.445403830893668,
+        "hit": 23.65625,
+        "sustained": 25.03125,
+        "ruin": 7,
+        "hit_n": 25,
+        "sustained_n": 25
+      },
+      "0.5/frozen": {
+        "net": 15.138426216097693,
+        "choice_gap": 1.1916495168898393,
+        "dead_gap": 6.109791980314084,
+        "pseudo_regret": 7.301441497203923,
+        "hit": 27.1875,
+        "sustained": 28.71875,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "0.5/yuan": {
+        "net": 17.4333867449714,
+        "choice_gap": 0.06907032930337816,
+        "dead_gap": 6.154312439892322,
+        "pseudo_regret": 6.2233827691957,
+        "hit": 26.375,
+        "sustained": 27.5,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "0.5/poly2": {
+        "net": 17.879737477095457,
+        "choice_gap": 0.09312201105382112,
+        "dead_gap": 5.435048874070087,
+        "pseudo_regret": 5.528170885123908,
+        "hit": 23.71875,
+        "sustained": 24.78125,
+        "ruin": 7,
+        "hit_n": 25,
+        "sustained_n": 25
+      },
+      "1.0/frozen": {
+        "net": 3.3649895720837404,
+        "choice_gap": 6.339707219872452,
+        "dead_gap": 13.044787588481809,
+        "pseudo_regret": 19.384494808354262,
+        "hit": 56.03125,
+        "sustained": 57.375,
+        "ruin": 18,
+        "hit_n": 14,
+        "sustained_n": 14
+      },
+      "1.0/yuan": {
+        "net": 18.132328689817264,
+        "choice_gap": 0.19815705457999377,
+        "dead_gap": 5.397206639223308,
+        "pseudo_regret": 5.595363693803302,
+        "hit": 23.53125,
+        "sustained": 24.4375,
+        "ruin": 7,
+        "hit_n": 25,
+        "sustained_n": 25
+      },
+      "1.0/poly2": {
+        "net": 17.08421362135957,
+        "choice_gap": 0.29328834911994306,
+        "dead_gap": 6.154312439892322,
+        "pseudo_regret": 6.447600789012265,
+        "hit": 26.3125,
+        "sustained": 27.84375,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "1.5/frozen": {
+        "net": -1.4186608899857474,
+        "choice_gap": 2.2828515243625414,
+        "dead_gap": 22.16139899353011,
+        "pseudo_regret": 24.44425051789265,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "1.5/yuan": {
+        "net": 17.954440422470793,
+        "choice_gap": 0.40198806019138056,
+        "dead_gap": 5.397206639223308,
+        "pseudo_regret": 5.799194699414689,
+        "hit": 23.46875,
+        "sustained": 24.4375,
+        "ruin": 7,
+        "hit_n": 25,
+        "sustained_n": 25
+      },
+      "1.5/poly2": {
+        "net": 16.71596217206858,
+        "choice_gap": 0.6975155004003315,
+        "dead_gap": 6.15325395316567,
+        "pseudo_regret": 6.850769453566002,
+        "hit": 26.53125,
+        "sustained": 27.5,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "2.0/frozen": {
+        "net": -1.4510272512890876,
+        "choice_gap": 1.6162464942782007,
+        "dead_gap": 22.97627460818129,
+        "pseudo_regret": 24.59252110245949,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 17.18111568356529,
+        "choice_gap": 0.9370077716729242,
+        "dead_gap": 5.397206639223308,
+        "pseudo_regret": 6.334214410896232,
+        "hit": 23.46875,
+        "sustained": 24.4375,
+        "ruin": 7,
+        "hit_n": 25,
+        "sustained_n": 25
+      },
+      "2.0/poly2": {
+        "net": 16.113381717742605,
+        "choice_gap": 1.1243938777530293,
+        "dead_gap": 6.15325395316567,
+        "pseudo_regret": 7.2776478309187,
+        "hit": 27.15625,
+        "sustained": 28,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": 1.0677339658226863,
+      "positive": 14,
+      "negative": 11,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "cubic",
+    "reserve": 1.5,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 23.439048867146333,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -1.142063226464142,
+          "positive": 5,
+          "negative": 25,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 22.29698564068219,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 22.188357256337202,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 1.2506916108091333,
+          "positive": 24,
+          "negative": 6,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.48694051743867334,
+          "positive": 29,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.122730390027128,
+          "positive": 30,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": -0.6357898725884545,
+          "positive": 0,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -2.71875,
+          "positive": 1,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": -2.40625,
+          "positive": 2,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9466406841891021,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 23.439048867146333,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -2.1758770519801107,
+          "positive": 3,
+          "negative": 28,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 21.263171815166224,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 20.731945860101497,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 2.7071030070448354,
+          "positive": 28,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.8094591877919266,
+          "positive": 29,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.210369975157411,
+          "positive": 30,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.5990892126345155,
+          "positive": 3,
+          "negative": 2,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 3.6875,
+          "positive": 8,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 2.1875,
+          "positive": 9,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.8845045708813174,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 21.529400060392117,
+        "choice_gap": 0.0,
+        "dead_gap": 2.1523427051089943,
+        "pseudo_regret": 2.1523427051089943,
+        "hit": 12.4375,
+        "sustained": 13.875,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "0.0/yuan": {
+        "net": 21.420771676047128,
+        "choice_gap": 0.02535212787950997,
+        "dead_gap": 2.1523427051089943,
+        "pseudo_regret": 2.177694832988504,
+        "hit": 12.5,
+        "sustained": 14.21875,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "0.0/poly2": {
+        "net": 20.998174105327394,
+        "choice_gap": 0.0705092817002672,
+        "dead_gap": 2.2526047190585157,
+        "pseudo_regret": 2.3231140007587827,
+        "hit": 12.4375,
+        "sustained": 14.9375,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "0.5/frozen": {
+        "net": 18.574904622905006,
+        "choice_gap": 1.447991222430357,
+        "dead_gap": 2.1914530712482803,
+        "pseudo_regret": 3.639444293678637,
+        "hit": 13.65625,
+        "sustained": 15.1875,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "0.5/yuan": {
+        "net": 20.712646494630068,
+        "choice_gap": 0.07550494693353871,
+        "dead_gap": 2.8210437493246108,
+        "pseudo_regret": 2.8965486962581495,
+        "hit": 15.09375,
+        "sustained": 16.65625,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "0.5/poly2": {
+        "net": 21.117457321320313,
+        "choice_gap": 0.10132756759786468,
+        "dead_gap": 2.1523427051089943,
+        "pseudo_regret": 2.253670272706859,
+        "hit": 12.53125,
+        "sustained": 14.65625,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "1.0/frozen": {
+        "net": 5.333818735875075,
+        "choice_gap": 9.02618246082099,
+        "dead_gap": 8.280810042040907,
+        "pseudo_regret": 17.3069925028619,
+        "hit": 39.65625,
+        "sustained": 41,
+        "ruin": 12,
+        "hit_n": 20,
+        "sustained_n": 20
+      },
+      "1.0/yuan": {
+        "net": 20.31433149283886,
+        "choice_gap": 0.2228025823837558,
+        "dead_gap": 2.8210437493246108,
+        "pseudo_regret": 3.0438463317083664,
+        "hit": 15,
+        "sustained": 16.34375,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "1.0/poly2": {
+        "net": 20.692430000982508,
+        "choice_gap": 0.34007199851147274,
+        "dead_gap": 2.185253876736156,
+        "pseudo_regret": 2.5253258752476286,
+        "hit": 12.46875,
+        "sustained": 15.09375,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "1.5/frozen": {
+        "net": -1.9513424924802567,
+        "choice_gap": 3.478648221726113,
+        "dead_gap": 21.392470097612435,
+        "pseudo_regret": 24.871118319338546,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "1.5/yuan": {
+        "net": 20.557815248158736,
+        "choice_gap": 0.46921105878827646,
+        "dead_gap": 2.185253876736156,
+        "pseudo_regret": 2.6544649355244325,
+        "hit": 12.28125,
+        "sustained": 14.09375,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "1.5/poly2": {
+        "net": 20.068734972999618,
+        "choice_gap": 0.8012601045875186,
+        "dead_gap": 2.185253876736156,
+        "pseudo_regret": 2.9865139813236747,
+        "hit": 12.59375,
+        "sustained": 14.40625,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "2.0/frozen": {
+        "net": -1.909648806754216,
+        "choice_gap": 2.469864217009011,
+        "dead_gap": 22.550176895136875,
+        "pseudo_regret": 25.020041112145886,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 20.278708449582986,
+        "choice_gap": 1.1480825179066378,
+        "dead_gap": 1.5165528325205395,
+        "pseudo_regret": 2.664635350427177,
+        "hit": 9.78125,
+        "sustained": 11.8125,
+        "ruin": 2,
+        "hit_n": 30,
+        "sustained_n": 30
+      },
+      "2.0/poly2": {
+        "net": 18.822297053347285,
+        "choice_gap": 1.2808792568576783,
+        "dead_gap": 2.851693931693031,
+        "pseudo_regret": 4.13257318855071,
+        "hit": 16.125,
+        "sustained": 17.125,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": 1.4564113962357021,
+      "positive": 17,
+      "negative": 13,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "cubic",
+    "reserve": 4.0,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 28.12217633497017,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -1.6535533988482292,
+          "positive": 6,
+          "negative": 26,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 26.46862293612194,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 26.383338256103883,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 1.7388380788662863,
+          "positive": 25,
+          "negative": 7,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.180607876417956,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.180607876417956,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -0.09375,
+          "positive": 1,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.21875,
+          "positive": 2,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.938168438382771,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 28.12217633497017,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -1.8507031027410172,
+          "positive": 2,
+          "negative": 30,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 26.27147323222915,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 26.110405213321847,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 2.011771121648321,
+          "positive": 28,
+          "negative": 4,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.3240453860135328,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.3240453860135328,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0.78125,
+          "positive": 7,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.53125,
+          "positive": 9,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9284631780383701,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 23.58308345607211,
+        "choice_gap": 0.0,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.0,
+        "hit": 4.3125,
+        "sustained": 5.75,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.0/yuan": {
+        "net": 23.49779877605405,
+        "choice_gap": 0.026221913443659046,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.026221913443659046,
+        "hit": 4.375,
+        "sustained": 6.09375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.0/poly2": {
+        "net": 23.422015437164806,
+        "choice_gap": 0.07279680600203876,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.07279680600203876,
+        "hit": 4.34375,
+        "sustained": 6.84375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/frozen": {
+        "net": 20.773802128613216,
+        "choice_gap": 1.5991798151403545,
+        "dead_gap": 0.0,
+        "pseudo_regret": 1.5991798151403545,
+        "hit": 6.03125,
+        "sustained": 7.625,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/yuan": {
+        "net": 23.372298342611817,
+        "choice_gap": 0.08116013775999582,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.08116013775999582,
+        "hit": 4.375,
+        "sustained": 5.9375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/poly2": {
+        "net": 23.146127425647865,
+        "choice_gap": 0.11561279199120525,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.11561279199120525,
+        "hit": 4.40625,
+        "sustained": 6.53125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.0/frozen": {
+        "net": 8.106236116877351,
+        "choice_gap": 13.39070966509368,
+        "dead_gap": 1.0070609246197602,
+        "pseudo_regret": 14.397770589713442,
+        "hit": 14,
+        "sustained": 21.4375,
+        "ruin": 2,
+        "hit_n": 30,
+        "sustained_n": 30
+      },
+      "1.0/yuan": {
+        "net": 22.9883317669785,
+        "choice_gap": 0.25984106939660867,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.25984106939660867,
+        "hit": 4.34375,
+        "sustained": 5.6875,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.0/poly2": {
+        "net": 22.8719223302929,
+        "choice_gap": 0.36358532726710346,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.36358532726710346,
+        "hit": 4.375,
+        "sustained": 7,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.5/frozen": {
+        "net": -4.34144515929284,
+        "choice_gap": 10.882761116295539,
+        "dead_gap": 15.859063478609707,
+        "pseudo_regret": 26.741824594905246,
+        "hit": 94.0625,
+        "sustained": 97,
+        "ruin": 31,
+        "hit_n": 1,
+        "sustained_n": 0
+      },
+      "1.5/yuan": {
+        "net": 22.74588616930168,
+        "choice_gap": 0.5321731658514247,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.5321731658514247,
+        "hit": 4.1875,
+        "sustained": 6,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.5/poly2": {
+        "net": 22.31929419204955,
+        "choice_gap": 0.8684600891356035,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.8684600891356035,
+        "hit": 4.5,
+        "sustained": 6.3125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "2.0/frozen": {
+        "net": -4.53909287889806,
+        "choice_gap": 8.690193166796144,
+        "dead_gap": 18.964570832028624,
+        "pseudo_regret": 27.654763998824766,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 21.844245377205823,
+        "choice_gap": 1.206829789861615,
+        "dead_gap": 0.0,
+        "pseudo_regret": 1.206829789861615,
+        "hit": 4.28125,
+        "sustained": 6.3125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "2.0/poly2": {
+        "net": 21.571312334423787,
+        "choice_gap": 1.3968421920155716,
+        "dead_gap": 0.0,
+        "pseudo_regret": 1.3968421920155716,
+        "hit": 5.125,
+        "sustained": 7.375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": 0.2729330427820347,
+      "positive": 17,
+      "negative": 15,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "quadratic",
+    "reserve": 1.0,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 14.459444040839044,
+          "positive": 29,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": 1.434344996642284,
+          "positive": 9,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 15.893789037481328,
+          "positive": 29,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 15.042524791633868,
+          "positive": 29,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": -0.5830807507948244,
+          "positive": 14,
+          "negative": 8,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": -1.3539396113703372,
+          "positive": 8,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.012930671450984903,
+          "positive": 10,
+          "negative": 4,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": -1.3668702828213222,
+          "positive": 0,
+          "negative": 2,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -5.75,
+          "positive": 1,
+          "negative": 2,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": -5.53125,
+          "positive": 2,
+          "negative": 2,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 1.0403024749283993,
+        "ratio_n": 29,
+        "unfavorable_denominators": 3
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 14.459444040839044,
+          "positive": 29,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.08317735225202816,
+          "positive": 5,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 14.376266688587016,
+          "positive": 29,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 14.74091578501876,
+          "positive": 29,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": -0.28147174417971677,
+          "positive": 15,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.00025070564696685416,
+          "positive": 5,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.00025070564696685416,
+          "positive": 5,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.1875,
+          "positive": 2,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 1.0194552948239028,
+        "ratio_n": 29,
+        "unfavorable_denominators": 3
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 12.979334765920417,
+        "choice_gap": 0.0,
+        "dead_gap": 6.3774965264318135,
+        "pseudo_regret": 6.3774965264318135,
+        "hit": 32.46875,
+        "sustained": 33.28125,
+        "ruin": 10,
+        "hit_n": 22,
+        "sustained_n": 22
+      },
+      "0.0/yuan": {
+        "net": 12.128070520072956,
+        "choice_gap": 0.021410222874270527,
+        "dead_gap": 6.988230401503784,
+        "pseudo_regret": 7.009640624378054,
+        "hit": 35.40625,
+        "sustained": 36.4375,
+        "ruin": 11,
+        "hit_n": 21,
+        "sustained_n": 21
+      },
+      "0.0/poly2": {
+        "net": 13.343983862352163,
+        "choice_gap": 0.0800119416991258,
+        "dead_gap": 5.746364384499126,
+        "pseudo_regret": 5.826376326198251,
+        "hit": 29.71875,
+        "sustained": 30.53125,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "0.5/frozen": {
+        "net": 12.160571480730148,
+        "choice_gap": 0.9106192544222516,
+        "dead_gap": 6.0472781273713965,
+        "pseudo_regret": 6.957897381793648,
+        "hit": 33.03125,
+        "sustained": 33.8125,
+        "ruin": 10,
+        "hit_n": 22,
+        "sustained_n": 22
+      },
+      "0.5/yuan": {
+        "net": 13.85871374631885,
+        "choice_gap": 0.24652485288400916,
+        "dead_gap": 5.64175838554318,
+        "pseudo_regret": 5.888283238427189,
+        "hit": 29.46875,
+        "sustained": 30.28125,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "0.5/poly2": {
+        "net": 13.329808633473833,
+        "choice_gap": 0.08050471794230275,
+        "dead_gap": 5.746364384499126,
+        "pseudo_regret": 5.826869102441428,
+        "hit": 29.71875,
+        "sustained": 30.53125,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "1.0/frozen": {
+        "net": 4.464832148034916,
+        "choice_gap": 5.1605536211533956,
+        "dead_gap": 9.58964872732554,
+        "pseudo_regret": 14.750202348478936,
+        "hit": 50.5,
+        "sustained": 52.40625,
+        "ruin": 16,
+        "hit_n": 16,
+        "sustained_n": 16
+      },
+      "1.0/yuan": {
+        "net": 14.050860409844754,
+        "choice_gap": 0.13922513019253435,
+        "dead_gap": 4.9977339390391355,
+        "pseudo_regret": 5.13695906923167,
+        "hit": 27,
+        "sustained": 28,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "1.0/poly2": {
+        "net": 13.350633437184785,
+        "choice_gap": 0.08075446039679443,
+        "dead_gap": 5.746364384499126,
+        "pseudo_regret": 5.82711884489592,
+        "hit": 29.71875,
+        "sustained": 30.5625,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "1.5/frozen": {
+        "net": -1.3092004781801734,
+        "choice_gap": 2.933887725596171,
+        "dead_gap": 17.924937493151578,
+        "pseudo_regret": 20.858825218747747,
+        "hit": 94.03125,
+        "sustained": 95.5625,
+        "ruin": 31,
+        "hit_n": 1,
+        "sustained_n": 1
+      },
+      "1.5/yuan": {
+        "net": 13.5754386893299,
+        "choice_gap": 0.034756106481099516,
+        "dead_gap": 5.621360118682461,
+        "pseudo_regret": 5.656116225163561,
+        "hit": 29.65625,
+        "sustained": 30.90625,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "1.5/poly2": {
+        "net": 13.296525499823286,
+        "choice_gap": 0.07923599793925298,
+        "dead_gap": 5.746364384499126,
+        "pseudo_regret": 5.825600382438378,
+        "hit": 29.71875,
+        "sustained": 30.71875,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "2.0/frozen": {
+        "net": -1.480109274918627,
+        "choice_gap": 1.984217316984966,
+        "dead_gap": 19.112055076807557,
+        "pseudo_regret": 21.096272393792525,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 13.562415516715241,
+        "choice_gap": 0.03434089432525543,
+        "dead_gap": 5.621360118682461,
+        "pseudo_regret": 5.655701013007716,
+        "hit": 29.65625,
+        "sustained": 30.90625,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "2.0/poly2": {
+        "net": 13.260806510100133,
+        "choice_gap": 0.08026264734609265,
+        "dead_gap": 5.746364384499126,
+        "pseudo_regret": 5.826627031845218,
+        "hit": 29.71875,
+        "sustained": 30.71875,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": 0.3016090066151075,
+      "positive": 14,
+      "negative": 7,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "quadratic",
+    "reserve": 1.5,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 19.156881571672994,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.6042146826140243,
+          "positive": 12,
+          "negative": 8,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 18.55266688905897,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 18.41262334883472,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 0.7442582228382693,
+          "positive": 16,
+          "negative": 11,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.26120885934971444,
+          "positive": 15,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.02269117734622626,
+          "positive": 16,
+          "negative": 4,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.23851768200348822,
+          "positive": 1,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -0.28125,
+          "positive": 2,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 1.46875,
+          "positive": 3,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9444344824218375,
+        "ratio_n": 30,
+        "unfavorable_denominators": 2
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 19.156881571672994,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.08540233672937236,
+          "positive": 5,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 19.07147923494362,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 18.00714770416981,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 1.1497338675031807,
+          "positive": 19,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.0021638001151273656,
+          "positive": 6,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.0021638001151273656,
+          "positive": 6,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.1875,
+          "positive": 2,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9396865917920125,
+        "ratio_n": 30,
+        "unfavorable_denominators": 2
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 17.162344989937694,
+        "choice_gap": 0.0,
+        "dead_gap": 2.1628601561212495,
+        "pseudo_regret": 2.1628601561212495,
+        "hit": 16.03125,
+        "sustained": 17.15625,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "0.0/yuan": {
+        "net": 17.02230144971345,
+        "choice_gap": 0.024458351228215262,
+        "dead_gap": 2.1628601561212495,
+        "pseudo_regret": 2.1873185073494645,
+        "hit": 16.0625,
+        "sustained": 17.40625,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "0.0/poly2": {
+        "net": 16.098013459163887,
+        "choice_gap": 0.08992386873841919,
+        "dead_gap": 2.842994231073258,
+        "pseudo_regret": 2.932918099811677,
+        "hit": 19.09375,
+        "sustained": 19.90625,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      },
+      "0.5/frozen": {
+        "net": 14.940550148324828,
+        "choice_gap": 1.1225421680152914,
+        "dead_gap": 2.4383370654785232,
+        "pseudo_regret": 3.5608792334938144,
+        "hit": 16.625,
+        "sustained": 18.9375,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "0.5/yuan": {
+        "net": 17.183061786367574,
+        "choice_gap": 0.30320572024828807,
+        "dead_gap": 2.1501507018870663,
+        "pseudo_regret": 2.4533564221353545,
+        "hit": 15.90625,
+        "sustained": 17.03125,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "0.5/poly2": {
+        "net": 16.094789458402083,
+        "choice_gap": 0.09090038431215045,
+        "dead_gap": 2.842994231073258,
+        "pseudo_regret": 2.933894615385408,
+        "hit": 19.09375,
+        "sustained": 19.90625,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      },
+      "1.0/frozen": {
+        "net": 5.584497586196224,
+        "choice_gap": 6.54559084908937,
+        "dead_gap": 6.831554353063163,
+        "pseudo_regret": 13.377145202152533,
+        "hit": 39.625,
+        "sustained": 41.71875,
+        "ruin": 12,
+        "hit_n": 20,
+        "sustained_n": 20
+      },
+      "1.0/yuan": {
+        "net": 16.777326722221684,
+        "choice_gap": 0.17633472163569586,
+        "dead_gap": 1.9138809803010242,
+        "pseudo_regret": 2.09021570193672,
+        "hit": 13.09375,
+        "sustained": 16.3125,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "1.0/poly2": {
+        "net": 16.11561426211303,
+        "choice_gap": 0.09115012676664212,
+        "dead_gap": 2.842994231073258,
+        "pseudo_regret": 2.9341443578399,
+        "hit": 19.09375,
+        "sustained": 19.9375,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      },
+      "1.5/frozen": {
+        "net": -1.805618638449776,
+        "choice_gap": 4.295855684463966,
+        "dead_gap": 16.914471979768933,
+        "pseudo_regret": 21.2103276642329,
+        "hit": 94.03125,
+        "sustained": 95.5625,
+        "ruin": 31,
+        "hit_n": 1,
+        "sustained_n": 1
+      },
+      "1.5/yuan": {
+        "net": 16.131168045250995,
+        "choice_gap": 0.045456222115970245,
+        "dead_gap": 2.6948740112490186,
+        "pseudo_regret": 2.740330233364989,
+        "hit": 18.6875,
+        "sustained": 20.25,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      },
+      "1.5/poly2": {
+        "net": 16.048330112157664,
+        "choice_gap": 0.0910610194467069,
+        "dead_gap": 2.842994231073258,
+        "pseudo_regret": 2.9340552505199646,
+        "hit": 19.09375,
+        "sustained": 20.09375,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      },
+      "2.0/frozen": {
+        "net": -1.9945365817352962,
+        "choice_gap": 2.7829635182222847,
+        "dead_gap": 18.708478667426327,
+        "pseudo_regret": 21.491442185648612,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 16.418086767099425,
+        "choice_gap": 0.04714952857444152,
+        "dead_gap": 2.4013778381247377,
+        "pseudo_regret": 2.448527366699179,
+        "hit": 15.78125,
+        "sustained": 18.875,
+        "ruin": 4,
+        "hit_n": 28,
+        "sustained_n": 28
+      },
+      "2.0/poly2": {
+        "net": 16.012611122434514,
+        "choice_gap": 0.09208766885354656,
+        "dead_gap": 2.842994231073258,
+        "pseudo_regret": 2.935081899926804,
+        "hit": 19.09375,
+        "sustained": 20.09375,
+        "ruin": 5,
+        "hit_n": 27,
+        "sustained_n": 27
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": 0.4054756446649117,
+      "positive": 17,
+      "negative": 8,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "quadratic",
+    "reserve": 4.0,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 23.201154545329988,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": 0.012697365247858361,
+          "positive": 12,
+          "negative": 11,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 23.213851910577848,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 23.086655155311327,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 0.11449939001866166,
+          "positive": 18,
+          "negative": 11,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.024983028125364567,
+          "positive": 18,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.024983028125364567,
+          "positive": 18,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -0.1875,
+          "positive": 2,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": -0.90625,
+          "positive": 3,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9950649270580498,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 23.201154545329988,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.07830762544999503,
+          "positive": 7,
+          "negative": 8,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 23.122846919879994,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 23.008446894368685,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 0.1927076509613042,
+          "positive": 21,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": -0.007170966796022286,
+          "positive": 6,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": -0.007170966796022286,
+          "positive": 6,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.375,
+          "positive": 3,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9916940490791183,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 18.773505139590494,
+        "choice_gap": 0.0,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.0,
+        "hit": 5.46875,
+        "sustained": 9.46875,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.0/yuan": {
+        "net": 18.646308384323977,
+        "choice_gap": 0.0278520035813126,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.0278520035813126,
+        "hit": 5.5,
+        "sustained": 9.71875,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.0/poly2": {
+        "net": 18.659105114079185,
+        "choice_gap": 0.11013986539773142,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.11013986539773142,
+        "hit": 5.71875,
+        "sustained": 7.9375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/frozen": {
+        "net": 17.290076386423202,
+        "choice_gap": 1.2576328112425834,
+        "dead_gap": 0.0,
+        "pseudo_regret": 1.2576328112425834,
+        "hit": 6.28125,
+        "sustained": 8.59375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/yuan": {
+        "net": 18.874600408291112,
+        "choice_gap": 0.34200687314708267,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.34200687314708267,
+        "hit": 5.21875,
+        "sustained": 7.875,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/poly2": {
+        "net": 18.67101523109411,
+        "choice_gap": 0.10887518419822781,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.10887518419822781,
+        "hit": 5.71875,
+        "sustained": 7.9375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.0/frozen": {
+        "net": 8.332018916104206,
+        "choice_gap": 9.7440746753054,
+        "dead_gap": 0.8445816701701974,
+        "pseudo_regret": 10.588656345475597,
+        "hit": 13.9375,
+        "sustained": 22.25,
+        "ruin": 2,
+        "hit_n": 30,
+        "sustained_n": 30
+      },
+      "1.0/yuan": {
+        "net": 18.602487523529422,
+        "choice_gap": 0.17855138022364317,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.17855138022364317,
+        "hit": 5.1875,
+        "sustained": 8.40625,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.0/poly2": {
+        "net": 18.683221092225097,
+        "choice_gap": 0.10371241899906232,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.10371241899906232,
+        "hit": 5.71875,
+        "sustained": 8.15625,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.5/frozen": {
+        "net": -4.024656751461082,
+        "choice_gap": 11.80229768969291,
+        "dead_gap": 11.336282266950073,
+        "pseudo_regret": 23.13857995664298,
+        "hit": 91.34375,
+        "sustained": 95.5625,
+        "ruin": 30,
+        "hit_n": 2,
+        "sustained_n": 1
+      },
+      "1.5/yuan": {
+        "net": 18.621537570235766,
+        "choice_gap": 0.05346738848696339,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.05346738848696339,
+        "hit": 5.3125,
+        "sustained": 9.34375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.5/poly2": {
+        "net": 18.61593694226973,
+        "choice_gap": 0.1036233116791271,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.1036233116791271,
+        "hit": 5.71875,
+        "sustained": 8.3125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "2.0/frozen": {
+        "net": -4.427649405739493,
+        "choice_gap": 8.633628748692164,
+        "dead_gap": 15.411143766519517,
+        "pseudo_regret": 24.044772515211683,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 18.659005749571833,
+        "choice_gap": 0.052835031706677166,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.052835031706677166,
+        "hit": 5.3125,
+        "sustained": 8.8125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "2.0/poly2": {
+        "net": 18.58079748862919,
+        "choice_gap": 0.10296889860170913,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.10296889860170913,
+        "hit": 5.71875,
+        "sustained": 8.3125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": 0.07820826094264277,
+      "positive": 19,
+      "negative": 8,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "smooth",
+    "reserve": 1.0,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 16.650674141295756,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -1.2091734112725638,
+          "positive": 7,
+          "negative": 18,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 15.441500730023192,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 15.370934807486446,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 1.2797393338093084,
+          "positive": 18,
+          "negative": 7,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.5432599552614727,
+          "positive": 24,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 0.8349046458827842,
+          "positive": 25,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.7083553093786885,
+          "positive": 2,
+          "negative": 1,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 2.84375,
+          "positive": 3,
+          "negative": 4,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 2.84375,
+          "positive": 5,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.8818156095450579,
+        "ratio_n": 31,
+        "unfavorable_denominators": 1
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 16.650674141295756,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.20239370579510627,
+          "positive": 7,
+          "negative": 21,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 16.44828043550065,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 15.834057376481299,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 0.8166167648144554,
+          "positive": 21,
+          "negative": 7,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.35403503087287663,
+          "positive": 25,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.0409945636565556,
+          "positive": 28,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": -0.686959532783679,
+          "positive": 1,
+          "negative": 3,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -2.71875,
+          "positive": 3,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": -2.28125,
+          "positive": 4,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9079092989395501,
+        "ratio_n": 31,
+        "unfavorable_denominators": 1
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 15.079660327727513,
+        "choice_gap": 0.0,
+        "dead_gap": 5.3847905429646445,
+        "pseudo_regret": 5.3847905429646445,
+        "hit": 26.75,
+        "sustained": 28.40625,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "0.0/yuan": {
+        "net": 15.009094405190767,
+        "choice_gap": 0.02569882404867206,
+        "dead_gap": 5.3847905429646445,
+        "pseudo_regret": 5.410489367013317,
+        "hit": 26.8125,
+        "sustained": 28.53125,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "0.0/poly2": {
+        "net": 14.465437268708163,
+        "choice_gap": 0.0672427019488411,
+        "dead_gap": 6.07587798210471,
+        "pseudo_regret": 6.143120684053551,
+        "hit": 29.65625,
+        "sustained": 31.28125,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "0.5/frozen": {
+        "net": 13.81737611704857,
+        "choice_gap": 0.8669150234591422,
+        "dead_gap": 6.137146633178407,
+        "pseudo_regret": 7.00406165663755,
+        "hit": 29.84375,
+        "sustained": 31.375,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "0.5/yuan": {
+        "net": 13.556897229552229,
+        "choice_gap": 0.2066867763454346,
+        "dead_gap": 6.808094677376839,
+        "pseudo_regret": 7.014781453722273,
+        "hit": 32.53125,
+        "sustained": 34.03125,
+        "ruin": 10,
+        "hit_n": 22,
+        "sustained_n": 22
+      },
+      "0.5/poly2": {
+        "net": 14.066880595708941,
+        "choice_gap": 0.12427225093360489,
+        "dead_gap": 6.53741515434336,
+        "pseudo_regret": 6.661687405276965,
+        "hit": 32.59375,
+        "sustained": 33.59375,
+        "ruin": 10,
+        "hit_n": 22,
+        "sustained_n": 22
+      },
+      "1.0/frozen": {
+        "net": 4.972702800175589,
+        "choice_gap": 6.525454366051832,
+        "dead_gap": 9.675305438786493,
+        "pseudo_regret": 16.200759804838327,
+        "hit": 47.875,
+        "sustained": 49.59375,
+        "ruin": 15,
+        "hit_n": 17,
+        "sustained_n": 17
+      },
+      "1.0/yuan": {
+        "net": 13.99552291843107,
+        "choice_gap": 0.23802820620289514,
+        "dead_gap": 6.53741515434336,
+        "pseudo_regret": 6.775443360546254,
+        "hit": 32.6875,
+        "sustained": 33.40625,
+        "ruin": 10,
+        "hit_n": 22,
+        "sustained_n": 22
+      },
+      "1.0/poly2": {
+        "net": 13.981545335354934,
+        "choice_gap": 0.3153992636610016,
+        "dead_gap": 6.53741515434336,
+        "pseudo_regret": 6.852814418004361,
+        "hit": 32.6875,
+        "sustained": 33.40625,
+        "ruin": 10,
+        "hit_n": 22,
+        "sustained_n": 22
+      },
+      "1.5/frozen": {
+        "net": -1.4808686533181867,
+        "choice_gap": 2.772903957596217,
+        "dead_gap": 20.0689952760745,
+        "pseudo_regret": 22.841899233670716,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "1.5/yuan": {
+        "net": 13.879460890591133,
+        "choice_gap": 0.4852134588983229,
+        "dead_gap": 6.53741515434336,
+        "pseudo_regret": 7.022628613241682,
+        "hit": 32.6875,
+        "sustained": 33.46875,
+        "ruin": 10,
+        "hit_n": 22,
+        "sustained_n": 22
+      },
+      "1.5/poly2": {
+        "net": 14.860028969636105,
+        "choice_gap": 0.6180650772089656,
+        "dead_gap": 5.4479973523913685,
+        "pseudo_regret": 6.0660624296003345,
+        "hit": 27,
+        "sustained": 28.59375,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      },
+      "2.0/frozen": {
+        "net": -1.5710138135682419,
+        "choice_gap": 2.1071788083157856,
+        "dead_gap": 20.897462715038422,
+        "pseudo_regret": 23.00464152335421,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 13.799920993918205,
+        "choice_gap": 0.8606034699314563,
+        "dead_gap": 6.0931458523433335,
+        "pseudo_regret": 6.95374932227479,
+        "hit": 29.65625,
+        "sustained": 31.375,
+        "ruin": 9,
+        "hit_n": 23,
+        "sustained_n": 23
+      },
+      "2.0/poly2": {
+        "net": 14.263043562913058,
+        "choice_gap": 1.108237265605397,
+        "dead_gap": 5.3889184493210305,
+        "pseudo_regret": 6.497155714926428,
+        "hit": 26.9375,
+        "sustained": 29,
+        "ruin": 8,
+        "hit_n": 24,
+        "sustained_n": 24
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": -0.46312256899485293,
+      "positive": 16,
+      "negative": 11,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "smooth",
+    "reserve": 1.5,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 20.741091019727115,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.7398926322198369,
+          "positive": 8,
+          "negative": 24,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 20.001198387507277,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 19.929144504868,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 0.8119465148591141,
+          "positive": 24,
+          "negative": 8,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.1728136506276214,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.0248372276769833,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.147976422950638,
+          "positive": 3,
+          "negative": 2,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0,
+          "positive": 3,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.15625,
+          "positive": 6,
+          "negative": 7,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9609464411458662,
+        "ratio_n": 31,
+        "unfavorable_denominators": 1
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 20.741091019727115,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -0.3860947133789711,
+          "positive": 7,
+          "negative": 25,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "gain_gap": {
+          "mean": 20.35499630634814,
+          "positive": 31,
+          "negative": 1,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 20.677985213769546,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 0.06310580595756902,
+          "positive": 24,
+          "negative": 8,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 0.5973852792458447,
+          "positive": 30,
+          "negative": 2,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.286752468598939,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": -0.6893671893530944,
+          "positive": 1,
+          "negative": 2,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -2.8125,
+          "positive": 6,
+          "negative": 8,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": -2.78125,
+          "positive": 7,
+          "negative": 9,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9965874778740778,
+        "ratio_n": 31,
+        "unfavorable_denominators": 1
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 18.74573895235058,
+        "choice_gap": 0.0,
+        "dead_gap": 1.7394553734686635,
+        "pseudo_regret": 1.7394553734686635,
+        "hit": 13.09375,
+        "sustained": 14.75,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "0.0/yuan": {
+        "net": 18.673685069711304,
+        "choice_gap": 0.028516195310093865,
+        "dead_gap": 1.7394553734686635,
+        "pseudo_regret": 1.7679715687787574,
+        "hit": 13.15625,
+        "sustained": 14.875,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "0.0/poly2": {
+        "net": 19.068727859771982,
+        "choice_gap": 0.08674508879809133,
+        "dead_gap": 1.2968081453954006,
+        "pseudo_regret": 1.383553234193492,
+        "hit": 10.53125,
+        "sustained": 12.90625,
+        "ruin": 2,
+        "hit_n": 30,
+        "sustained_n": 30
+      },
+      "0.5/frozen": {
+        "net": 17.552084850756177,
+        "choice_gap": 1.162908439051931,
+        "dead_gap": 1.4721785321680287,
+        "pseudo_regret": 2.63508697121996,
+        "hit": 10.78125,
+        "sustained": 12.40625,
+        "ruin": 2,
+        "hit_n": 30,
+        "sustained_n": 30
+      },
+      "0.5/yuan": {
+        "net": 18.330169384294027,
+        "choice_gap": 0.3141368382303783,
+        "dead_gap": 2.064840846383133,
+        "pseudo_regret": 2.3789776846135116,
+        "hit": 13.59375,
+        "sustained": 15.25,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "0.5/poly2": {
+        "net": 19.280755552908875,
+        "choice_gap": 0.18571291053653263,
+        "dead_gap": 1.2215831333347036,
+        "pseudo_regret": 1.407296043871236,
+        "hit": 10.28125,
+        "sustained": 13.46875,
+        "ruin": 2,
+        "hit_n": 30,
+        "sustained_n": 30
+      },
+      "1.0/frozen": {
+        "net": 5.977047142070519,
+        "choice_gap": 8.024800722477623,
+        "dead_gap": 6.787973676581618,
+        "pseudo_regret": 14.812774399059242,
+        "hit": 37.0625,
+        "sustained": 40.03125,
+        "ruin": 11,
+        "hit_n": 21,
+        "sustained_n": 21
+      },
+      "1.0/yuan": {
+        "net": 18.45805043545826,
+        "choice_gap": 0.32037737699264224,
+        "dead_gap": 2.064840846383133,
+        "pseudo_regret": 2.3852182233757753,
+        "hit": 13.40625,
+        "sustained": 15.21875,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "1.0/poly2": {
+        "net": 19.64292374493657,
+        "choice_gap": 0.43532515228152074,
+        "dead_gap": 0.691087439140065,
+        "pseudo_regret": 1.1264125914215857,
+        "hit": 7.8125,
+        "sustained": 10.71875,
+        "ruin": 1,
+        "hit_n": 31,
+        "sustained_n": 31
+      },
+      "1.5/frozen": {
+        "net": -1.8793288276631426,
+        "choice_gap": 3.8444361750304914,
+        "dead_gap": 19.266092573448123,
+        "pseudo_regret": 23.110528748478615,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "1.5/yuan": {
+        "net": 18.23845348791316,
+        "choice_gap": 0.6384893129196776,
+        "dead_gap": 2.064840846383133,
+        "pseudo_regret": 2.7033301593028107,
+        "hit": 13.40625,
+        "sustained": 15.28125,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "1.5/poly2": {
+        "net": 19.61687872378748,
+        "choice_gap": 0.8002864008876903,
+        "dead_gap": 0.6074409560423062,
+        "pseudo_regret": 1.4077273569299966,
+        "hit": 7.75,
+        "sustained": 9.5,
+        "ruin": 1,
+        "hit_n": 31,
+        "sustained_n": 31
+      },
+      "2.0/frozen": {
+        "net": -1.9953520673765326,
+        "choice_gap": 3.017572047932232,
+        "dead_gap": 20.45742089469779,
+        "pseudo_regret": 23.47499294263002,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 17.933792437491466,
+        "choice_gap": 1.0533534229870771,
+        "dead_gap": 1.8874317964193015,
+        "pseudo_regret": 2.940785219406379,
+        "hit": 13.15625,
+        "sustained": 15.03125,
+        "ruin": 3,
+        "hit_n": 29,
+        "sustained_n": 29
+      },
+      "2.0/poly2": {
+        "net": 18.682633146393012,
+        "choice_gap": 1.3734975573970305,
+        "dead_gap": 0.6074409560423062,
+        "pseudo_regret": 1.9809385134393367,
+        "hit": 7.71875,
+        "sustained": 10.125,
+        "ruin": 1,
+        "hit_n": 31,
+        "sustained_n": 31
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": -0.7488407089015452,
+      "positive": 17,
+      "negative": 13,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  },
+  {
+    "round": "1001",
+    "law": "smooth",
+    "reserve": 4.0,
+    "methods": {
+      "yuan": {
+        "headroom": {
+          "mean": 24.965958402362784,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -1.1083362950303512,
+          "positive": 7,
+          "negative": 25,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 23.857622107332432,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 23.78908039362359,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 1.1768780087391968,
+          "positive": 26,
+          "negative": 6,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.1784747785754919,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.1784747785754919,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": 0.34375,
+          "positive": 4,
+          "negative": 5,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.4375,
+          "positive": 7,
+          "negative": 6,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9528606917558665,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      },
+      "poly2": {
+        "headroom": {
+          "mean": 24.965958402362784,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "endpoint": {
+          "mean": -1.5824175405468714,
+          "positive": 5,
+          "negative": 27,
+          "pass_pos": false,
+          "pass_neg": true
+        },
+        "gain_gap": {
+          "mean": 23.383540861815913,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "repair": {
+          "mean": 23.35759053330161,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "residual": {
+          "mean": 1.6083678690611738,
+          "positive": 27,
+          "negative": 5,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "pseudo_regret_delta": {
+          "mean": 1.3412163995029334,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "choice_gap_delta": {
+          "mean": 1.3412163995029334,
+          "positive": 32,
+          "negative": 0,
+          "pass_pos": true,
+          "pass_neg": false
+        },
+        "dead_gap_delta": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "hit_delta": {
+          "mean": -0.15625,
+          "positive": 6,
+          "negative": 7,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "sustained_delta": {
+          "mean": 0.5,
+          "positive": 6,
+          "negative": 8,
+          "pass_pos": false,
+          "pass_neg": false
+        },
+        "ratio": 0.9355775635311098,
+        "ratio_n": 32,
+        "unfavorable_denominators": 0
+      }
+    },
+    "metrics": {
+      "0.0/frozen": {
+        "net": 20.49852913822703,
+        "choice_gap": 0.0,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.0,
+        "hit": 5,
+        "sustained": 7.40625,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.0/yuan": {
+        "net": 20.429987424518185,
+        "choice_gap": 0.02931056687157911,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.02931056687157911,
+        "hit": 5.0625,
+        "sustained": 8.09375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.0/poly2": {
+        "net": 20.47257880971273,
+        "choice_gap": 0.0888870279984002,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.0888870279984002,
+        "hit": 5.21875,
+        "sustained": 7.59375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/frozen": {
+        "net": 19.234025509871866,
+        "choice_gap": 1.2092911072170105,
+        "dead_gap": 0.0,
+        "pseudo_regret": 1.2092911072170105,
+        "hit": 5.3125,
+        "sustained": 7.21875,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/yuan": {
+        "net": 20.233666720878418,
+        "choice_gap": 0.3181756120620676,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.3181756120620676,
+        "hit": 5.4375,
+        "sustained": 8.34375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "0.5/poly2": {
+        "net": 20.422108682115365,
+        "choice_gap": 0.19830914697787877,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.19830914697787877,
+        "hit": 5.09375,
+        "sustained": 8.28125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.0/frozen": {
+        "net": 8.45422929969656,
+        "choice_gap": 11.421075451134033,
+        "dead_gap": 0.904390173021947,
+        "pseudo_regret": 12.32546562415598,
+        "hit": 14.40625,
+        "sustained": 22.71875,
+        "ruin": 2,
+        "hit_n": 30,
+        "sustained_n": 30
+      },
+      "1.0/yuan": {
+        "net": 20.19600499274383,
+        "choice_gap": 0.36580117399459977,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.36580117399459977,
+        "hit": 5.25,
+        "sustained": 8.5625,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.0/poly2": {
+        "net": 20.230591972804845,
+        "choice_gap": 0.447009013108382,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.447009013108382,
+        "hit": 5.125,
+        "sustained": 8.03125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.5/frozen": {
+        "net": -4.313383677742449,
+        "choice_gap": 11.26230382832866,
+        "dead_gap": 14.27683711280311,
+        "pseudo_regret": 25.53914094113177,
+        "hit": 94.125,
+        "sustained": 97,
+        "ruin": 31,
+        "hit_n": 1,
+        "sustained_n": 0
+      },
+      "1.5/yuan": {
+        "net": 19.977205806329067,
+        "choice_gap": 0.717226623159309,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.717226623159309,
+        "hit": 5.25,
+        "sustained": 8.375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "1.5/poly2": {
+        "net": 19.86569004360376,
+        "choice_gap": 0.8355422901306162,
+        "dead_gap": 0.0,
+        "pseudo_regret": 0.8355422901306162,
+        "hit": 5.09375,
+        "sustained": 7.46875,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "2.0/frozen": {
+        "net": -4.467429264135755,
+        "choice_gap": 8.193448079926103,
+        "dead_gap": 17.748828210601108,
+        "pseudo_regret": 25.94227629052721,
+        "hit": 97,
+        "sustained": 97,
+        "ruin": 32,
+        "hit_n": 0,
+        "sustained_n": 0
+      },
+      "2.0/yuan": {
+        "net": 19.321651129487833,
+        "choice_gap": 1.2077853454470708,
+        "dead_gap": 0.0,
+        "pseudo_regret": 1.2077853454470708,
+        "hit": 5.40625,
+        "sustained": 8.53125,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      },
+      "2.0/poly2": {
+        "net": 18.890161269165855,
+        "choice_gap": 1.4301034275013336,
+        "dead_gap": 0.0,
+        "pseudo_regret": 1.4301034275013336,
+        "hit": 5.0625,
+        "sustained": 8.09375,
+        "ruin": 0,
+        "hit_n": 32,
+        "sustained_n": 32
+      }
+    },
+    "Yuan_minus_Poly2_repair": {
+      "mean": 0.4314898603219772,
+      "positive": 18,
+      "negative": 12,
+      "pass_pos": false,
+      "pass_neg": false
+    }
+  }
+]

@@ -1,0 +1,1222 @@
+{
+  "first": {
+    "n": 21,
+    "roots": [
+      1
+    ],
+    "by_d": {
+      "128": 9,
+      "32": 10,
+      "8": 2
+    },
+    "by_mode": {
+      "wall": 10,
+      "count": 11
+    },
+    "by_case": {
+      "binary-product": 9,
+      "continuous": 12
+    }
+  },
+  "resumed": {
+    "n": 1515,
+    "roots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "by_d": {
+      "128": 503,
+      "32": 502,
+      "8": 510
+    },
+    "by_mode": {
+      "wall": 758,
+      "count": 757
+    },
+    "by_case": {
+      "binary-product": 759,
+      "continuous": 756
+    }
+  },
+  "incident": [
+    {
+      "key": [
+        1,
+        41,
+        "wall"
+      ],
+      "factors": [
+        128,
+        6,
+        24,
+        0.0,
+        "binary-product"
+      ],
+      "arm_order": [
+        "poly2",
+        "sparse_omp",
+        "truncdict",
+        "yuan"
+      ],
+      "cause_logged": "shared fit comparison; arm unknown"
+    },
+    {
+      "key": [
+        15,
+        7,
+        "wall"
+      ],
+      "factors": [
+        8,
+        3,
+        72,
+        0.15,
+        "binary-product"
+      ],
+      "arm_order": [
+        "poly2",
+        "sparse_omp",
+        "truncdict",
+        "yuan"
+      ],
+      "cause_logged": "wrapper catch; arm unknown"
+    }
+  ],
+  "unique_tapes": 768,
+  "gaterows": [
+    {
+      "cell": 0,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 2,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 0,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 1,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 1,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 2,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 2,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 2,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 3,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 3,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 4,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 4,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 5,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 5,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 6,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 6,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 7,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 7,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 1,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 8,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 5,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 8,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 5,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 9,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 9,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 10,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 10,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 11,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 11,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 12,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 2,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 12,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 13,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 13,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 14,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 14,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 15,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 15,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 16,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 16,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 5,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 17,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 2,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 17,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 18,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 18,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 2,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 19,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 19,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 20,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 20,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 21,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 21,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 22,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 22,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 23,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 23,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 24,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 24,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 25,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 25,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 26,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 7,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 26,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 7,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 27,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 2,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 27,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 28,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 5,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 28,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 5,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 29,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 29,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 30,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 30,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 4,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 31,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 31,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 32,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 2,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 32,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 9,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 33,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 33,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 34,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 34,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 9,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 35,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 35,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 36,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 36,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 37,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 37,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 38,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 38,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 39,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 39,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 40,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 3,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 40,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 5,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 41,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 41,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 1,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 42,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 42,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 43,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 43,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 44,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 15,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 44,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 45,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 45,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 46,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 16,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 46,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 47,
+      "mode": "count",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 1,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    },
+    {
+      "cell": 47,
+      "mode": "wall",
+      "actual": 0,
+      "ignore_overrun": 0,
+      "perfect_clock_accuracy_bound": 0,
+      "incident_favorable_bound": 0,
+      "clean_excluding_roots": 0
+    }
+  ],
+  "count_four": [
+    {
+      "cell": 33,
+      "factors": [
+        128,
+        3,
+        24,
+        0.0,
+        "binary-product"
+      ],
+      "count_pass": 15,
+      "count": {
+        "yuan": {
+          "mse": 1.0303819444444442,
+          "ms": 19.174188375473022,
+          "over": 0
+        },
+        "sparse_omp": {
+          "mse": 1.0806003121863132,
+          "ms": 8.48038587719202,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 1.1188003804176168,
+          "ms": 0.28806854970753193,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 1.0538194444444446,
+          "ms": 49.44417788647115,
+          "over": 0
+        }
+      },
+      "wall": {
+        "yuan": {
+          "mse": 1.0303819444444442,
+          "ms": 17.608144087716937,
+          "over": 0
+        },
+        "sparse_omp": {
+          "mse": 1.0538194444444446,
+          "ms": 12.629345525056124,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 1.1188003804176168,
+          "ms": 0.29485858976840973,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 1.0729166666666665,
+          "ms": 40.20567354746163,
+          "over": 0
+        }
+      },
+      "wall_pairs_vs_omp": 0,
+      "wall_joint": 0
+    },
+    {
+      "cell": 37,
+      "factors": [
+        128,
+        3,
+        72,
+        0.0,
+        "binary-product"
+      ],
+      "count_pass": 16,
+      "count": {
+        "yuan": {
+          "mse": 1.007716049382716,
+          "ms": 127.52303294837475,
+          "over": 0
+        },
+        "sparse_omp": {
+          "mse": 1.0258487654320987,
+          "ms": 9.212641511112452,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 1.2274824104961777,
+          "ms": 0.7739183492958546,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 1.07432964944735,
+          "ms": 41.130873607471585,
+          "over": 0
+        }
+      },
+      "wall": {
+        "yuan": {
+          "mse": 1.007716049382716,
+          "ms": 42.9156688041985,
+          "over": 5
+        },
+        "sparse_omp": {
+          "mse": 1.007716049382716,
+          "ms": 13.186596566811204,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 1.2274824104961777,
+          "ms": 0.8333651348948479,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 1.0258487654320987,
+          "ms": 40.26438039727509,
+          "over": 0
+        }
+      },
+      "wall_pairs_vs_omp": 0,
+      "wall_joint": 0
+    },
+    {
+      "cell": 44,
+      "factors": [
+        128,
+        6,
+        72,
+        0.0,
+        "continuous"
+      ],
+      "count_pass": 15,
+      "count": {
+        "yuan": {
+          "mse": 0.033702678620760526,
+          "ms": 140.19660069607198,
+          "over": 0
+        },
+        "sparse_omp": {
+          "mse": 0.07305627101299086,
+          "ms": 9.180395631119609,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 0.12107668502257046,
+          "ms": 0.8172020316123962,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 0.11190046642004375,
+          "ms": 42.77877067215741,
+          "over": 0
+        }
+      },
+      "wall": {
+        "yuan": {
+          "mse": 0.14699533713148122,
+          "ms": 45.212939381599426,
+          "over": 11
+        },
+        "sparse_omp": {
+          "mse": 0.04323873641724223,
+          "ms": 13.962096301838756,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 0.12107668502257046,
+          "ms": 0.7967795245349407,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 0.13234926517336615,
+          "ms": 40.24698422290385,
+          "over": 0
+        }
+      },
+      "wall_pairs_vs_omp": 0,
+      "wall_joint": 0
+    },
+    {
+      "cell": 46,
+      "factors": [
+        128,
+        6,
+        72,
+        0.15,
+        "continuous"
+      ],
+      "count_pass": 16,
+      "count": {
+        "yuan": {
+          "mse": 0.048182825856348366,
+          "ms": 137.05787295475602,
+          "over": 0
+        },
+        "sparse_omp": {
+          "mse": 0.08486833830200083,
+          "ms": 9.255294455215335,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 0.12629776508598306,
+          "ms": 0.8191843517124653,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 0.11535218489898114,
+          "ms": 41.77355393767357,
+          "over": 0
+        }
+      },
+      "wall": {
+        "yuan": {
+          "mse": 0.15086196224644455,
+          "ms": 45.49788753502071,
+          "over": 10
+        },
+        "sparse_omp": {
+          "mse": 0.05244303264773477,
+          "ms": 13.411612482741475,
+          "over": 0
+        },
+        "poly2": {
+          "mse": 0.12629776508598306,
+          "ms": 0.8305010851472616,
+          "over": 0
+        },
+        "truncdict": {
+          "mse": 0.140363101769774,
+          "ms": 40.25866207666695,
+          "over": 0
+        }
+      },
+      "wall_pairs_vs_omp": 0,
+      "wall_joint": 0
+    }
+  ],
+  "overrun": {
+    "('wall', 'poly2', 128)": 0,
+    "('wall', 'sparse_omp', 128)": 0,
+    "('wall', 'truncdict', 128)": 0,
+    "('wall', 'yuan', 128)": 68,
+    "('count', 'poly2', 128)": 0,
+    "('count', 'sparse_omp', 128)": 0,
+    "('count', 'truncdict', 128)": 0,
+    "('count', 'yuan', 128)": 0,
+    "('count', 'poly2', 32)": 0,
+    "('count', 'sparse_omp', 32)": 0,
+    "('count', 'truncdict', 32)": 0,
+    "('count', 'yuan', 32)": 0,
+    "('wall', 'poly2', 32)": 0,
+    "('wall', 'sparse_omp', 32)": 0,
+    "('wall', 'truncdict', 32)": 2,
+    "('wall', 'yuan', 32)": 0,
+    "('wall', 'poly2', 8)": 0,
+    "('wall', 'sparse_omp', 8)": 0,
+    "('wall', 'truncdict', 8)": 0,
+    "('wall', 'yuan', 8)": 0,
+    "('count', 'poly2', 8)": 0,
+    "('count', 'sparse_omp', 8)": 0,
+    "('count', 'truncdict', 8)": 0,
+    "('count', 'yuan', 8)": 0
+  }
+}

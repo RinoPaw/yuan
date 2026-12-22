@@ -1,0 +1,23 @@
+PASS archival raw/tape SHA, paired conservation, all ruin and headroom identities 352
+0951 quadratic 1.5 yuan headroom endpoint gain residual regret hit sustained 17.088461 0.616695 17.705156 -0.760594 -0.492319 -2.6875 -2 ratio 1.044509 31 Y-P repair -1.105964 False
+0951 quadratic 1.5 poly2 headroom endpoint gain residual regret hit sustained 17.088461 0.007067 17.095528 -1.866558 0.002104 0 0.5625 ratio 1.109228 31 Y-P repair -1.105964 False
+0951 quadratic 4.0 yuan headroom endpoint gain residual regret hit sustained 22.675328 0.0242 22.699527 0.029507 0.022692 -0.3125 0.375 ratio 0.998699 32 Y-P repair -0.143359 False
+0951 quadratic 4.0 poly2 headroom endpoint gain residual regret hit sustained 22.675328 0.007067 22.682394 -0.113852 0.002104 0 0.5625 ratio 1.005021 32 Y-P repair -0.143359 False
+1001 cubic 1.0 yuan headroom endpoint gain residual regret hit sustained 20.277015 -0.939902 19.337114 1.644872 0.874847 -0.25 -0.5625 ratio 0.918904 29 Y-P repair 1.067734 False
+1001 cubic 1.0 poly2 headroom endpoint gain residual regret hit sustained 20.277015 -2.008429 18.268586 2.712606 1.832244 3.5 2.96875 ratio 0.866262 29 Y-P repair 1.067734 False
+1001 cubic 1.5 yuan headroom endpoint gain residual regret hit sustained 23.439049 -1.142063 22.296986 1.250692 0.486941 -2.71875 -2.40625 ratio 0.946641 32 Y-P repair 1.456411 False
+1001 cubic 1.5 poly2 headroom endpoint gain residual regret hit sustained 23.439049 -2.175877 21.263172 2.707103 1.809459 3.6875 2.1875 ratio 0.884505 32 Y-P repair 1.456411 False
+1001 cubic 4.0 yuan headroom endpoint gain residual regret hit sustained 28.122176 -1.653553 26.468623 1.738838 1.180608 -0.09375 0.21875 ratio 0.938168 32 Y-P repair 0.272933 False
+1001 cubic 4.0 poly2 headroom endpoint gain residual regret hit sustained 28.122176 -1.850703 26.271473 2.011771 1.324045 0.78125 0.53125 ratio 0.928463 32 Y-P repair 0.272933 False
+1001 quadratic 1.0 yuan headroom endpoint gain residual regret hit sustained 14.459444 1.434345 15.893789 -0.583081 -1.35394 -5.75 -5.53125 ratio 1.040302 29 Y-P repair 0.301609 False
+1001 quadratic 1.0 poly2 headroom endpoint gain residual regret hit sustained 14.459444 -0.083177 14.376267 -0.281472 0.000251 0 0.1875 ratio 1.019455 29 Y-P repair 0.301609 False
+1001 quadratic 1.5 yuan headroom endpoint gain residual regret hit sustained 19.156882 -0.604215 18.552667 0.744258 0.261209 -0.28125 1.46875 ratio 0.944434 30 Y-P repair 0.405476 False
+1001 quadratic 1.5 poly2 headroom endpoint gain residual regret hit sustained 19.156882 -0.085402 19.071479 1.149734 0.002164 0 0.1875 ratio 0.939687 30 Y-P repair 0.405476 False
+1001 quadratic 4.0 yuan headroom endpoint gain residual regret hit sustained 23.201155 0.012697 23.213852 0.114499 0.024983 -0.1875 -0.90625 ratio 0.995065 32 Y-P repair 0.078208 False
+1001 quadratic 4.0 poly2 headroom endpoint gain residual regret hit sustained 23.201155 -0.078308 23.122847 0.192708 -0.007171 0 0.375 ratio 0.991694 32 Y-P repair 0.078208 False
+1001 smooth 1.0 yuan headroom endpoint gain residual regret hit sustained 16.650674 -1.209173 15.441501 1.279739 1.54326 2.84375 2.84375 ratio 0.881816 31 Y-P repair -0.463123 False
+1001 smooth 1.0 poly2 headroom endpoint gain residual regret hit sustained 16.650674 -0.202394 16.44828 0.816617 0.354035 -2.71875 -2.28125 ratio 0.907909 31 Y-P repair -0.463123 False
+1001 smooth 1.5 yuan headroom endpoint gain residual regret hit sustained 20.741091 -0.739893 20.001198 0.811947 1.172814 0 0.15625 ratio 0.960946 31 Y-P repair -0.748841 False
+1001 smooth 1.5 poly2 headroom endpoint gain residual regret hit sustained 20.741091 -0.386095 20.354996 0.063106 0.597385 -2.8125 -2.78125 ratio 0.996587 31 Y-P repair -0.748841 False
+1001 smooth 4.0 yuan headroom endpoint gain residual regret hit sustained 24.965958 -1.108336 23.857622 1.176878 1.178475 0.34375 0.4375 ratio 0.952861 32 Y-P repair 0.43149 False
+1001 smooth 4.0 poly2 headroom endpoint gain residual regret hit sustained 24.965958 -1.582418 23.383541 1.608368 1.341216 -0.15625 0.5 ratio 0.935578 32 Y-P repair 0.43149 False
