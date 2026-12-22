@@ -13,7 +13,7 @@
 
 逆风位移模型原有延迟项，时间信息有可辨识价值；固定时序基线复现就停止刷这道题。结果 exit 0，stderr 空；16/16 同时比无时序与错序各低至少 10% MSE。中位 MSE：有序阿原 0.000242243188、无时序 0.080073738574、错序 0.083751464535、有序 RLS 0.015310919010、有序 Poly2 0.000242243188。Poly2 对阿原 12/16 逐对浮点同值，其余最大绝对差 2.085e-8。已提供 dX/EMA，不是自主发明时序算子。旧 shuffled_ctrl 改了目标物理，不作本轮负控。此题只留作时序正对照；若续，测试未预给的延迟变化，保留固定强基线。本轮只在既有离线 lab 跑，非线上游戏。
 
-持久档案：rino-tx:~/yuan-dynamics/rounds/LEO-20261222-0926-A/，含预登记、脚本、原始逐对、空 stderr 和三份源码快照；散列如下。
+持久档案：rino-tx:~/yuan-dynamics/rounds/LEO-20261222-0926-A/，含预登记、脚本、原始逐对、空 stderr 和三份源码快照；散列如下。1021 已按原哈希复制七件到[仓库 A 原件及校验](A/SHA256SUMS)，未重跑。复现时从新副本的 `A/` 运行 `sha256sum -c SHA256SUMS`，用 Python 3.14 与 NumPy 执行 `python3 -B run.py > result-reproduced.jsonl 2> error-reproduced.log`；不要覆盖原始结果，计时不要求逐字节一致。
 
 ```text
 1cabc3747b2f0b8b8c0202db1489c626a3368ea0653004cbff893e584d149660  PREREG.md
