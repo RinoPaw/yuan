@@ -1,0 +1,54 @@
+{
+  "pairs": 16,
+  "joint_h1": 0,
+  "exact_reproduction": 16,
+  "max_delta": 1.1102230246251565e-16,
+  "both_sources": 16,
+  "medians": {
+    "compatible": {
+      "frozen_product": 3.139276307071558e-05,
+      "generic_symbolic": 3.139276307071553e-05,
+      "cold_dictionary": 0.01988415165276891,
+      "source_refit": 3.701090107562531e-05
+    },
+    "reverse": {
+      "frozen_product": 0.053889250404748484,
+      "generic_symbolic": 0.05388925040474849,
+      "cold_dictionary": 0.019264893331387728,
+      "source_refit": 3.6444661926404536e-05
+    },
+    "alternate_sum": {
+      "frozen_product": 0.24346098969997548,
+      "generic_symbolic": 0.24346098969997548,
+      "cold_dictionary": 0.1940760774747105,
+      "source_refit": 3.703532103817972e-05
+    }
+  },
+  "were_accepted": {
+    "compatible": {
+      "frozen_product": 16,
+      "generic_symbolic": 16,
+      "cold_dictionary": 10,
+      "source_refit": 16
+    },
+    "reverse": {
+      "frozen_product": 0,
+      "generic_symbolic": 0,
+      "cold_dictionary": 8,
+      "source_refit": 16
+    },
+    "alternate_sum": {
+      "frozen_product": 0,
+      "generic_symbolic": 0,
+      "cold_dictionary": 6,
+      "source_refit": 16
+    }
+  },
+  "compatible_sound": {
+    "frozen_product": 16,
+    "generic_symbolic": 16,
+    "cold_dictionary": 4,
+    "source_refit": 16
+  },
+  "grammar_n": 494
+}

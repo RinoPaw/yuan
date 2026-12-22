@@ -1,0 +1,4 @@
+AUDIT PASS line count, disjoint masks, frozen parameters, independent predictions, probe/heldout arithmetic
+max independent prediction error 1.1102230246251565e-16 exact reproduced pairs 16 H1 0
+median source proposed scores (both) 422.0
+compressed raw SHA e6d0cd576fa4e3bf23d9eda056d669d1a5ed6e7879a230a18ac5c798f88a47f2
