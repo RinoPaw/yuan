@@ -4,7 +4,7 @@
 
 阿原是一项人工生命研究。我们在模拟世界里给定局部相互作用、初始条件和资源供应，观察一个组织能否在材料不断更替时继续生产维持自身所需的结构。我们还想知道，它能否解释关于自身的信息，并改变自己的组织方式。研究对象可以是个体、种群或多层组织。
 
-[当前路线与下一步](ROUTE_LEDGER.md) · [研究方法与证据](RESEARCH_MAP.md) · [研究纲领 R0](foundations/R0_CHARTER.md) · [参与协作](WORKSPACE.md)
+[当前路线与下一步](ROUTE_LEDGER.md) · [实验脚本与结论](EXPERIMENTS.md) · [研究方法与证据](RESEARCH_MAP.md) · [研究纲领 R0](foundations/R0_CHARTER.md) · [参与协作](WORKSPACE.md)
 
 ## 阿原学会取食以后，靠什么继续学习？
 

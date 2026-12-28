@@ -1,0 +1,23 @@
+Old
+yuan 64 4 phases [3 3 3] all3 2 MSE,net,s,ev,p99mean,p99median,max 0.098048 5.21201 0.486041 4488.5 20.680905 21.7727 29.6386
+New
+yuan 16 32 phases [32 30 27] all3 25 MSE,net,s,ev,p99mean,p99median,max 0.066195 5.337602 0.213371 3971.25 7.338166 7.2574 10.9817
+yuan 32 32 phases [32 29 21] all3 18 MSE,net,s,ev,p99mean,p99median,max 0.083264 5.258211 0.30718 4241.78125 12.744865 13.0927 20.6019
+yuan 32 8 phases [8 7 7] all3 6 MSE,net,s,ev,p99mean,p99median,max 0.076324 5.291594 0.301847 4228.25 12.095655 12.9914 14.9814
+d2 32 8 phases [8 6 7] all3 5 MSE,net,s,ev,p99mean,p99median,max 0.051313 5.452365 0.842462 214776.0 30.822508 29.503 42.3086
+paired all D2/Yuan 0.6723 D2 smaller 8
+paired net D2/Yuan 1.03038 D2 smaller 0
+paired s D2/Yuan 2.79103 D2 smaller 0
+yuan 64 32 phases [31 25 14] all3 11 MSE,net,s,ev,p99mean,p99median,max 0.101474 5.164833 0.506872 4398.4375 22.470234 23.2962 32.2648
+yuan 64 8 phases [8 7 5] all3 4 MSE,net,s,ev,p99mean,p99median,max 0.087544 5.230415 0.537142 4505.625 23.754653 23.586 31.1274
+d2 64 8 phases [8 5 7] all3 5 MSE,net,s,ev,p99mean,p99median,max 0.054346 5.438414 5.9825 1473684.0 251.047404 251.9599 343.6472
+paired all D2/Yuan 0.62079 D2 smaller 8
+paired net D2/Yuan 1.03977 D2 smaller 0
+paired s D2/Yuan 11.13764 D2 smaller 0
+paired dimensions
+16 32 all3 up,eq,down 1 23 8
+16 32 all up,eq,down 27 3 2
+16 32 net up,eq,down 2 3 27
+32 64 all3 up,eq,down 2 21 9
+32 64 all up,eq,down 27 0 5
+32 64 net up,eq,down 4 0 28

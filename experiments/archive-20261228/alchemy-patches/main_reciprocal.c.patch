@@ -1,0 +1,88 @@
+--- a/main.c
++++ b/main_reciprocal.c
+@@ -77,5 +77,5 @@
+   set_parameters (IN_FILE, &S, &L_par, &RandEx_par);
+   L = initialize_lambda (L_par);
+-  initialize_socket (PEEP_PORT);                   /* we are server */
++  /* offline batch: no IPC listener */                   /* we are server */
+   if (S->type_check)
+     initialize_type_synthesis (TYPER, TYPER_PORT); /* we are client */
+@@ -83,5 +83,5 @@
+ 
+   Peep = (access *) space (sizeof (access));
+-  Peep->ctrl = 1;
++  Peep->ctrl = 1; Peep->show = 1;
+ 
+   /*- if requested, do the pair interactions only -----------*/
+@@ -118,5 +118,5 @@
+       /* IPC PEEPHOLE ----------------------------------------*/
+ 
+-      if (peephole (PEEP_PORT, Peep))
++      if (0)
+ 	peep(Peep, &S, &L_par, &L, &RandEx_par);
+     }
+@@ -288,33 +288,44 @@
+ L1collide (simulation * S, interpreter * L)
+ {
+-  int i;
++  int i, zone, other, mutual, distinct, cross; double contact;
+   char *p;
+   REC *A;
+   REC *B;
+-  react *reaction;
++  react *reaction, *reverse;
++  char *kind=getenv("YUAN_RECIPROCAL");
+ 
+ /*- choose two objects at random --------------------------*/
+ 
+-  A = choose_from_system (0, S);
++  zone=choose_system(S); contact=atof(getenv("YUAN_CONTACT") ? getenv("YUAN_CONTACT") : "0.1"); A=choose_from_system(zone,S);
+ 
+   do				/* avoid physical self-collision */
+     {
+-      B = choose_from_system (0, S);
+-    }
+-  while (strcmp (A->object, B->object) == 0 && A->instances == 1);
+-
+-  /* - make them react --------------------------------------- */
+-
+-  reaction = Reaction (A, B, S, L, Peep->show);
+-
+-  /* - add the products to the reactor ----------------------- */
+-  
+-  if (reaction)
+-    {
+-      i = -1;
+-      while (p = reaction->product[++i]) 
+-	add_to_system (0, p, S, (S->type_check && S->type_save));
+-      free (reaction);
+-    }
++      other=urn()<contact ? choose_system(S) : zone; B=choose_from_system(other,S);
++    }
++  while (zone == other && strcmp (A->object, B->object) == 0 && A->instances == 1);
++
++  /* Compute both products before either population is changed. */
++  cross=(zone!=other);
++  reaction=Reaction(A,B,S,L,0);
++  reverse=cross ? Reaction(B,A,S,L,0) : NULL;
++  mutual=(reaction!=NULL && reverse!=NULL);
++  distinct=mutual && strcmp(reaction->product[0],reverse->product[0])!=0;
++  fprintf(stdout,"EVENT: %d %d %d %d %d %d %d\n",S->bangs,zone,other,reaction!=NULL,reverse!=NULL,mutual,distinct);
++  fprintf(stdout,"OP1: %s\nOP2: %s\n",A->object,B->object);
++  if(reaction) fprintf(stdout,"P1: %s\n",reaction->product[0]);
++  if(reverse) fprintf(stdout,"P2: %s\n",reverse->product[0]);
++  /* All modes deposit at most one object; reverse is tested, not deposited.
++     Both conditions have identical opportunity sampling and reduction budget. */
++  if(reaction) {
++    if(!cross || !kind || !strcmp(kind,"unilateral") ||
++        (!strcmp(kind,"reciprocal") && distinct) ||
++        (!strcmp(kind,"random") && urn()<.55)) {
++      fprintf(stdout,"INSERT: %d\n",zone);
++      add_to_system(zone,reaction->product[0],S,0);
++    } else free(reaction->product[0]);
++    free(reaction);
++  }
++  if(reverse) {free(reverse->product[0]);free(reverse);}
++
+ }
+ 

@@ -1,0 +1,102 @@
+--- a/main.c
++++ b/main_material.c
+@@ -77,5 +77,5 @@
+   set_parameters (IN_FILE, &S, &L_par, &RandEx_par);
+   L = initialize_lambda (L_par);
+-  initialize_socket (PEEP_PORT);                   /* we are server */
++  /* offline batch: no IPC listener */                   /* we are server */
+   if (S->type_check)
+     initialize_type_synthesis (TYPER, TYPER_PORT); /* we are client */
+@@ -83,5 +83,5 @@
+ 
+   Peep = (access *) space (sizeof (access));
+-  Peep->ctrl = 1;
++  Peep->ctrl = 1; Peep->show = 1;
+ 
+   /*- if requested, do the pair interactions only -----------*/
+@@ -118,5 +118,5 @@
+       /* IPC PEEPHOLE ----------------------------------------*/
+ 
+-      if (peephole (PEEP_PORT, Peep))
++      if (0)
+ 	peep(Peep, &S, &L_par, &L, &RandEx_par);
+     }
+@@ -285,8 +285,25 @@
+ /* simplified version for one L1 only */
+ 
++
++/* Contact is a function of the actual common material, not a stored link. */
++static AVL_TREE * comparison_tree;
++static int overlap_count;
++static void match_material(void *unused, REC *node) {
++  int found;
++  REC *other=AVL(FIND,comparison_tree,node->object,&found);
++  if(other) overlap_count += node->instances < other->instances ? node->instances : other->instances;
++}
++static int common_material(simulation *S,int a,int b) {
++  comparison_tree=S->Org[b]->Objects; overlap_count=0;
++  traverse_AVL(S->Org[a]->Objects,match_material);
++  return overlap_count;
++}
++
+ PRIVATE void
+ L1collide (simulation * S, interpreter * L)
+ {
+-  int i;
++  int i,j,k,zone,other, counts[6];
++  double w[6], link[4][4], mean=0,draw,total;
++  char *mode=getenv("YUAN_MATERIAL_MODE");
+   char *p;
+   REC *A;
+@@ -296,15 +313,39 @@
+ /*- choose two objects at random --------------------------*/
+ 
+-  A = choose_from_system (0, S);
++  if(S->systems!=4) exit(2);
++  k=0;
++  for(i=0;i<4;i++) for(j=i+1;j<4;j++) {
++    counts[k]=common_material(S,i,j);
++    w[k]=.2+3.0*counts[k]/(counts[k]+4.0);
++    mean+=w[k++]/6.0;
++  }
++  k=0;
++  for(i=0;i<4;i++) {
++    link[i][i]=2.0;
++    for(j=i+1;j<4;j++) {
++      link[i][j]=link[j][i]=mode && !strcmp(mode,"uniform") ? mean :
++          mode && !strcmp(mode,"reverse") ? w[5-k] : w[k];
++      k++;
++    }
++  }
++  if(S->bangs%100==0) {
++    fprintf(stdout,"MATERIAL: %d",S->bangs);
++    for(k=0;k<6;k++) fprintf(stdout," %d",counts[k]);
++    fprintf(stdout,"\n");
++  }
++  zone=choose_system(S); A=choose_from_system(zone,S);
+ 
+   do				/* avoid physical self-collision */
+     {
+-      B = choose_from_system (0, S);
+-    }
+-  while (strcmp (A->object, B->object) == 0 && A->instances == 1);
++      total=0; for(j=0;j<4;j++) total+=link[zone][j];
++      draw=urn()*total;
++      for(other=0;other<3;other++) {draw-=link[zone][other]; if(draw<0) break;}
++      B=choose_from_system(other,S);
++    }
++  while (zone == other && strcmp (A->object, B->object) == 0 && A->instances == 1);
+ 
+   /* - make them react --------------------------------------- */
+ 
+-  reaction = Reaction (A, B, S, L, Peep->show);
++  fprintf(stdout,"PATCH: %d %d\n",zone,other); reaction = Reaction (A, B, S, L, Peep->show);
+ 
+   /* - add the products to the reactor ----------------------- */
+@@ -314,5 +355,5 @@
+       i = -1;
+       while (p = reaction->product[++i]) 
+-	add_to_system (0, p, S, (S->type_check && S->type_save));
++	add_to_system (zone, p, S, (S->type_check && S->type_save));
+       free (reaction);
+     }

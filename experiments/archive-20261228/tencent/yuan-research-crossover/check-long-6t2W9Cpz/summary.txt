@@ -1,0 +1,18 @@
+16 of 16
+16 Yuan 4 sec/mse/late/net/ev 2.494552 0.012159 0.002985 5.493317 37736.5
+seconds by cycle [0.621935 0.641431 0.594324 0.636862] mse by cycle [0.028215 0.005758 0.009856 0.004808]
+16 D2 4 sec/mse/late/net/ev 2.388723 0.008909 0.00201 5.501195 276028.0
+seconds by cycle [0.648437 0.600974 0.571898 0.567414] mse by cycle [0.023774 0.004232 0.004515 0.003113]
+9200 ratio D2 time vs Yuan, deltas Y-D mse net 0.936 0.00509 -0.00873
+9201 ratio D2 time vs Yuan, deltas Y-D mse net 1.213 0.00116 -0.00848
+9202 ratio D2 time vs Yuan, deltas Y-D mse net 0.917 0.00728 -0.01567
+9203 ratio D2 time vs Yuan, deltas Y-D mse net 0.824 -0.00053 0.00136
+32 Yuan 4 sec/mse/late/net/ev 3.270852 0.013698 0.003289 5.482406 38254.5
+seconds by cycle [0.788988 0.886574 0.849598 0.745692] mse by cycle [0.034474 0.006386 0.007032 0.006901]
+32 D2 4 sec/mse/late/net/ev 8.701538 0.008444 0.002113 5.501539 1746468.0
+seconds by cycle [2.370321 2.063706 2.233904 2.033606] mse by cycle [0.024007 0.004135 0.002787 0.002849]
+9200 ratio D2 time vs Yuan, deltas Y-D mse net 1.856 0.00662 -0.01716
+9201 ratio D2 time vs Yuan, deltas Y-D mse net 3.237 0.00615 -0.03192
+9202 ratio D2 time vs Yuan, deltas Y-D mse net 3.167 0.00534 -0.01564
+9203 ratio D2 time vs Yuan, deltas Y-D mse net 2.823 0.00291 -0.01182
+Max buffer, memory 48 6

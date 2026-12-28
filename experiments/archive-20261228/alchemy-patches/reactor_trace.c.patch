@@ -1,0 +1,14 @@
+--- a/reactor.c
++++ b/reactor_trace.c
+@@ -62,4 +62,5 @@
+       
+       node->instances++;
++      fprintf(stdout,"ADD: %s\n",node->object);
+       S->Org[id]->State.num_objects++;
+       S->num_objects++;
+@@ -173,4 +174,5 @@
+   if (nodeA)
+     {
++      fprintf(stdout,"DEL: %s\n",nodeA->object);
+       nodeA->instances--;
+       S->Org[id]->State.num_objects--;

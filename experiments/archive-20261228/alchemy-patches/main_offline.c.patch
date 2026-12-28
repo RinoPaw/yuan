@@ -1,0 +1,16 @@
+--- a/main.c
++++ b/main_offline.c
+@@ -77,5 +77,5 @@
+   set_parameters (IN_FILE, &S, &L_par, &RandEx_par);
+   L = initialize_lambda (L_par);
+-  initialize_socket (PEEP_PORT);                   /* we are server */
++  /* offline batch: no IPC listener */                   /* we are server */
+   if (S->type_check)
+     initialize_type_synthesis (TYPER, TYPER_PORT); /* we are client */
+@@ -118,5 +118,5 @@
+       /* IPC PEEPHOLE ----------------------------------------*/
+ 
+-      if (peephole (PEEP_PORT, Peep))
++      if (0)
+ 	peep(Peep, &S, &L_par, &L, &RandEx_par);
+     }

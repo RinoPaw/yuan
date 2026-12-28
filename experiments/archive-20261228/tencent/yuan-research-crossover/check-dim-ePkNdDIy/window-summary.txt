@@ -1,0 +1,11 @@
+48 all3 11 hits [31 25 14]
+96 all3 11 hits [32 26 14]
+s 48 / 96 means 0.400931 1.066424 96 higher,tie,lower 32 0 0
+all 48 / 96 means 0.101474 0.095731 96 higher,tie,lower 9 4 19
+p1 48 / 96 means 0.003442 0.000842 96 higher,tie,lower 1 27 4
+p2 48 / 96 means 0.0126 0.011979 96 higher,tie,lower 5 23 4
+p3 48 / 96 means 0.108987 0.075143 96 higher,tie,lower 10 5 17
+net 48 / 96 means 5.164833 5.199897 96 higher,tie,lower 16 7 9
+ev 48 / 96 means 4398.4375 4448.84375 96 higher,tie,lower 11 2 19
+all3 48 / 96 means 0.34375 0.34375 96 higher,tie,lower 2 28 2
+cloud max diff 5.551115123125783e-17

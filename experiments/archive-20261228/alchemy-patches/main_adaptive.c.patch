@@ -1,0 +1,90 @@
+--- a/main.c
++++ b/main_adaptive.c
+@@ -77,5 +77,5 @@
+   set_parameters (IN_FILE, &S, &L_par, &RandEx_par);
+   L = initialize_lambda (L_par);
+-  initialize_socket (PEEP_PORT);                   /* we are server */
++  /* offline batch: no IPC listener */                   /* we are server */
+   if (S->type_check)
+     initialize_type_synthesis (TYPER, TYPER_PORT); /* we are client */
+@@ -83,5 +83,5 @@
+ 
+   Peep = (access *) space (sizeof (access));
+-  Peep->ctrl = 1;
++  Peep->ctrl = 1; Peep->show = 1;
+ 
+   /*- if requested, do the pair interactions only -----------*/
+@@ -118,5 +118,5 @@
+       /* IPC PEEPHOLE ----------------------------------------*/
+ 
+-      if (peephole (PEEP_PORT, Peep))
++      if (0)
+ 	peep(Peep, &S, &L_par, &L, &RandEx_par);
+     }
+@@ -288,5 +288,7 @@
+ L1collide (simulation * S, interpreter * L)
+ {
+-  int i;
++  int i, zone, other, j, mode, success; double draw, total, fake, target;
++  static double link[4][4]; static int initialized=0;
++  char *kind=getenv("YUAN_LINK_MODE");
+   char *p;
+   REC *A;
+@@ -296,15 +298,45 @@
+ /*- choose two objects at random --------------------------*/
+ 
+-  A = choose_from_system (0, S);
++  mode = kind && strcmp(kind,"adaptive")==0 ? 1 : kind && strcmp(kind,"random")==0 ? 2 : 0;
++  if(S->systems!=4) exit(2);
++  if(!initialized) {
++    for(i=0;i<4;i++) for(j=0;j<4;j++) link[i][j]= i==j ? 2.0 : 0.62;
++    if(getenv("YUAN_WEIGHTS")) {
++      double v[6]; int k=0;
++      if(sscanf(getenv("YUAN_WEIGHTS"),"%lf,%lf,%lf,%lf,%lf,%lf",v,v+1,v+2,v+3,v+4,v+5)!=6) exit(3);
++      for(i=0;i<4;i++) for(j=i+1;j<4;j++) {
++        if(v[k]<.05 || v[k]>1) exit(4);
++        link[i][j]=link[j][i]=v[k++];
++      }
++    }
++    initialized=1;
++  }
++  zone=choose_system(S); A=choose_from_system(zone,S);
+ 
+   do				/* avoid physical self-collision */
+     {
+-      B = choose_from_system (0, S);
+-    }
+-  while (strcmp (A->object, B->object) == 0 && A->instances == 1);
++      total=0; for(j=0;j<4;j++) total+=link[zone][j];
++      draw=urn()*total;
++      for(other=0;other<3;other++) {draw-=link[zone][other]; if(draw<0) break;}
++      B=choose_from_system(other,S);
++    }
++  while (zone == other && strcmp (A->object, B->object) == 0 && A->instances == 1);
+ 
+   /* - make them react --------------------------------------- */
+ 
+-  reaction = Reaction (A, B, S, L, Peep->show);
++  fprintf(stdout,"PATCH: %d %d\n",zone,other); reaction = Reaction (A, B, S, L, Peep->show);
++
++  success=(reaction!=NULL);
++  fake=urn();
++  if(zone!=other && mode) {
++    target=.05+.95*(mode==1 ? success : fake<.6);
++    link[zone][other]+=.08*(target-link[zone][other]);
++    link[other][zone]=link[zone][other];
++  }
++  if(S->bangs%250==0) {
++    fprintf(stdout,"LINK: %d",S->bangs);
++    for(i=0;i<4;i++) for(j=i+1;j<4;j++) fprintf(stdout," %.9f",link[i][j]);
++    fprintf(stdout,"\n");
++  }
+ 
+   /* - add the products to the reactor ----------------------- */
+@@ -314,5 +346,5 @@
+       i = -1;
+       while (p = reaction->product[++i]) 
+-	add_to_system (0, p, S, (S->type_check && S->type_save));
++	add_to_system (zone, p, S, (S->type_check && S->type_save));
+       free (reaction);
+     }

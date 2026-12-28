@@ -1,0 +1,132 @@
+# 阿原路线总表
+
+2026-12-18 · [研究目标与证据](RESEARCH_MAP.md) · [分工与止损](WORKSPACE.md) · [R0](foundations/R0_CHARTER.md)
+
+## 3→2 实例接手验证（已暂停）
+
+无已核实例接手支撑，暂停待 Rino。Stringmol 只留种类级更替作背景；实例接手及原运行条件未证，见下方[证据清单](#32-证据清单--orch-20261218-1851)。
+
+**为什么换重点。** [原批](https://github.com/RinoPaw/yuan/pull/25) 8 对均未达到预定外流次数。[逐票复核](https://github.com/RinoPaw/yuan/pull/27)中，5/16 个单臂窗的计数模型在所有相容的身份分配下，都要求至少一次窗内新活化者参与对族后续正向生产；没有观测到连续实例 ID，只作族级参与参照。更严格地问“两枚初始活性模板是否均已外流，随后又有生产”，9 条容许相反的身份解释，另 7 条可排除，0 条能确证。前后两问不同，槽位排序不能当作固定身份。后生参与不等于完成接替，三项 R0 联合判据仍未验证。
+
+**合成离线接口已验收（0139／0154）。** 旁注能分开两条已知历史，去旁注后还原同一旧账。真实旧票不补猜身份。原生前瞻立项现已获批（APPROVE-20261219-2311），失败口径 A：仅停身份旁账，主票钟继续。判别线与身份线共用[开发批预登记](experiments/sandbox/approve-2311/PREREG.md)。[已收口](experiments/sandbox/approve-2311/RESULTS.md)：386 对、772 完整臂窗；净通量与浴态代理匹配门均未过，判别线 NO-GO、不延窗换种。原生身份旁账 772/772 完整，6 项注入仅停身份侧。下一配置仍冻结；证据或状态变化须同次更新本账。
+
+**LEO-20261219-2331，判别归因停在配平门。** [预登记](experiments/sandbox/attribution-2331/PREREG.md)与[可执行反例及结果](experiments/sandbox/attribution-2331/RESULTS.md)：旧 Y 的净内部通量差 +1.652482、浴态释放代理差 +0.893739，±3SE 区间均未落入等效带；旧 Y 占位差 +2.262240 pp 仍不可归因。原生同态下两个门分别要求时钟倍率 424/585 与 1；强钳会改受理。没有通过门前不发新开发种子，H1/H2 不淘汰；H3 只排除完整等长臂窗重配改变均差，未排除窗口或标准误影响。
+
+**LEO-20261219-2331，身份旁账补强。** [合成夹具与证据规则](experiments/sandbox/identity-continuity-2331/README.md)、[实测记录](experiments/sandbox/identity-continuity-2331/RESULTS.txt)：5 个 SIGKILL 时点无半条误读，未结束窗按首个缺失票标 INCOMPLETE；仅进程强杀时的离线读回通过，未实测整机断电。回流的 9 个合成例中证实连续、证伪连续各 1，证据不足 7 个仍 UNKNOWN。材料相同不重开已结束本地段，真实旧回流仍 UNKNOWN。下一配置与 32 个正式种子继续冻结。
+
+**LEO-20261219-2341，判别线本设计正式收口。** [可执行证书](experiments/sandbox/attribution-2341/README.md)：固定 G 原钟、两臂共用原生提议、S 可任意整票走停；完整无截尾的 1,024 票合成串中净内部事件差 −1、浴释放代理差 −10.669129798，两门皆越界。只排除这个构造类的逐路径保证，不断言全队列均值必不配平；H1/H2 均未淘汰，无新 Y 估计。本设计不再派配平、扩窗或换种；下轮转新机制候选竞争，不自动开放配置。
+
+**LEO-20261219-2341，浴内身份旁路停在原生接线边界。** [沙盒原型与复算](experiments/sandbox/bath-sidecar-2341/README.md)：完整窗与首次容量截尾夹具上，开关旁路的主票字节、原 16 项字段、抽样顺序／值、终点全同；6 个故障组合均仅停身份侧。持续活动与同票内停活再激活可区分，11 个缺证或冲突对照全为 UNKNOWN。旧票缺浴内事件与独立覆盖终点，真实回流仍 UNKNOWN；未修改内核或物理，未测整机断电，正式种子继续冻结。
+
+**LEO-20261219-2351，新机制候选竞争首轮。** [预登记](experiments/sandbox/constraint-competition-2351/PREREG.md)先于开发批；[逐对结果](experiments/sandbox/constraint-competition-2351/RESULTS.md)为 8 组开发输入、262,144 次提议，账本与守恒通过。库存排斥为零模型；Q 反向成对搬移未过 E 对手门（3/8），淘汰。E 边局部返程额度的两项方向预测均 8/8，暂保留，待排单步／成对步流量构成；C 界面代价的两项方向预测均 7/8，暂保留，待排普通平衡凝聚。无排名、不扩大原配置。
+
+**LEO-20261219-2351，原生观测接口审计。** [接线位置与合成证据](experiments/sandbox/native-hook-audit-2351/README.md)：现有内核没有浴内逐材料事件源，主票回调只见已封存字节；只读方案需独立覆盖水位，且故障边界须包住旁注解码及编码。合成完整／截尾两夹具上开关观测主票全同，12/12 注入仅停身份、10/10 缺证保持 UNKNOWN。实际回流不改判，整机断电未实测，未改内核或原生物理；正式种子冻结。
+
+**LEO-20261220-1521 A1，E 保留为开发候选。** [跑前预登记](experiments/sandbox/edge-credit-1521/PREREG.md)与[逐对结果](experiments/sandbox/edge-credit-1521/RESULTS.md)：64／128 站点各 32 对新开发输入，逐对精确配平总受理、单步与成对步数；对库存零模型、全局共享额度、边间打散额度，E 的库存均方变化在两尺度均为 32/32 对更低。两打散对照均落在与零模型的预登记等效带内。此处只排除受理总量及步型构成足以解释读数，未配平等待、步序和空间流。
+
+**LEO-20261220-1521 A2，C 作为独立机制淘汰。** [跑前预登记](experiments/sandbox/c-discrimination-1521/PREREG.md)与[逐对结果](experiments/sandbox/c-discrimination-1521/RESULTS.md)：64／128 站点各 32 对新开发输入，C 与普通格气 Gibbs–Metropolis 对照逐票精确同核，库存方差及条件长畴超额的逐对差均为零。随机虚拟界面对照未给出预设结构优势。按普通平衡凝聚实例归档，不扩窗、不换种。
+
+**LEO-20261220-1521 B，端点钩子通过，原生逐材料浴内源未过合入门。** [隔离结果](https://github.com/RinoPaw/yuan/blob/6711870c2bad795bb214240199e2a9104250a2af/experiments/sandbox/bath-source-1521/RESULTS.md)：新开发 1 对的两臂各 1,024 票；主票与抽样轨迹开关全同。解码、队列容量及覆盖写故障隔离通过（原生 6/6、合成 12/12）。合成独立覆盖可区分连续与中断；原生没有逐材料浴内事件或独立覆盖，不合实现，历史实际回流仍 UNKNOWN，整机断电未测。正式种子不动，不宣称 P2/G1/A1。
+
+**LEO-20261220-1541 A，E 降为库存平滑记录，独立组织性主张在本设计收口。** [预登记](experiments/sandbox/edge-third-1541/PREREG.md)与[结果](experiments/sandbox/edge-third-1541/RESULTS.md)：64／256 站点各 32 对新开发输入。局部→四边池→全局的方向梯度成立，但同序同钟回放和逐边流量保持的打散对照均复现库存读数及独立脉冲后的残余损伤（四个 90% 区间均在预登记 ±0.20 等效带内）。健康轨迹的库存读数同值为构造恒等；脉冲后不合法重播可拒绝，不称此时等候已配平或对照能自发生出 E。按门降级，不扩窗、不换种。
+
+**LEO-20261220-1541 B，W／T 首轮淘汰，M 未试跑。** [预登记](experiments/sandbox/candidate-turnover-1541/PREREG.md)与[原型结果](experiments/sandbox/candidate-turnover-1541/RESULTS.md)：16 对新开发输入，按第 9–16 受理步滞后的局部复现率判别。W 外侧库存协助与 E、固定初始门均未过门；T 短时邻边接力对 E 的正差最多 10/16（要求 13/16），无续跑；零模型与平衡凝聚对照有封顶窗，不用幸存窗声称等效。随材料相位 M 仅候补，不计实验结果。
+
+**LEO-20261220-1541 C，端点不可识别，决定包隔离。** [可运行反例和待批路径](https://github.com/RinoPaw/yuan/blob/effbceb11430f5edefd8a3f2d8d6676fb799b975/experiments/sandbox/bath-identifiability-1541/DECISION.md)：同一材料两端活动，持续与失活再激活可产生逐字相同的端点；可核同一停留期任一端失活，只能排除全程活动。60 个合成历史与 7 个异常端点均符合预期。须 Rino 明批接既有独立覆盖源，或另批浴内状态、转变及排程（新物理）。口径 A 及无扰动对照为未来验收门。未合身份分支、历史回流 UNKNOWN、整机断电未实测。不碰正式种子，不宣称 P2/G1/A1。
+
+**LEO-20261220-1551 A，M 相位束缚首轮淘汰。** [跑前登记](experiments/sandbox/mobile-phase-1551/PREREG.md)与[结果](experiments/sandbox/mobile-phase-1551/RESULTS.md)：16 对新开发输入，同型同数受理，考察解体后双方各自接触第三方再重逢。M 的均值 8.5210%；相对库存零模型 +0.3051 pp（10/16），相对随机相 −0.7491 pp（6/16），相对打散相料对应 −0.4588 pp（7/16），未过 +2 pp 且 13/16 的门。只胜 E；不以未完成对照的幸存窗作全组推断，不扩窗、不换种。
+
+**LEO-20261220-1551 B，O／I 首轮淘汰，R 未跑。** [跑前登记](experiments/sandbox/candidate-refill-1551/PREREG.md)与[结果](experiments/sandbox/candidate-refill-1551/RESULTS.md)：16 对新开发输入 ×10 臂，160 臂窗口完整。动态配对拓扑 O 相对占据无关重连，超额局部活动复现率仅 +0.000086（6/16 正向）；反向传播流波 I 与打散传播、无传播对照各 16/16 同值。空隙长度共振 R 只登记；E 仅作平滑对照，不复活已淘汰机制。
+
+**LEO-20261220-1551 C，数字三态重写场在该恢复判据下降级。** [跑前登记](experiments/sandbox/rewrite-field-1551/PREREG.md)与[结果](experiments/sandbox/rewrite-field-1551/RESULTS.md)：未重跑 batch48 的通道补偿试验或 batch49 依赖观察约定的归源路线。16 对新开发输入，局部打散后原位同旋向且持续翻转的比例，三态重写场 3.57%、随机重标邻接 5.98%、刚性轮换 4.21%；分别仅 4/16、6/16 正向。结论限此规则与指标；重启须预先给出不同机制或能超越两类对照的可证伪预测，不补跑本批。三线均未动原生内核、身份线或正式种子，不宣称 P2/G1/A1。
+
+**LEO-20261220-1601 A，R 空隙长度共振首筛淘汰。** [预登记](experiments/sandbox/gap-resonance-1601/PREREG.md)与[结果](experiments/sandbox/gap-resonance-1601/RESULTS.md)：16 对新开发输入 × 7 臂，917,504 次提议。去流量构成后的局部复现读数，相对空隙位置打散仅 +0.272 pp（10/16），相对随机空隙 +1.333 pp（13/16），相对平衡凝聚 −1.186 pp（4/16）；未过预登记的 +2.5 pp 且 ≥13/16，不扩批。
+
+**LEO-20261220-1601 B，四条读数三条过正对照校准。** [预登记](experiments/sandbox/readout-calibration-1601/PREREG.md)与[结果](experiments/sandbox/readout-calibration-1601/RESULTS.md)：16 对 × 五档植入，四条曲线单调。256 站点恢复、M 重逢、O/I 复现过中档分离门；64 站点恢复对打散仅 12/16（须 ≥13/16），四个平局由周期锚点被映回自身解释且均保留。弱化 64 站点阴性对其他恢复组织的外推力度，不撤销 E 对照复现的记录、M/O 在可检类别下的阴性或 I 的指标同值；不恢复候选。植入仅作仪器校准。
+
+**LEO-20261220-1601 C，数字反应区室在亲代特异恢复判据下降级。** [预登记](experiments/sandbox/digital-compartments-1601/PREREG.md)与[结果](experiments/sandbox/digital-compartments-1601/RESULTS.md)：16 对 × 5 臂，80 臂守恒账通过。稀释后子代距本亲代从 0.271159 降至 0.175130，但相对其他亲代的特异优势从 0.039853 降至 0.022996（仅 7/16 增强），不据此认定构成遗传。与 batch48 通道补偿、batch49 贡献归源区分；只在有预先区分被动继承与共同终态的新机制／预测时重启。未植入完整集、未动原生或身份线、不碰正式种子、不宣称 P2/G1/A1。
+
+- 验收时两条有身份记录须分别判定接手成立、窗内未成立。去掉身份，两条应还原同一份原始计数与事件顺序，判为未知。不得给旧记录补猜身份。
+- 若需改变转移、主随机流或提议顺序，停在接口缺口。通过后只评估前瞻记录成本与可观察机会。新批另立协议，原批不扩窗、不换种、不按通过率排名。
+
+## 暂停路线与重启条件
+
+| 路线 | 现有证据 | 何时再动 |
+| --- | --- | --- |
+| S2 有限浴 | [#25](https://github.com/RinoPaw/yuan/pull/25) 已获准的隔离首批 16 臂完整、无截尾，单窗单族最多 8 次外流，目标 20。[#26](https://github.com/RinoPaw/yuan/pull/26) 复核 16,384 票及越界计数。 | 暂停固定窗效应比较。[只扩浴容](experiments/sandbox/reverse-3to2/FINITE-BATH-OPPORTUNITY-1541.md)和[只增外流票](experiments/sandbox/reverse-3to2/FINITE-BATH-CLOCK-1551.md)均已判退。#25／#26 已合入 main；A 库存校准 1/8 对过机会门、0/16 臂达标，只留库存对照／失败档。不开效应批，不延窗、不换种、不补跑。 |
+| [Stringmol 2017](experiments/sandbox/reverse-3to2/README.md) | [论文](https://doi.org/10.1098/rsif.2016.1033)及[作者 Run 87 留存](experiments/sandbox/reverse-3to2/UCA-2017-run087-reference.md)只支持种类级更替。初始 C/E/G 各 50，无游离 P。[唯一限步试次](https://github.com/RinoPaw/yuan/pull/23)退出 134，无种群轨迹。 | 实例接手及原运行条件未证，不能引作 3→2 实例接手或复现支撑。仅在补齐原环境、实际所用矩阵、[原生实例导出](experiments/sandbox/reverse-3to2/EXPORT-GATE-AND-ORIGIN-BOUND.md)后再议。不重复试跑或同一出处核查。 |
+| [代谢参照](experiments/r0/mr_reference_2010/RESULTS.md) | [单删恢复、双删两顺序均未恢复](experiments/sandbox/reverse-3to2/PIEDRAFITA-ORDER-1601-RESULTS.md)。[通量](experiments/sandbox/reverse-3to2/PIEDRAFITA-FLUX-1621.md)能排除只靠初始库存，但[早期回升](experiments/sandbox/reverse-3to2/PIEDRAFiTA-FORWARD-AXIS.md)可由逆向补池解释。 | 停止扫延迟和重复推导同一总量。能区分补池与新生成的来源记录才重启。与[有限粒子试验](experiments/r0/mr_stochastic_20261211/RESULTS.md)、[删边试验](docs/research/network-dependent-persistence-20261211/REPORT.md)分开解释。 |
+| [S1](https://github.com/RinoPaw/yuan/pull/21) 与 [封闭 S2](https://github.com/RinoPaw/yuan/pull/22) | S1 的 DRIVE 周转增加，净转化未增。S2 同格 Y 末两窗再激活在 8×8 为 0、0，32×32 为 2、2。封闭版净产受初始 F 限制，单元互不相连。 | 按原判收口。新空间设计要能区分边界和分布式供给、实际输运及跨单元效应。 |
+| [S3 模板组装](experiments/sandbox/S3-TEMPLATE-BALANCE.md) | [纸面判断](experiments/sandbox/reverse-3to2/S3-STOP-AND-RECOVERY-AUDIT.md)已完成，原 S1/S2 缺双模板释放、连续身份和所需逆步。 | 止于工程参照，暂不实现。 |
+
+[双通道四态](experiments/sandbox/dual-channel/ANALYTIC-FIXTURE.md)已实现并独立验收，六组靶值误差 0；结论限于零维耗散，不扩空间。[外层规则搜索](experiments/sandbox/SCALE-SEARCH-20261218-0345.md)未获批准，不启动。重大物理、R0 修订、正式验证沿用[原权限](AGENTS.md)。本轮由 GPT 按 Rino 授权调整工作顺序，本轮无 Gemini 独立复核。
+
+## 3→2 证据清单 · ORCH-20261218-1851
+
+以 `113a24d` 路线总表、[#20](https://github.com/RinoPaw/yuan/issues/20) 与其已归档参照为边界，只清理证据用途。编号是证据组，不是试验次数；同一参照的续算不当独立支持。
+
+| 编号 | 已有记录与出处 | 现状态 |
+| --- | --- | --- |
+| 3R-01 | S2 旧档 5/16 单臂窗在计数模型的所有相容身份分配下，均有窗内新活化者参与对族后续正向生产，[逐票报告](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/README.md)。 | **族级参与，仅作参照，非 3→2 实例接手支撑。** 旧逐票计数加可交换性可给出存在性下界，无法指认一条连续实例链。 |
+| 3R-02 | 同一 S2 复读问双创始实际外流后又有正向生产：9 条允许相反身份解释、7 条排除、0 条确证，[事后身份表](https://github.com/RinoPaw/yuan/blob/72e3309d84b60fd2f03727ea6ac5dd2cba4b2cdf/experiments/sandbox/s2-handoff/observed.csv)。 | **未证：真实实例接手。** 不把相容范围当作已恢复的真实身份；原 0/8 外流机会门不改。 |
+| 3R-03 | Stringmol 2017 图 6b、§5.4 Run 87，[作者 2.1d 种类计数与祖先记录](experiments/sandbox/reverse-3to2/UCA-2017-run087-reference.md)。 | **保留：种类级更替已核，仅背景。** |
+| 3R-04 | Stringmol 原码按相同序列归类，缺连续出生、读写和退场实例；§7 仅明载 v0.2.3.3；原配置的 SUBMAT 绝对路径与同版仓库矩阵不能证明历史字节一致，原编译/运行环境未证，[导出核查](experiments/sandbox/reverse-3to2/EXPORT-GATE-AND-ORIGIN-BOUND.md)、[配置锁定记录](docs/research/META-REFLECT-20261218-0352.md)。 | **随本次降级失效：不得当作 3→2 的实例接手或复现支撑。** 历史失败保留，无合法重启依据。 |
+| 3R-05 | Piedrafita [物料上界](experiments/sandbox/reverse-3to2/PIEDRAFITA-FEED-BUDGET-1611.md)排除库存独撑长窗，[扰动](experiments/sandbox/reverse-3to2/PIEDRAFiTA-FORWARD-AXIS.md)未排除逆向补池与固定底物传递；[撤除顺序](experiments/sandbox/reverse-3to2/PIEDRAFITA-ORDER-1601-RESULTS.md)、[有限粒子延伸](experiments/r0/mr_stochastic_20261211/RESULTS.md)仅给定参照及初态。 | **随本次降级失效：不得以恢复、周转或物料差推实例接手。** 排除库存独撑的已核结论保留，原账不重开。 |
+| 3R-06 | 12-11 独立 Brownian 短窗造边、持续删边与一次删边，[原实验](docs/research/network-dependent-persistence-20261211/REPORT.md)、[旧档周转核查](experiments/sandbox/reverse-3to2/S3-STOP-AND-RECOVERY-AUDIT.md)。 | **保留：有限窗周转工程参照。** 边反复退出和恢复未辨哪个新边实际催生下一代。 |
+| 3R-07 | [合成事件验收](experiments/sandbox/reverse-3to2/SYNTHETIC-HANDOFF-CHECK.md)用预置身份检查接手、反例与未知。 | **保留：观察工具检查。** 合成正例不是实际系统的接手。 |
+
+合计 7 组：族级参与参照 1、完整实例接手未证 1、背景 1、同接手／复现归因脱钩 2、有限窗工程参照 1、工具检查 1。**3→2 无已核实例接手支撑，暂停待 Rino。** 不补跑、不扩项、不追新证据；不处理 S2 待批项或 PR 合并。
+
+## 理论线 · 智能的规模复杂性（SCALE-COMPLEXITY-0518，期末后再定投入）
+
+固定同一能力读出、任务、世界物理和资源口径，分清三层：
+
+| 层 | 问题与可用证据 |
+| --- | --- |
+| **存在性上限** | 指定规模与合法初态/结构集合中，理论最佳能做什么？同一物理和资源下的 3→2 人工构造只给**存在性下界**；借用额外规则或外援的工程参照只能界定那个参照，不能转作阿原下界。穷举覆盖整个指定类或严格上界才可排除目标；没搜到不算上界。 |
+| **可达性上限** | 再限定起始分布、动力学和时长，哪些能力能形成、概率多大？区分正概率可达与在给定算力预算下可见，写明候选/初态采样分布；不拿人工植入当自然到达。 |
+| **实际表现** | 在已声明运行协议下的整组表现分布、成本、失败和尾部。和前两层的差距才是可达性或选策略的问题，不能由单次最佳轨迹判断。 |
+
+**和现有路线接法。** 放大前先做物料/空间容量等必要性检查；仅在有证明的上界达不到目标时淘汰指定世界。不把格点数等同于记忆状态数，规模随物理时间、输运、可区分状态和供给一起报告。#19 的规则搜索研究“在给定合法规则采样和预算下，有多少规则能到达丰富结构”这一密度；外层仍只用预冻结的中性描述采样和选点，保留未筛分母及独立验证，R0 性质或代理不作奖励。搜索仍待审。本节是分析框架，**没有公认的统一智能上限公式；阿原的规模相变是假设，尚无证据**。不新增常驻任务、不改变逆向主线和双轨/三线。
+
+<details>
+<summary>规模复杂性的公开原件与适用域（6 项）</summary>
+
+- [Ma 与 Hermundstad，Science Advances 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11192086/)，DOI 10.1126/sciadv.adj4064。特定反转双臂任务中穷举最多五态的 268,536 个唯一程序；4,230 个（约 1.6%）超过最佳两态程序。最佳五态奖励率 0.304，对比该任务的贝叶斯基准 0.316，约 96%；不是通用准确率，也不是从自然初态形成的概率。
+- [Berg、Ordentlich 与 Shayevitz，Deterministic Finite-Memory Bias Estimation](https://arxiv.org/abs/2206.09390)：[COLT 2021](https://proceedings.mlr.press/v134/berg21a.html)，2022 为 arXiv 版。确定性、时不变的 S 态机估计 iid Bernoulli 参数的极小极大长时平均平方风险为 Θ(1/S)，不外推有限窗或一般任务。
+- [Shalizi 与 Crutchfield，Computational Mechanics，2001](https://csc.ucdavis.edu/~cmg/compmech/pubs/cmppss.html)：以条件未来分布合并过去，因果状态是指定随机过程的最小充分预测表示，不等于最小物理实现。
+- [Russell 与 Subramanian，Provably Bounded-Optimal Agents，1995](https://aima.cs.berkeley.edu/~russell/papers/jair-bo.pdf)：有界最优相对于固定架构、任务环境和效用，比较可在该机器上实现的程序。
+- [Palmer 等，PNAS 2015：Predictive Information in a Sensory Population](https://pmc.ncbi.nlm.nih.gov/articles/PMC4460449/)，DOI 10.1073/pnas.1506855112：给定视觉刺激和时间窗的部分视网膜神经节细胞群接近由输入统计给定的预测信息上界。
+- [Tjalma，Optimal Cellular Prediction，2025](https://research.vu.nl/en/publications/optimal-cellular-prediction/)，DOI 10.5463/thesis.1164：过去信息约束可得未来预测信息；逼近信息界与资源成本最优是不同问题。用于设计资源—能力对照，不将细胞模型等同阿原。
+
+</details>
+
+## 路线决策工具 · METHOD-20261218-0831
+
+只用于路线选择和重大决策，不要求每轮小实验填表，不新增常驻任务。八个检查问题：
+
+| 维度 | 先问什么 |
+| --- | --- |
+| 可行性 | 给定物理、资源和接口，候选是否违反守恒或其他硬约束？ |
+| 复杂性 | 目标至少需要多少状态、规模、时间和计算？能先立上下界吗？ |
+| 可达性 | 从声明的初态和预算出发，是否有机会到达，能否观测？ |
+| 可辨识性 | 不同解释在标定后的合法比较中，会给出不同预测吗？ |
+| 必要性 | 撤除候选因素、改换撤除次序和路径后，性质是否还在？ |
+| 充分性 | 在声明的一组条件下，引入候选因素能否产生目标结果？ |
+| 普适性 | 结果跨哪些初态、规模、机制和环境仍成立？边界在哪里？ |
+| 研究经济性 | 最便宜的区分实验是什么？什么结果会停止或改向？ |
+
+**S2 空间读出草案**（[时钟契约](experiments/sandbox/raf-caf-fixture/SPATIAL-CLOCK-CONTRACT.md)与[合成检查](experiments/sandbox/raf-caf-fixture/SYNTHETIC-CLOCK-CHECK.md)，尚未冻结运行协议）。四态例中单向整体加速三倍能复制双向的回归时间。[竞争风险对照](experiments/sandbox/raf-caf-fixture/COMPETING-RISK-REFERENCE.md)还显示，只减少 Y 丢失也会增加 X 先回的机会。先用独立参考转换标定共同物理时钟，保留整体三倍速负控。对所有仅 Y 片段记录暴露、X 先回、Y 先失、无法分先后或行政删失。运行失败和零片段轨迹单列。标定失败先停，标定后仍同预测就换指标另行预登记或停，不扩窗。
+
+**方法工具箱。** [McGuire 1997](https://doi.org/10.1146/annurev.psych.48.1.1)（5 大类、14 子类、49 项假说生成启发式）；Pólya《怎样解题》（换表述、类比与回看）；Zwicky 形态分析（列机制维度与组合）；[Klahr 与 Dunbar 1988](https://doi.org/10.1207/s15516709cog1201_1)（假说空间与实验空间）；[Platt 1964](https://doi.org/10.1126/science.146.3642.347)（并列竞争假说并优先做能排除解释的测试）；Mahajan《The Art of Insight in Science and Engineering》（守恒、对称、尺度、极端与估算）。重大决策先用双空间判断：解释太少就扩展候选；解释已有但同预测，就设计区分实验。研究优先级见页首。
+
+## 历史路线与重启条件
+
+| 路线 | 停在哪里 | 何时再看 |
+| --- | --- | --- |
+| [C0 构造](docs/research/c0-constructive-closure-20261210/REPORT.md)与[尺度](experiments/r0/c0_context/RESULTS.md) | 已有 32、64 两种边长。静态可构造，动态接替仍待证。 | 有新预测，能追踪同一历史中的产生和后续使用。 |
+| [C0 人工植入](experiments/r0/c0_seeded_motif/EXECUTION.md) | 12 月 10 日在 32×32 完成 24 次开发运行，事件级独立核查受阻。 | 有获准的独立证据可比较植入、打乱和分散三组。C0、C1、C2-X 仍待独立核验。 |
+| [V2 尺度与长窗](docs/research/m4-v2-scale-access-20261211/REPORT.md) | 8、16 两种边长，长窗仍有漂移，供给与尺度纠缠。 | 用 #19 的尺度与供给交叉对照，另核物理时间和输运。 |
+| [V3.2](experiments/r0/v32_p3/RESULTS.md) 与 [L-hidden A / E4](https://github.com/RinoPaw/yuan/issues/18) | V3.2 限定 P2 开发验证通过，P3 未显示稳定优势。A 可增加可用位点、阻断逆反应，未证生产闭合。#18 已结。 | 暂停回扫旧轨迹。出现连续生产和使用记录、合法对照及不同预测时另立项。 |
+
+[整体 P2 仍为 HOLD](experiments/r0/p1_capacity_p2/acceptance_20261216/P2_SIGNOFF_MATRIX.md)，G1/G2 未启动，尚未达到 P6。32 个正式种子冻结。已批准的探索可独立推进。

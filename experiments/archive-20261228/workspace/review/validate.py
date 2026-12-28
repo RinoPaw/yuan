@@ -1,0 +1,47 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path='/tmp/chromium',args=['--no-sandbox'])
+    for width in (360,390,1200):
+        p=b.new_page(viewport={'width':width,'height':815})
+        errors=[]
+        p.on('pageerror',lambda error:errors.append(error))
+        p.goto(next(Path.cwd().glob('Yuan-*.html')).as_uri())
+        def test(n,exact=True):
+            count=p.locator('.entry:visible').count()
+            print(width,n,count)
+            assert (count==n if exact else count>=n)
+            assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        test(421)
+        assert p.locator('article.focus').count()==31 and p.locator('tbody td[data-k]').count()>40
+        p.screenshot(path=f'first{width}.png')
+        p.locator('#term').fill('#62')
+        test(1)
+        p.locator('#term').fill('回读')
+        test(1,False)
+        p.locator('#term').fill('Stringmol')
+        test(1,False)
+        p.locator('#term').fill('')
+        p.locator('#scope').select_option('notes')
+        test(31)
+        p.locator('#depth').select_option('正文')
+        test(9)
+        p.locator('#scope').select_option('project')
+        test(7)
+        p.locator('#depth').select_option('目录')
+        test(390)
+        p.locator('#theme').select_option('在线学习与程序发现')
+        test(49)
+        p.locator('button').click()
+        p.wait_for_timeout(90)
+        test(421)
+        p.locator('#scope').select_option('extra')
+        test(9)
+        p.locator('#aspect').select_option('反事实与判别')
+        test(2)
+        p.evaluate("document.getElementById('index').scrollIntoView()")
+        p.screenshot(path=f'index{width}.png')
+        assert p.evaluate('Array.from(document.links).every(a=>a.href.startsWith("https:")||a.href.startsWith("http:")||document.getElementById(a.hash.slice(1)))')
+        assert not errors,errors
+        p.close()
+    b.close()

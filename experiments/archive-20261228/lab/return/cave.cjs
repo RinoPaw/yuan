@@ -1,0 +1,1 @@
+const {createCanvas}=require('@napi-rs/canvas'); const fs=require('fs');global.document={createElement:()=>createCanvas(448,248)};const cv=document.createElement('canvas');eval(fs.readFileSync('cave.js','utf8').replace("'use strict';","")+";const c=CrystalMine(cv); c.draw(4400,[],0);fs.writeFileSync('cave.png',cv.toBuffer('image/png'))")
