@@ -1,0 +1,20 @@
+{
+  "commit": "2adbde05bba156cee8bfe785f0aa9e6f349337a7",
+  "sources": {
+    "adaptive-trust-20261227/switch.py": "6e97b9c402dc22cf06394a8fdc16e7f5bff0a6db",
+    "finite-maker-20261227/source/machine.py": "242fa460e35a53d9d5a9961e04b35ab57d7e5b1e",
+    "finite-maker-20261227/source/run.py": "1e5c0462f1b8d619c0ab35e3e7e516ece6a945ee",
+    "finite-maker-20261227/trial.py": "82ac2b0760ddc339be2fabfd1aa75b8f839c8367",
+    "memory-handoff-20261227/check_receipt.py": "4647a62280ad58ce4c07f1b550358890c5a97cc6",
+    "memory-handoff-20261227/motor.py": "f5bb0929bfdacd2afb3ddc1d60613572afb5e1fb",
+    "memory-handoff-20261227/receipt.py": "772db457a077db2d46e4064d40f7bdcfe7ebf7de",
+    "memory-handoff-20261227/tags.py": "46753c8cb6c4eb8a7aaff2099796e9da220c9801",
+    "query-value-20261227/value_v2.py": "4aae655b0538967f5a4bc11fdb9b21f57e8d3104",
+    "supply-switch-20261227/audit2.py": "3398e8cd9f89dd8af0eb0baddca7e31f8c2f9e73",
+    "supply-switch-20261227/supply.py": "0495a8b8fedac9e4540669cde4139885be16ecf9"
+  },
+  "historical": {
+    "cases.csv": "1cb46e001a9f877d2109d3d989e4e9d5d6ffa2e53f0b0093210b58804363e61c",
+    "events.jsonl.gz": "f4bb28bb2bc60eb4fe06543bdbe7c8895169a2befe9c90aad474444da34f94f7"
+  }
+}
