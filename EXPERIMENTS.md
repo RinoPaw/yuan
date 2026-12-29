@@ -1,10 +1,10 @@
 # 阿原实验总索引
 
-2026-12-28 归档 · [研究路线](ROUTE_LEDGER.md) · [研究地图](RESEARCH_MAP.md) · [来源和版本核对](experiments/archive-20261228/README.md) · [早期批次目录](docs/research/experiment-catalog/README.md)
+2026-12-29 更新 · [研究路线](ROUTE_LEDGER.md) · [研究地图](RESEARCH_MAP.md) · [来源和版本核对](experiments/archive-20261228/README.md) · [早期批次目录](docs/research/experiment-catalog/README.md)
 
 ## 同一个体能否靠学到的本领维持下一次学习？
 
-**在给定制造和试错规则的数字个体上，已经观察到读写件全部更替后的再次学习。** 仍待证明的是它能否自己学会如何维持和交接这些部件。最近一批中，提供人为的退场信号有帮助。撤去信号后，低频抽查值得保留，但没有可靠证据表明个体已学会决定抽查时机。
+**在给定制造和试错规则的数字个体上，已经观察到读写件全部更替后的再次学习。** 仍待证明的是它能否自己学会如何维持和交接这些部件。最新的[写入件追踪和封存反例](https://github.com/RinoPaw/yuan/blob/b1b150726dc66f28e73ae7b3ff1aa31059cf3583/experiments/sandbox/writer-lineage-20261229/RESULTS.md)显示，特定写入件在后续学习中确实发挥作用。早些时候封存制造它的原料，库存中的其他材料可以按时替代。下一步分开检验能量与材料的限制。
 
 下表按实验依赖顺序排列。第一列进入完整脚本目录，第二列进入判断和数据。各批的环境、通过定义和分母会变，同一世界的配对轨迹有相关性。数字只在相应批次内比较。全部为开发实验。
 
@@ -20,6 +20,7 @@
 | [无提示供应切换](experiments/sandbox/supply-switch-20261227/) | [结论](experiments/sandbox/supply-switch-20261227/RESULTS.md) | ground 通过 441/768，固定 hybrid 通过 546/768。查询随环境变化不足以证明学会节约成本。 |
 | [按局部净收益记账](experiments/sandbox/retry-return-20261227/) | [结论](experiments/sandbox/retry-return-20261227/RESULTS.md) | net 通过 574/1024，hybrid 通过 691/1024。净收益混合了动作收益和交接成本。 |
 | [部件交接与记忆成本](experiments/sandbox/memory-handoff-20261227/) | [结论](experiments/sandbox/memory-handoff-20261227/RESULTS.md) | 同批 960 条切换轨迹中，原策略通过 627 条，有退场信号的完整核对通过 736 条，无信号的成功后四分之一抽查通过 700 条。 |
+| [写入件接手与原料替代](https://github.com/RinoPaw/yuan/tree/b1b150726dc66f28e73ae7b3ff1aa31059cf3583/experiments/sandbox/writer-lineage-20261229) | [结论](https://github.com/RinoPaw/yuan/blob/b1b150726dc66f28e73ae7b3ff1aa31059cf3583/experiments/sandbox/writer-lineage-20261229/RESULTS.md) | 原生 749/1,024，阻断指定写入件 287/1,024，封存其来源材料 749/1,024。延长观察和封存均为后续开发诊断。[实现待审](https://github.com/RinoPaw/yuan/pull/31)。 |
 
 落空歧义和重试可信度两份报告按原机器汇总补写。其他八份保留原文。[交接修正记录](experiments/sandbox/learn-three-20261227/HANDOFF_FIX.md)和[制造顺序复核](experiments/sandbox/finite-maker-20261227/ORDER_RESULT.md)应与首份结论合读。
 
