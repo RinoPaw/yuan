@@ -1,0 +1,17 @@
+pair,arm,zero_x,zero_y,first,target,exports_certified,depth_lo,depth_hi,active_at_clear,eligible_after,post_export_birth
+0,mutual,343,,,,0,2,3,,,ambiguous
+0,weak,343,924,,,1,2,4,3,-,ambiguous
+1,mutual,,14,,,0,2,9,,,ambiguous
+1,weak,576,14,,,1,1,1,0,-,absent
+2,mutual,792,96,,,1,0,0,0,-,absent
+2,weak,792,96,,,1,0,0,0,-,absent
+3,mutual,960,,,,0,1,5,,,ambiguous
+3,weak,960,1003,,,1,1,4,0,-,absent
+4,mutual,576,157,,,1,2,5,2,616 617 694 697,ambiguous
+4,weak,554,157,,,1,1,1,0,-,absent
+5,mutual,610,,,,0,2,5,,,ambiguous
+5,weak,,,,,0,1,7,,,ambiguous
+6,mutual,326,66,,,1,1,1,1,-,absent
+6,weak,326,66,,,1,0,0,0,-,absent
+7,mutual,,,,,0,1,7,,,ambiguous
+7,weak,,,,,0,1,8,,,ambiguous
