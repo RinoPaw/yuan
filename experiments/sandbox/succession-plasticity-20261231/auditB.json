@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "ring": {
+      "bodies": 768,
+      "steps": 344064,
+      "trials": 43008
+    },
+    "tail": {
+      "bodies": 768,
+      "steps": 344064,
+      "trials": 43008
+    }
+  },
+  "posthoc_reachability_mae": {
+    "ring": 0.011328124999999998,
+    "tail": 0.009988839285714285
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "checks": {
+    "events": 3141120,
+    "matched_prefix_predictions": 1536,
+    "worlds": 256
+  },
+  "examples": {
+    "short_material": [
+      410000,
+      "010",
+      36,
+      [
+        "R1",
+        "36R1"
+      ],
+      57,
+      118
+    ]
+  },
+  "groups": {
+    "early_both": {
+      "actually_changed": 94,
+      "all_slots_146": 91,
+      "all_tasks": 83,
+      "all_writers_146": 95,
+      "joint": 5,
+      "last_test": 84,
+      "late7": 84,
+      "n": 512,
+      "new8": 84,
+      "no_prod_but_intact": 83,
+      "tasks_no_prod": 78
+    },
+    "early_energy": {
+      "actually_changed": 118,
+      "all_slots_146": 112,
+      "all_tasks": 102,
+      "all_writers_146": 117,
+      "joint": 17,
+      "last_test": 102,
+      "late7": 102,
+      "n": 512,
+      "new8": 102,
+      "no_prod_but_intact": 91,
+      "tasks_no_prod": 85
+    },
+    "early_material": {
+      "actually_changed": 223,
+      "all_slots_146": 204,
+      "all_tasks": 204,
+      "all_writers_146": 210,
+      "joint": 1,
+      "last_test": 204,
+      "late7": 204,
+      "n": 512,
+      "new8": 204,
+      "no_prod_but_intact": 203,
+      "tasks_no_prod": 203
+    },
+    "early_replace": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 376,
+      "all_writers_146": 423,
+      "joint": 376,
+      "last_test": 376,
+      "late7": 376,
+      "n": 512,
+      "new8": 376,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "late_block": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 126,
+      "all_writers_146": 423,
+      "joint": 126,
+      "last_test": 376,
+      "late7": 126,
+      "n": 512,
+      "new8": 126,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "late_both": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 369,
+      "all_writers_146": 423,
+      "joint": 369,
+      "last_test": 372,
+      "late7": 372,
+      "n": 512,
+      "new8": 372,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "late_energy": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 369,
+      "all_writers_146": 423,
+      "joint": 369,
+      "last_test": 372,
+      "late7": 372,
+      "n": 512,
+      "new8": 372,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "late_material": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 376,
+      "all_writers_146": 423,
+      "joint": 376,
+      "last_test": 376,
+      "late7": 376,
+      "n": 512,
+      "new8": 376,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "late_replace": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 376,
+      "all_writers_146": 423,
+      "joint": 376,
+      "last_test": 376,
+      "late7": 376,
+      "n": 512,
+      "new8": 376,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "late_sham": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 376,
+      "all_writers_146": 423,
+      "joint": 376,
+      "last_test": 376,
+      "late7": 376,
+      "n": 512,
+      "new8": 376,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "ref": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 376,
+      "all_writers_146": 423,
+      "joint": 376,
+      "last_test": 376,
+      "late7": 376,
+      "n": 512,
+      "new8": 376,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    },
+    "short_both": {
+      "actually_changed": 192,
+      "all_slots_146": 214,
+      "all_tasks": 190,
+      "all_writers_146": 227,
+      "joint": 189,
+      "last_test": 190,
+      "late7": 190,
+      "n": 512,
+      "new8": 190,
+      "no_prod_but_intact": 23,
+      "tasks_no_prod": 1
+    },
+    "short_energy": {
+      "actually_changed": 191,
+      "all_slots_146": 218,
+      "all_tasks": 189,
+      "all_writers_146": 230,
+      "joint": 188,
+      "last_test": 189,
+      "late7": 189,
+      "n": 512,
+      "new8": 189,
+      "no_prod_but_intact": 29,
+      "tasks_no_prod": 1
+    },
+    "short_material": {
+      "actually_changed": 374,
+      "all_slots_146": 379,
+      "all_tasks": 368,
+      "all_writers_146": 380,
+      "joint": 368,
+      "last_test": 369,
+      "late7": 369,
+      "n": 512,
+      "new8": 369,
+      "no_prod_but_intact": 10,
+      "tasks_no_prod": 0
+    },
+    "short_replace": {
+      "actually_changed": 377,
+      "all_slots_146": 416,
+      "all_tasks": 376,
+      "all_writers_146": 423,
+      "joint": 376,
+      "last_test": 376,
+      "late7": 376,
+      "n": 512,
+      "new8": 376,
+      "no_prod_but_intact": 32,
+      "tasks_no_prod": 0
+    }
+  }
+}

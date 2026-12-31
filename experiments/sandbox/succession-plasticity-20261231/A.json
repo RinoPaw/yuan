@@ -1,0 +1,474 @@
+{
+  "early": {
+    "both": {
+      "action": 512,
+      "build": 512,
+      "build_keep": 4,
+      "called": 0,
+      "changed_loss": 372,
+      "different": 512,
+      "edited": 0,
+      "end": 5,
+      "gain": 1,
+      "joint": 5,
+      "last_test": 84,
+      "loss": 372,
+      "loss_se": [
+        0.7246094,
+        0.0231003
+      ],
+      "n": 512,
+      "order": {
+        "010": 4,
+        "101": 1
+      },
+      "prod": 13,
+      "ready": 205,
+      "unpaid": 512,
+      "writer": 512
+    },
+    "energy": {
+      "action": 512,
+      "build": 512,
+      "build_keep": 16,
+      "called": 0,
+      "changed_loss": 360,
+      "different": 512,
+      "edited": 0,
+      "end": 17,
+      "gain": 1,
+      "joint": 17,
+      "last_test": 102,
+      "loss": 360,
+      "loss_se": [
+        0.7011719,
+        0.0231184
+      ],
+      "n": 512,
+      "order": {
+        "010": 14,
+        "101": 3
+      },
+      "prod": 26,
+      "ready": 215,
+      "unpaid": 512,
+      "writer": 512
+    },
+    "full": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 0,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 0,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    },
+    "material": {
+      "action": 512,
+      "build": 512,
+      "build_keep": 1,
+      "called": 0,
+      "changed_loss": 375,
+      "different": 512,
+      "edited": 0,
+      "end": 1,
+      "gain": 0,
+      "joint": 3,
+      "last_test": 204,
+      "loss": 375,
+      "loss_se": [
+        0.7324219,
+        0.0227952
+      ],
+      "max_margin": -1,
+      "min_margin": -16,
+      "n": 512,
+      "order": {
+        "010": 1,
+        "101": 0
+      },
+      "pass_gate": true,
+      "prod": 6,
+      "ready": 329,
+      "unpaid": 269,
+      "writer": 511
+    },
+    "replace": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 0,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 0,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    }
+  },
+  "late": {
+    "block": {
+      "action": 312,
+      "build": 0,
+      "build_keep": 0,
+      "called": 321,
+      "changed_loss": 0,
+      "different": 312,
+      "edited": 312,
+      "end": 126,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 250,
+      "loss_se": [
+        0.4882812,
+        0.0245875
+      ],
+      "n": 512,
+      "order": {
+        "010": 69,
+        "101": 57
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 312
+    },
+    "both": {
+      "action": 10,
+      "build": 35,
+      "build_keep": 28,
+      "called": 0,
+      "changed_loss": 7,
+      "different": 376,
+      "edited": 0,
+      "end": 369,
+      "gain": 0,
+      "joint": 373,
+      "last_test": 372,
+      "loss": 7,
+      "loss_se": [
+        0.0136719,
+        0.0051063
+      ],
+      "n": 512,
+      "order": {
+        "010": 205,
+        "101": 164
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 34,
+      "writer": 35
+    },
+    "energy": {
+      "action": 10,
+      "build": 35,
+      "build_keep": 28,
+      "called": 0,
+      "changed_loss": 7,
+      "different": 376,
+      "edited": 0,
+      "end": 369,
+      "gain": 0,
+      "joint": 373,
+      "last_test": 372,
+      "loss": 7,
+      "loss_se": [
+        0.0136719,
+        0.0051063
+      ],
+      "n": 512,
+      "order": {
+        "010": 205,
+        "101": 164
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 34,
+      "writer": 35
+    },
+    "full": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 0,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 0,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    },
+    "material": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 0,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 0,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "max_margin": 54,
+      "min_margin": 0,
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    },
+    "replace": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 0,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 0,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    },
+    "sham": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 321,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 312,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    }
+  },
+  "short": {
+    "both": {
+      "action": 512,
+      "build": 512,
+      "build_keep": 176,
+      "called": 0,
+      "changed_loss": 200,
+      "different": 512,
+      "edited": 0,
+      "end": 189,
+      "gain": 13,
+      "joint": 191,
+      "last_test": 190,
+      "loss": 200,
+      "loss_se": [
+        0.3652344,
+        0.0262846
+      ],
+      "n": 512,
+      "order": {
+        "010": 98,
+        "101": 91
+      },
+      "prod": 196,
+      "ready": 303,
+      "unpaid": 512,
+      "writer": 512
+    },
+    "energy": {
+      "action": 512,
+      "build": 512,
+      "build_keep": 176,
+      "called": 0,
+      "changed_loss": 200,
+      "different": 512,
+      "edited": 0,
+      "end": 188,
+      "gain": 12,
+      "joint": 190,
+      "last_test": 189,
+      "loss": 200,
+      "loss_se": [
+        0.3671875,
+        0.0263962
+      ],
+      "n": 512,
+      "order": {
+        "010": 96,
+        "101": 92
+      },
+      "prod": 194,
+      "ready": 304,
+      "unpaid": 512,
+      "writer": 512
+    },
+    "full": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 0,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 0,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    },
+    "material": {
+      "action": 511,
+      "build": 511,
+      "build_keep": 340,
+      "called": 0,
+      "changed_loss": 36,
+      "different": 511,
+      "edited": 0,
+      "end": 368,
+      "gain": 28,
+      "joint": 371,
+      "last_test": 369,
+      "loss": 36,
+      "loss_se": [
+        0.015625,
+        0.0163438
+      ],
+      "max_margin": 0,
+      "min_margin": -13,
+      "n": 512,
+      "order": {
+        "010": 204,
+        "101": 164
+      },
+      "prod": 383,
+      "ready": 433,
+      "unpaid": 110,
+      "writer": 510
+    },
+    "replace": {
+      "action": 0,
+      "build": 0,
+      "build_keep": 0,
+      "called": 0,
+      "changed_loss": 0,
+      "different": 0,
+      "edited": 0,
+      "end": 376,
+      "gain": 0,
+      "joint": 376,
+      "last_test": 376,
+      "loss": 0,
+      "loss_se": [
+        0,
+        0.0
+      ],
+      "n": 512,
+      "order": {
+        "010": 206,
+        "101": 170
+      },
+      "prod": 384,
+      "ready": 455,
+      "unpaid": 0,
+      "writer": 0
+    }
+  }
+}
