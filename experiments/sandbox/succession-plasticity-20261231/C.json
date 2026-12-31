@@ -1,0 +1,69 @@
+{
+  "audit": {
+    "histories": 1536,
+    "writes": 58734
+  },
+  "full": {
+    "counts": {
+      "Y": 202,
+      "actual": 202,
+      "block_old": 37,
+      "block_old_gained": 0,
+      "block_old_lost": 165,
+      "block_shift": 193,
+      "block_shift_gained": 0,
+      "block_shift_lost": 9,
+      "miss_actual_loss": 0,
+      "miss_and_actual": 0,
+      "old": 202,
+      "orig": 202,
+      "ready": 230,
+      "removed": 193,
+      "rescored": 0,
+      "shift": 9,
+      "use_old": 200,
+      "use_shift": 9
+    },
+    "extra_loss": [
+      -0.609375,
+      0.0395819
+    ],
+    "gain": [
+      -0.7539062,
+      0.0318573
+    ],
+    "n": 256
+  },
+  "material": {
+    "counts": {
+      "Y": 109,
+      "actual": 109,
+      "block_old": 109,
+      "block_old_gained": 0,
+      "block_old_lost": 0,
+      "block_shift": 0,
+      "block_shift_gained": 0,
+      "block_shift_lost": 109,
+      "miss_actual_loss": 106,
+      "miss_and_actual": 106,
+      "old": 3,
+      "orig": 3,
+      "ready": 181,
+      "removed": 0,
+      "rescored": 106,
+      "shift": 109,
+      "use_old": 1,
+      "use_shift": 109
+    },
+    "extra_loss": [
+      0.4257812,
+      0.0376514
+    ],
+    "gain": [
+      0.4140625,
+      0.0376593
+    ],
+    "gate": true,
+    "n": 256
+  }
+}
